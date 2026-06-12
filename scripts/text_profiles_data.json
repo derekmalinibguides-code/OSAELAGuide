@@ -1,0 +1,565 @@
+[
+  {
+    "title": "Hamlet",
+    "author_line": "William Shakespeare",
+    "genre": "Shakespearean tragedy",
+    "cart_chars": "Hamlet (primary), Ophelia (secondary)",
+    "arc": "Begins as a grieving indecisive student-prince paralyzed by doubt. Moves through feigned and real madness, moral compromise, and escalating violence. Arrives at fatalistic clarity before dying. His arc is not triumph but acceptance.",
+    "uht": "When we wait for perfect certainty before acting, we may find that life has already acted for us.",
+    "themes": "moral obligation vs. inaction, the cost of indecision, identity and self- knowledge, revenge vs. justice, the performance of grief, appearance vs. reality, the corruption of noble intentions, legacy and what we leave behind, the relationship between thought and action, loyalty and betrayal, the weight of expectation, death as escape vs. surrender, the limits of reason, political corruption and personal integrity, the danger of delay.",
+    "clusters": "Cluster 1 (Identity): Hamlet's struggle is knowing who he is beneath the roles others assign him. Cluster 2 (Moral Obligation): A meditation on why good people fail to act. Cluster 5 (Legacy): Obsessed with what his father's death means and what his own life will mean.",
+    "approaches": [
+      "Although Hamlet allows grief and doubt to trap him in inaction, his confrontation with mortality teaches him that meaning lies in accepting what cannot be controlled.",
+      "Although Hamlet's desire for justice appears noble, Shakespeare reveals that vengeance corrupts the very values it claims to defend.",
+      "Although Hamlet longs for certainty before acting, Shakespeare suggests readiness, not certainty, is the truest form of courage.",
+      "Although Hamlet performs madness as a strategy, Shakespeare implies the performance eventually becomes indistinguishable from the real thing."
+    ],
+    "quotes": [
+      "\"To be, or not to be -- that is the question.\" (Hamlet's paralysis at its peak: not just about suicide but whether enduring suffering or acting against it is the nobler choice.)",
+      "\"The readiness is all.\" (Hamlet's late transformation in a single line. He has stopped demanding certainty and accepted that preparation is the only thing within his control.)",
+      "\"How all occasions do inform against me / And spur my dull revenge!\" (Self- awareness becomes its own trap. He sees himself clearly but still cannot act.)",
+      "\"Frailty, thy name is woman.\" (Reveals Hamlet's tendency to project his disillusionment outward, particularly onto Gertrude and Ophelia.)"
+    ],
+    "mistakes": [
+      "Writing Hamlet as simply \"going crazy\" rather than analyzing the function of performed vs. real instability.",
+      "Spending too much time on plot rather than analyzing what his choices reveal about his character.",
+      "Choosing Ophelia as the CART character without enough material to sustain a full transformation arc."
+    ]
+  },
+  {
+    "title": "The Great Gatsby",
+    "author_line": "F. Scott Fitzgerald",
+    "genre": "Modernist novel",
+    "cart_chars": "Jay Gatsby (primary), Nick Carraway (secondary)",
+    "arc": "Reinvents himself entirely around an idealized past and an unattainable woman. Refuses to accept that Daisy is unattainable. Dies without surrendering the illusion, which is both his tragedy and what made him extraordinary. Transformation Arc (Nick): Begins as an admiring observer. Gradually sees through the moral emptiness of the wealthy. Ends disillusioned, retreating home.",
+    "uht": "The dreams that give our lives shape and direction are often the same ones that prevent us from living fully in the present.",
+    "themes": "illusion vs. reality, the impossibility of recovering the past, ambition without integrity, the American Dream as myth, class and social mobility, reinvention and identity, the corruption of wealth, carelessness as moral failure, love as projection, the danger of idealization, longing and loss, authenticity vs. performance, the observer's complicity, the gap between aspiration and reality, legacy and what remains.",
+    "clusters": "Cluster 1 (Identity): Gatsby's entire identity is a fabrication built on desire. Cluster 4 (Belonging): No accumulation of wealth makes old money accept him. Cluster 5 (Legacy): The green light is Gatsby's symbol of purpose, and its meaning collapses with him.",
+    "approaches": [
+      "Although Gatsby's optimism seems heroic, Fitzgerald reveals that his refusal to release the past makes genuine living impossible.",
+      "Although Nick admires Gatsby's hope, his time among the Eggs teaches him that ambition divorced from integrity produces only emptiness.",
+      "Although the American Dream promises that reinvention leads to belonging, Fitzgerald shows that no accumulation of wealth dissolves the boundaries built by class.",
+      "Although Daisy appears to be the object of Gatsby's love, Fitzgerald suggests she is really a symbol: what Gatsby loves is the version of himself she represents."
+    ],
+    "quotes": [
+      "\"So we beat on, boats against the current, borne back ceaselessly into the past.\" (The novel's final image. Captures the futility of Gatsby's longing and of all human striving against time.)",
+      "\"Can't repeat the past? Why of course you can!\" (Gatsby's defining delusion. His entire project depends on this refusal, and it is what destroys him.)",
+      "\"They were careless people, Tom and Daisy -- they smashed up things and creatures and then retreated back into their money.\" (Nick's moral verdict. Wealth as insulation from consequence.)",
+      "\"I was within and without, simultaneously enchanted and repelled by the inexhaustible variety of life.\" (Nick's dual consciousness. His position as both participant and observer makes him unreliable and honest at once.)"
+    ],
+    "mistakes": [
+      "Using Nick as the CART character without fully committing to tracing his transformation rather than just his observations.",
+      "Treating Gatsby's death as the climax of transformation rather than recognizing that his tragedy is his refusal to change.",
+      "Quoting the green light without explaining what it represents to Gatsby specifically in that moment."
+    ]
+  },
+  {
+    "title": "On the Rainy River",
+    "author_line": "Tim O'Brien",
+    "genre": "Short story (from The Things They Carried)",
+    "cart_chars": "Tim O'Brien (narrator as young man)",
+    "arc": "Drafted into a war he considers unjust, O'Brien drives north toward Canada and spends six days at a fishing camp on the border, hosted by an old man named Elroy Berdahl. On the river, within sight of Canada, he finds he cannot cross. He returns home and enlists, not from conviction but from cowardice: a paralysing fear of his community's judgment. The story is a confession, not a celebration.",
+    "uht": "We often make our most consequential choices not from courage or conviction but from a paralysing fear of what others will think of us.",
+    "themes": "moral courage vs. social cowardice, the pressure of community expectation, the gap between private conviction and public action, shame as a driver of destructive choices, the weight of silence, bearing witness to one's own failure, the cost of conformity, identity under external pressure, the complexity of heroism, regret and self-knowledge, obligation vs. conscience, the river as threshold and choice, the impossibility of a clean decision, guilt and self-confrontation, what it means to be brave.",
+    "clusters": "Cluster 2 (Moral Obligation): O'Brien's failure to act on his convictions is the story's entire subject. Cluster 1 (Identity): The story is a brutal act of self-examination. Cluster 4 (Belonging): It is his town and community's expectations, not his own values, that send him to war.",
+    "approaches": [
+      "Although O'Brien believes the war is wrong, his inability to face social shame reveals that true moral courage requires the willingness to act at personal cost, not just correct thinking.",
+      "Although Elroy Berdahl never speaks directly about O'Brien's dilemma, his quiet witness forces honest self-confrontation in ways words could not.",
+      "Although O'Brien frames his enlistment as cowardice, his willingness to confess that cowardice decades later suggests self-knowledge, even when painful and late, is its own form of integrity.",
+      "Although crossing to Canada would have been the braver moral choice, O'Brien shows that courage and cowardice are rarely visible from the outside: the most shameful acts can look like duty."
+    ],
+    "quotes": [
+      "\"I was a coward. I went to the war.\" (The story's devastating final line. Inverts every assumption about what courage looks like.)",
+      "\"I would not do what I should do.\" (O'Brien's clearest statement of his own moral failure. He knows, and still cannot act.)",
+      "\"All around me the town was squeezing in, and I could feel it -- the whole sad weight of expectation.\" (Social pressure that overrides conscience. Physical and suffocating.)",
+      "\"Elroy Berdahl was the hero of my life.\" (The old man's gift is not rescue but witness. His presence allows O'Brien to see himself clearly.)"
+    ],
+    "mistakes": [
+      "Conflating this story with The Things They Carried as a whole rather than treating it as a standalone arc with its own complete transformation.",
+      "Missing the irony of the final line: \"I went to the war\" is a confession of failure, not a resolution.",
+      "Treating Elroy as a minor character rather than recognizing his structural importance as the silent witness who enables O'Brien's self-examination."
+    ]
+  },
+  {
+    "title": "The Things They Carried",
+    "author_line": "Tim O'Brien",
+    "genre": "Short story cycle / novel-in-stories",
+    "cart_chars": "Tim O'Brien (narrator), Jimmy Cross, Norman Bowker",
+    "arc": "From a young man who went to war out of cowardice to a writer who uses storytelling as the only available tool for processing trauma. Writing is not escape but confrontation. Transformation Arc (Norman Bowker): Cannot translate war experience into peacetime life. Drives in circles, writes a letter no one reads, and dies by suicide -- a counterpoint to O'Brien's fragile recovery through narrative.",
+    "uht": "The stories we tell about our worst experiences are not attempts to falsify them but attempts to survive them.",
+    "themes": "the burden of guilt and memory, storytelling as survival, moral ambiguity in impossible situations, the difference between physical and emotional courage, carrying what cannot be put down, trauma and its persistence, the failure of language to capture experience, truth as multiple and contradictory, friendship and its costs, the gap between war's reality and its cultural mythology, shame and its long reach, the impossibility of return, bearing witness as moral obligation, the body as a site of burden, loss and what it does to identity.",
+    "clusters": "Cluster 2 (Moral Obligation): Nearly every story asks what soldiers owe each other and themselves. Cluster 3 (Loss and Resilience): Bowker's arc is the failure of recovery; O'Brien's is its fragile possibility. Cluster 1 (Identity): O'Brien's project is to understand who he became and why.",
+    "approaches": [
+      "Although O'Brien enlists out of cowardice, his lifelong act of storytelling reveals that the real work of courage is confronting one's own complicity rather than burying it.",
+      "Although the soldiers' burdens seem primarily physical, O'Brien reveals that emotional weight long outlasts the war and cannot be set down through will alone.",
+      "Although true war stories resist moral tidiness, O'Brien suggests this resistance is itself moral: refusing to make suffering meaningful is a form of honesty.",
+      "Although Norman Bowker survives the war, his inability to find language for his experience suggests that survival without witness is its own kind of death."
+    ],
+    "quotes": [
+      "\"They carried all they could bear, and then some, including a residual sense of their own ghostly reputations.\" (Physical and psychological weight collapse into one. The metaphor that drives the whole collection.)",
+      "\"A true war story is never moral. It does not instruct, nor encourage virtue.\" (O'Brien's theory of truth. Resists comfortable narratives and challenges readers to sit with ambiguity.)",
+      "\"I survived, but it's not a happy ending.\" (The cost of surviving what others did not. Guilt as the price of living.)",
+      "\"Stories are for joining the past to the future.\" (Storytelling as O'Brien's method of staying in relationship with the dead and with his own past self.)"
+    ],
+    "mistakes": [
+      "Treating the book as journalism or memoir rather than analyzing O'Brien's deliberate blurring of fact and fiction as a technique.",
+      "Choosing Norman Bowker as the CART character without enough textual depth to sustain a full essay.",
+      "Summarizing individual stories rather than tracing a transformation arc across the collection.",
+      "Author: Carlos Lopez Estrada (director), Daveed Diggs and Rafael Casal (writers)",
+      "Genre: Dramatic film",
+      "CART Character(s): Collin Hoskins",
+      "Transformation Arc: Collin spends the film on the final three days of his probation, determined to stay invisible and safe. Witnessing a police shooting he cannot unsee forces a reckoning he cannot avoid. His transformation culminates in the spoken- word poem he delivers at gunpoint: a confrontation with the systems that labeled him a monster and the community he is desperate to protect.",
+      "Universal Human Truth: Belonging to a place requires being willing to name what is wrong with it, even when silence would be safer.",
+      "CART Themes: racial identity and its social construction, the weight of a criminal record, belonging and the fear of losing it, gentrification as erasure, the limits of silence as survival strategy, witnessing injustice and the obligation to respond, friendship and its complications, code-switching and identity performance, systemic racism and its personal cost, the gap between how others see us and how we see ourselves, loyalty vs. self-preservation, the body as evidence, language and spoken word as resistance, community as something built rather than found, the cost of staying invisible.",
+      "Best Diploma Topic Clusters:",
+      "Cluster 1 (Identity): Collin's arc is about who he is vs. who the system says he is.",
+      "Cluster 2 (Moral Obligation): Witnessing the shooting and choosing silence is his central moral crisis.",
+      "Cluster 4 (Belonging): Oakland is changing, and Collin is terrified of being left behind or pushed out.",
+      "General Topic Approach Ideas:",
+      "Although Collin suppresses what he witnessed to protect his probation, Lopez",
+      "Estrada shows that refusing to bear witness to injustice only deepens one's complicity in it.",
+      "Although Collin wants to reintegrate quietly into society, Blindspotting reveals that belonging cannot be purchased through silence: it must be built through honest confrontation.",
+      "Although Miles appears to be Collin's greatest liability throughout the film, their friendship ultimately forces Collin to see himself clearly enough to speak what he has been afraid to say.",
+      "Although Collin's spoken-word poem seems like an act of rage, Lopez Estrada frames it as the first genuinely free thing Collin has done: a refusal to let the system's language be the last word.",
+      "Key Quotes:",
+      "\"Monster.\" (Collin's climactic poem reclaims the word the system branded him with and redirects it. The text's most powerful moment of identity reclamation.)",
+      "\"You don't even know what you're mourning.\" (Said to Miles about gentrification.",
+      "Captures the film's broader argument about loss of place and identity.)",
+      "\"I seen a man die.\" (Simple, declarative, and devastating. The image Collin cannot unsee and cannot report without destroying his own freedom.)",
+      "Common Student Mistakes:",
+      "Focusing so heavily on the social issues (race, gentrification) that the individual character transformation gets lost.",
+      "Treating Miles as a villain rather than analyzing what his choices reveal about the pressures both men face.",
+      "Not engaging with the spoken-word poem as a formal literary choice with specific effects on meaning."
+    ]
+  },
+  {
+    "title": "Blindspotting",
+    "author_line": "Carlos Lopez Estrada (director), Daveed Diggs and Rafael Casal (writers)",
+    "genre": "Dramatic film",
+    "cart_chars": "Collin Hoskins",
+    "arc": "Collin spends the film on the final three days of his probation, determined to stay invisible and safe. Witnessing a police shooting he cannot unsee forces a reckoning he cannot avoid. His transformation culminates in the spoken- word poem he delivers at gunpoint: a confrontation with the systems that labeled him a monster and the community he is desperate to protect.",
+    "uht": "Belonging to a place requires being willing to name what is wrong with it, even when silence would be safer.",
+    "themes": "racial identity and its social construction, the weight of a criminal record, belonging and the fear of losing it, gentrification as erasure, the limits of silence as survival strategy, witnessing injustice and the obligation to respond, friendship and its complications, code-switching and identity performance, systemic racism and its personal cost, the gap between how others see us and how we see ourselves, loyalty vs. self-preservation, the body as evidence, language and spoken word as resistance, community as something built rather than found, the cost of staying invisible.",
+    "clusters": "Cluster 1 (Identity): Collin's arc is about who he is vs. who the system says he is. Cluster 2 (Moral Obligation): Witnessing the shooting and choosing silence is his central moral crisis. Cluster 4 (Belonging): Oakland is changing, and Collin is terrified of being left behind or pushed out.",
+    "approaches": [
+      "Although Collin suppresses what he witnessed to protect his probation, Lopez Estrada shows that refusing to bear witness to injustice only deepens one's complicity in it.",
+      "Although Collin wants to reintegrate quietly into society, Blindspotting reveals that belonging cannot be purchased through silence: it must be built through honest confrontation.",
+      "Although Miles appears to be Collin's greatest liability throughout the film, their friendship ultimately forces Collin to see himself clearly enough to speak what he has been afraid to say.",
+      "Although Collin's spoken-word poem seems like an act of rage, Lopez Estrada frames it as the first genuinely free thing Collin has done: a refusal to let the system's language be the last word."
+    ],
+    "quotes": [
+      "\"Monster.\" (Collin's climactic poem reclaims the word the system branded him with and redirects it. The text's most powerful moment of identity reclamation.)",
+      "\"You don't even know what you're mourning.\" (Said to Miles about gentrification. Captures the film's broader argument about loss of place and identity.)",
+      "\"I seen a man die.\" (Simple, declarative, and devastating. The image Collin cannot unsee and cannot report without destroying his own freedom.)"
+    ],
+    "mistakes": [
+      "Focusing so heavily on the social issues (race, gentrification) that the individual character transformation gets lost.",
+      "Treating Miles as a villain rather than analyzing what his choices reveal about the pressures both men face.",
+      "Not engaging with the spoken-word poem as a formal literary choice with specific effects on meaning."
+    ]
+  },
+  {
+    "title": "Born a Crime",
+    "author_line": "Trevor Noah",
+    "genre": "Memoir",
+    "cart_chars": "Trevor Noah",
+    "arc": "Born into apartheid South Africa as a child whose mixed-race existence was literally illegal, Trevor navigates race, poverty, absent and present parents, and a country in violent transition. His transformation is gradual and cumulative: learning that language, humor, and adaptability are not just survival tools but the foundations of a self that no system can fully define.",
+    "uht": "Identity is not assigned by the world around us but constructed through the stories we tell, the languages we speak, and the deliberate choices we make about who we will be.",
+    "themes": "racial identity under apartheid, the criminalization of existence, language as identity and armor, humor as a survival mechanism, the complexity of mother-child love, resilience built through adversity, belonging without a fixed community, code-switching as adaptation, the inherited weight of history, poverty and its constraints on imagination, self-invention as resistance, the relationship between education and freedom, systemic oppression and personal agency, what it means to thrive vs. merely survive, the limits of the dreams available to us.",
+    "clusters": "Cluster 1 (Identity): Trevor's core question is who he is when no community claims him fully. Cluster 3 (Loss and Resilience): The memoir traces recovery from poverty, violence, and the near-death of his mother. Cluster 4 (Belonging): Trevor belongs nowhere and everywhere, and learns to use that as a strength.",
+    "approaches": [
+      "Although Trevor's mixed-race identity makes him an outsider in every community, Noah shows that this enforced isolation ultimately produces the adaptability and perspective that no single community could have given him.",
+      "Although Patricia Noah's parenting appears harsh and at times reckless, Born a Crime reveals her severity was the most radical form of love available to a Black woman raising a mixed-race child under apartheid.",
+      "Although apartheid attempts to define Trevor's worth by his skin, Noah shows identity is actively constructed through language, story, and defiant self- invention rather than passively received.",
+      "Although Trevor's childhood is defined by scarcity, Noah resists framing poverty as an excuse: his memoir is about what becomes possible when imagination refuses to be limited by circumstance."
+    ],
+    "quotes": [
+      "\"We tell people to follow their dreams, but you can only dream of what you can imagine, and depending on where you come from, your imagination can be quite limited.\" (On systemic constraint: the dream is real but the space to dream it is not equally distributed.)",
+      "\"Language, even more than color, defines who you are to people.\" (Central to Trevor's survival. Language is identity, armor, and the tool he uses to move between worlds.)",
+      "\"My mother made me feel like I was not a mistake.\" (The emotional core. Her love was the counter-narrative to everything the state said about his existence.)",
+      "\"The hood is full of really clever guys. Smart isn't the problem.\" (On poverty and squandered potential. Talent without opportunity goes nowhere.)"
+    ],
+    "mistakes": [
+      "Treating the memoir as a series of funny stories rather than analyzing the cumulative transformation underneath them.",
+      "Underanalyzing Patricia Noah, one of the text's most complex figures.",
+      "Failing to connect specific anecdotes to the larger thematic argument Noah is building."
+    ]
+  },
+  {
+    "title": "Kitchen",
+    "author_line": "Banana Yoshimoto",
+    "genre": "Japanese literary novella",
+    "cart_chars": "Mikage Sakurai",
+    "arc": "Begins with the death of her grandmother, her last living relative, leaving Mikage completely alone. Taken in by Yuichi and his trans mother Eriko, near-strangers who become an unexpected chosen family. Her transformation moves from isolation and grief through gradual reconnection to a final impulsive act of generosity (delivering katsudon to Yuichi in the middle of the night) that signals her full re-entry into life and relationship.",
+    "uht": "Recovery from grief does not come from resolving loss but from allowing unexpected people and unexpected forms of comfort to matter to us again.",
+    "themes": "grief and the process of recovery, chosen family vs. biological family, the kitchen as symbol of comfort and labor, the role of small rituals in healing, gender and identity (Eriko's trans identity as a form of self-creation), belonging without a fixed home, loneliness as sensitivity rather than failure, the courage required to accept help, loss compounding loss, food as connection and care, the domestic space as emotional sanctuary, resilience as quiet rather than dramatic, finding purpose through nurturing others, the relationship between place and selfhood, impermanence and learning to love what will not last.",
+    "clusters": "Cluster 3 (Loss and Resilience): Mikage's arc is one of the most direct recovery arcs in the course. Cluster 4 (Belonging): Her central question is where and with whom she belongs after losing everyone. Cluster 1 (Identity): Eriko's arc adds a powerful dimension of deliberate self- construction.",
+    "approaches": [
+      "Although Mikage is consumed by grief after losing her last family member, Yoshimoto shows that recovery begins not with resolution but with the willingness to accept comfort from unexpected places.",
+      "Although Mikage initially defines home as a physical location, her transformation reveals that belonging is something created through relationship and shared ritual rather than found in a place.",
+      "Although Eriko's death reopens Mikage's grief, Yoshimoto suggests that learning to hold loss without being destroyed by it is the highest form of resilience available to us.",
+      "Although the katsudon scene appears to be a small and impulsive gesture, Yoshimoto frames it as the moment Mikage chooses life over withdrawal: a quiet but total transformation."
+    ],
+    "quotes": [
+      "\"The place I like best in this world is the kitchen.\" (The opening line. Establishes the kitchen not as a domestic cliche but as a site of survival, comfort, and honest labor.)",
+      "\"In the world there are as many minds as there are people, and in each of those minds is a different kind of place.\" (On solitude and interior richness. Connects to Mikage's isolation and gradual opening toward others.)",
+      "\"Loneliness is a special feeling.\" (Yoshimoto reframes grief as something to move through rather than escape. Solitude is not weakness but attentiveness.)"
+    ],
+    "mistakes": [
+      "Treating the kitchen as a symbol of domesticity or gender rather than",
+      "Yoshimoto's specific symbol of comfort, labor, and survival.",
+      "Underusing Eriko: her life and death are central to Mikage's arc, not peripheral.",
+      "Writing only about Mikage's grief rather than tracing the specific moments where she begins to choose life again."
+    ]
+  },
+  {
+    "title": "Paul's Case",
+    "author_line": "Willa Cather",
+    "genre": "American realist short story (1905)",
+    "cart_chars": "Paul",
+    "arc": "Paul despises his ordinary Pittsburgh life, his street, his school, the respectable faces around him. He steals money and escapes to New York, briefly inhabiting the glamorous life he believes is his true one. When his theft is discovered, he throws himself in front of a train rather than return to ordinariness. His arc is not a recovery: it is a refusal, and Cather asks us to hold both sympathy and critique.",
+    "uht": "A self built entirely on fantasy and contempt for ordinary life cannot survive contact with reality, and the tragedy is not the fall but the failure to build anything real along the way.",
+    "themes": "the danger of living entirely in fantasy, alienation from one's environment, beauty and art as escape rather than creation, class envy and its distortions, the impossibility of a self built on contempt, nonconformity without construction, the gap between who we imagine we are and who we are capable of becoming, the high cost of refusing ordinary life, the relationship between sensitivity and self-destruction, performance as substitute for identity, isolation chosen and isolation suffered, the American Dream's darker logic, what it means to want beauty without being able to create it, the tragic consequences of self-deception, the limits of imagination as a survival tool.",
+    "clusters": "Cluster 1 (Identity): Paul's tragedy is his complete inability to know himself accurately. Cluster 5 (Legacy): Paul never builds anything, never creates, only consumes. Cluster 4 (Belonging): Paul is constitutionally unable to belong anywhere, and he is partly responsible for that.",
+    "approaches": [
+      "Although Paul's desire for beauty and refinement appears to elevate him above his surroundings, Cather reveals that his contempt for ordinary life prevents him from building any real one in its place.",
+      "Although Paul's escape to New York seems like an act of self-actualization, Cather shows that a self constructed entirely on fantasy cannot survive its first encounter with reality.",
+      "Although Paul is drawn powerfully to art and beauty, his tragedy lies in his inability to create: he can only consume, and when consumption becomes impossible, so does living.",
+      "Although readers may sympathize with Paul's sensitivity, Cather refuses to fully romanticize him: his contempt and self-deception are as much a part of his portrait as his longing."
+    ],
+    "quotes": [
+      "\"It was a losing game in the end, it seemed, this struggle; and Paul dropped back into the immense design of things.\" (Paul's death reframed as surrender and release.)",
+      "\"He felt a sudden sickness of hatred for the whole cellar full of respectable faces.\" (Paul's defining contempt. His alienation is not passive: it is active and chosen.)",
+      "\"He had always been tormented by fear, a sort of apprehensive dread that had an almost photographic clearness.\" (His imagination both illuminates and destroys him.)"
+    ],
+    "mistakes": [
+      "Romanticizing Paul's death as a tragic victory rather than analyzing it as the consequence of his specific failures.",
+      "Failing to engage with Cather's ambivalence: the story asks for sympathy and critique simultaneously, not one or the other.",
+      "Using Paul as a symbol of artistic sensitivity without grounding the argument in his actual choices and their costs."
+    ]
+  },
+  {
+    "title": "Death of a Salesman",
+    "author_line": "Arthur Miller",
+    "genre": "American tragedy",
+    "arc": "Oscillates between present failure and idealized memories. His arc is a tragic refusal: he cannot revise his self-image to match his reality. His suicide is his last delusion, a belief that insurance money will give Biff the start he never had, that death will finally prove he was \"well-liked.\" Transformation Arc (Biff): Moves from complicity in Willy's mythology, through the traumatic discovery of Willy's affair, to genuine self-reckoning in which he sees both himself and his father clearly. His transformation is the only successful one in the play, and Willy cannot witness it.",
+    "uht": "When we build our identity on a myth rather than honest self-knowledge, we trap not only ourselves but the people who love us inside that myth as well.",
+    "themes": "the American Dream and its casualties, illusion vs. honest self- knowledge, the father-son relationship as a site of inheritance and damage, legacy and what we actually leave behind, the myth of being \"well-liked,\" the cost of refusing to face failure, masculinity and its performance, the gap between aspiration and reality, loyalty that becomes a trap, the difference between love and expectation, what it means to build something real, time and the distortion of memory, capitalism and the disposable worker, self-deception passed down through generations, the tragedy of partial insight. 18",
+    "clusters": "Cluster 5 (Legacy): Willy is obsessed with what he will leave behind, and his understanding of legacy is entirely wrong. Cluster 1 (Identity): Biff's arc is a masterclass in the painful process of accurate self-knowledge. Cluster 4 (Belonging): A sustained critique of the social mythology that tells men what they are supposed to be.",
+    "approaches": [
+      "Although Willy believes that being well-liked is the foundation of success, Miller reveals this philosophy destroys his career, his self-worth, and his relationships with both sons.",
+      "Although Willy sacrifices everything for the American Dream, his tragedy lies not in failure but in his refusal to recognize the dream was always a lie constructed to keep men like him compliant.",
+      "Although Biff ultimately reaches honest understanding of himself and his father, Willy's suicide prevents him from witnessing this recovery: Miller's darkest statement about the cost of sustained self-deception.",
+      "Although Willy's love for his sons is genuine, Miller shows that love expressed through the transmission of false myths is one of the most damaging forms of inheritance."
+    ],
+    "quotes": [
+      "\"He had the wrong dreams. All, all wrong.\" (Biff's verdict on his father. The play's thematic argument stated with devastating simplicity.)",
+      "\"A man is not a piece of fruit! You can't eat the orange and throw the peel away!\" (Willy's protest against disposability. Dignity colliding with economic logic that has already discarded him.)",
+      "\"I am not a dime a dozen! I am Willy Loman, and you are Biff Loman!\" (Willy's insistence on significance in a world that stopped caring. Pathetic and heartbreaking simultaneously.)",
+      "\"I still feel kind of temporary about myself.\" (Biff's honest self-assessment before his transformation. He knows he has not yet built something real.)"
+    ],
+    "mistakes": [
+      "Writing Willy as simply a victim of capitalism without engaging with his own role in constructing and maintaining the myth.",
+      "Using Biff as CART character but failing to trace his arc with enough specificity (the discovery of the affair is the hinge, not the end).",
+      "Treating the flashback sequences as memories rather than analyzing them as distortions that reveal what Willy needs to believe."
+    ]
+  },
+  {
+    "title": "The Yellow Wallpaper",
+    "author_line": "Charlotte Perkins Gilman",
+    "genre": "American Gothic and feminist fiction (1892)",
+    "cart_chars": "The narrator (Jane, though the name is used only once and ambiguously)",
+    "arc": "A woman prescribed \"rest cure\" and isolation for a nervous condition is confined to a room with yellow wallpaper by her physician husband. Her transformation moves from polite compliance through growing obsession with the wallpaper's pattern to a final terrifying identification with the woman she believes is trapped behind it. She \"creeps\" around the room over her collapsed husband at the story's end: a liberation that is also a complete breakdown.",
+    "uht": "When we silence the parts of ourselves that most need expression, those parts do not disappear: they find another way out.",
+    "themes": "confinement and its psychological consequences, creativity suppressed and creativity distorted, the medicalization of women's inner lives, power within marriage and domestic space, the cost of enforced passivity, self-expression as survival and as danger, the line between perception and delusion, the body as a site of control, the unreliable narrator as a formal choice, patriarchal authority and its limits, identity fragmented by isolation, the double as a psychological device, liberation that looks like madness, the relationship between writing and mental health, what it means to be truly seen.",
+    "clusters": "Cluster 1 (Identity): The narrator's disintegration is paradoxically the only moment she acts entirely on her own terms. Cluster 2 (Moral Obligation): John believes he is doing right; Gilman asks what obligation looks like when exercised without listening. Cluster 3 (Loss and Resilience): The story complicates resilience: the narrator's \"recovery\" is also her destruction.",
+    "approaches": [
+      "Although John believes his prescription of rest and isolation is an act of care, Gilman reveals that silencing a person's inner life in the name of their health is its own form of violence.",
+      "Although the narrator's obsession with the wallpaper appears to be a symptom of breakdown, Gilman suggests it is also the only avenue left to her for expression, imagination, and finally action.",
+      "Although the narrator's final state could be read as madness, Gilman frames it as a dark and partial liberation: the moment she stops performing wellness for others and begins to act entirely for herself.",
+      "Although John presents himself as a loving and rational authority, Gilman shows that authority exercised without curiosity or listening is indistinguishable from control."
+    ],
+    "quotes": [
+      "\"I am getting angry enough to do something desperate. To jump out of the window would be admirable exercise and relief.\" (The narrator's suppressed rage surfacing. Her \"madness\" has logic and direction.)",
+      "\"I don't like to look out of the windows even -- there are so many of those creeping women, and they creep so fast.\" (The projection of her own trapped self onto the landscape. Her interior state has colonized the outside world.)",
+      "\"I've got out at last, in spite of you and Jane!\" (The story's final line. A moment of triumph, terror, and total ambiguity: who is Jane? What has been escaped?)",
+      "\"John laughs at me, of course, but one expects that in marriage.\" (Establishes the domestic power dynamic with devastating casualness. The narrator accepts dismissal as normal.)"
+    ],
+    "mistakes": [
+      "Diagnosing the narrator rather than analyzing her as a literary character whose transformation Gilman has deliberately constructed.",
+      "Treating John as simply a villain rather than analyzing what Gilman is saying about well-intentioned authority.",
+      "Ignoring the formal dimension: the narrator's writing is itself an act of resistance, which is why John forbids it."
+    ]
+  },
+  {
+    "title": "The Kite Runner",
+    "author_line": "Khaled Hosseini",
+    "genre": "Novel",
+    "cart_chars": "Amir (primary), Hassan (secondary)",
+    "arc": "Begins as a privileged, insecure boy in Kabul who witnesses the assault of his closest friend Hassan and says nothing. Flees to America with his father, carrying guilt he cannot name. Returns to Taliban-controlled Afghanistan decades later to rescue Hassan's son Sohrab. His arc moves from cowardice and self-deception to a hard-won, incomplete but genuine act of moral courage.",
+    "uht": "Guilt left unconfronted does not fade with time: it shapes everything we become until we find the courage to face it.",
+    "themes": "guilt and the weight of moral cowardice, the possibility and limits of redemption, loyalty and its betrayal, the father-son relationship as a site of love and damage, ethnic and class privilege and its costs, the intersection of personal and political trauma, the violence of silence and complicity, self-deception as a survival mechanism, the long reach of childhood wounds, sacrifice and what it demands of us, belonging across cultures and borders, the relationship between witnessing and responsibility, courage as something learned rather than innate, the cost of running from what we have done, forgiveness as something we give ourselves as much as others.",
+    "clusters": "Cluster 2 (Moral Obligation and Action): The assault and Amir's failure to intervene is the novel's moral hinge. Every subsequent choice flows from that moment. Cluster 1 (Identity and Self-Knowledge): Amir cannot know who he is until he confronts what he did. His entire adult identity is built on avoidance. Cluster 3 (Loss, Recovery, and Resilience): The novel traces the long arc of recovery from guilt, and asks whether full recovery is even possible.",
+    "approaches": [
+      "Although Amir's guilt over Hassan's assault drives him away from Afghanistan, Hosseini reveals that true redemption requires returning to precisely the place and moment we most want to forget.",
+      "Although Amir believes his betrayal of Hassan was rooted in fear, Hosseini suggests it was also rooted in the privilege and class hierarchy that had always separated them, making the moral failure both personal and systemic.",
+      "Although Amir's rescue of Sohrab appears to redeem him, Hosseini refuses to make that redemption clean: the damage done to Hassan cannot be undone, and the novel insists on the difference between atonement and absolution.",
+      "Although Baba appears as a model of strength and courage, his own concealed betrayal reveals that the father Amir was always trying to impress was himself shaped by the same failures Amir inherited."
+    ],
+    "quotes": [
+      "\"There is a way to be good again.\" (The novel's animating hope. Rahim Khan's words to Amir become the moral engine of the second half.)",
+      "\"For you, a thousand times over.\" (Hassan's unconditional loyalty: the standard against which all of Amir's subsequent choices are measured.)",
+      "\"I thought about Hassan's harelip. I thought about that winter day in 1975. I thought about the kite.\" (The way guilt works: surfacing in fragments, attached to objects rather than clean memory.)",
+      "\"It may be unfair, but what happens in a few days, sometimes even a single day, can change the course of a whole lifetime.\" (On the weight of a single moment of inaction.)"
+    ],
+    "mistakes": [
+      "Treating the kite running scenes as purely symbolic without analyzing what the kite specifically represents for Amir at each stage of his transformation.",
+      "Resolving the essay too neatly: Hosseini does not offer full redemption, and essays that claim Amir is fully redeemed miss the novel's moral complexity.",
+      "Underanalyzing Hassan as a character in his own right rather than purely as a foil whose function is to illuminate Amir's guilt."
+    ]
+  },
+  {
+    "title": "Brave New World",
+    "author_line": "Aldous Huxley",
+    "genre": "Dystopian novel",
+    "cart_chars": "Bernard Marx (primary)",
+    "arc": "Begins as a dissatisfied outsider who craves the belonging he is conditioned not to quite achieve. Brief celebrity makes him complacent. When John's arrival makes Bernard popular, he chooses belonging over integrity. His arc is a failure of nerve: he has the capacity for resistance but not the courage. CART Character(s): John the Savage (primary) Transformation Arc: Raised on Shakespeare and longing for a world of genuine feeling, John arrives in the World State and is destroyed by it. He cannot reconcile his romanticized expectations with a society where suffering has been abolished at the cost of everything that makes suffering meaningful. His arc ends in self-flagellation and suicide.",
+    "uht": "A life from which suffering, struggle, and genuine choice have been removed is not a life made better: it is a life made empty.",
+    "themes": "the cost of eliminating suffering, freedom vs. stability, the right to be unhappy, individuality under totalizing systems, consumerism and its spiritual emptiness, conditioning as a form of violence, the relationship between art and authentic feeling, the danger of sacrificing depth for comfort, identity in a society designed to prevent it, the savage as both romantic ideal and tragic failure, the function of Shakespeare as a counter- text, soma as metaphor for numbing, the paradox of a perfect society, resistance and its limits, what it means to be fully human.",
+    "clusters": "Cluster 1 (Identity and Self-Knowledge): Both Bernard and John are defined by their inability to fit the identity the system has constructed for them. Cluster 5 (Legacy and Purpose): John's suicide is a refusal to live without meaning. The novel asks what purpose looks like when society has abolished the need for it. Cluster 2 (Moral Obligation and Action): Mustapha Mond's conversation with John is the novel's philosophical core: the Controller knows the cost of stability and has chosen it anyway.",
+    "approaches": [
+      "Although the World State appears to offer happiness, Huxley reveals that happiness achieved through the elimination of struggle, art, and genuine relationship is indistinguishable from a sophisticated form of death.",
+      "Although Bernard initially appears to be the novel's moral conscience, his transformation reveals that dissatisfaction alone is not enough to sustain resistance: without courage, critique collapses into conformity.",
+      "Although John arrives in the World State with romantic ideals about beauty and suffering, Huxley suggests his tragedy lies not in the World State's failure to match his ideals but in the impossibility of those ideals surviving contact with any reality.",
+      "Although soma appears to be a benevolent tool for managing unhappiness, Huxley frames it as the novel's central symbol of what is lost when human beings are protected from the full range of their own experience."
+    ],
+    "quotes": [
+      "\"But I don't want comfort. I want God, I want poetry, I want real danger, I want freedom, I want goodness. I want sin.\" (John's declaration to Mustapha Mond. The clearest statement of what the World State has abolished.)",
+      "\"Stability isn't nearly so spectacular as instability. And being contented has none of the glamour of a good fight against misfortune.\" (Mond on the trade-off. He understands exactly what has been sacrificed.)",
+      "\"Everyone belongs to everyone else.\" (The World State's conditioning slogan. Captures the erasure of individual attachment and genuine love.)",
+      "\"You can't consume much if you sit still and read books.\" (On consumerism as the World State's true religion. Art and contemplation are threats to the economic order.)"
+    ],
+    "mistakes": [
+      "Choosing Bernard as the CART character without acknowledging that his arc is one of failure rather than growth: he does not transform into something better.",
+      "Treating the novel as purely a political allegory without tracing the specific psychological transformation of the chosen character.",
+      "Using John as the CART character but framing his suicide as heroic rather than analyzing it as the tragic consequence of his inability to find a livable position between idealism and reality."
+    ]
+  },
+  {
+    "title": "Persepolis",
+    "author_line": "Marjane Satrapi",
+    "genre": "Graphic novel and memoir",
+    "cart_chars": "Marji (Marjane Satrapi as child and young adult)",
+    "arc": "Begins as a precocious, politically engaged child in pre- revolutionary Iran, shaped by a progressive family and a fierce sense of justice. The Islamic Revolution strips away the freedoms she has known. Sent to Vienna as a teenager for her own safety, she experiences isolation, poverty, and failed relationships. Returns to Iran, attempts to reintegrate, and ultimately leaves permanently. Her transformation is not a single arc but a series of ruptures: each time she tries to belong, the world she belongs to is destroyed or unavailable to her.",
+    "uht": "Identity is not something we discover once: it is something we reconstruct repeatedly in response to the losses and displacements that living forces on us.",
+    "themes": "identity formation under political repression, the cost of exile and displacement, the relationship between private life and public history, girlhood and the politics of the body, cultural belonging across multiple worlds, the loss of childhood innocence to political violence, resistance as both dangerous and necessary, the failure of idealism when confronted with systemic power, grief and the loss of home, the function of humor and irreverence as survival, family as a source of both strength and guilt, the paradox of freedom abroad paired with alienation, self- reinvention as both adaptation and loss, the graphic novel form as a way of rendering interiority, bearing witness as a political act.",
+    "clusters": "Cluster 1 (Identity and Self-Knowledge): Marji's central question across the whole narrative is who she is when every context she has defined herself within is taken away. Cluster 4 (Belonging and Social Pressure): She belongs nowhere fully: too westernized for Iran, too Iranian for Europe. Cluster 3 (Loss, Recovery, and Resilience): The memoir is structured around a series of losses and partial recoveries, none of which fully restore what was taken.",
+    "approaches": [
+      "Although Marji begins the narrative with a clear sense of identity rooted in family, politics, and place, Satrapi shows that every displacement requires her to rebuild that identity from fragments.",
+      "Although Marji's exile in Vienna is framed as an act of protection, Satrapi reveals that the safety it offers comes at the cost of belonging, and that belonging to nothing is its own form of violence.",
+      "Although Marji frequently uses humor and irreverence to navigate oppression, Satrapi suggests these are not merely coping mechanisms but acts of resistance: refusing to let the regime define the terms of her inner life.",
+      "Although Marji returns to Iran hoping to recover a sense of home, Satrapi shows that the home she left no longer exists, and the real transformation is learning to live without the possibility of return."
+    ],
+    "quotes": [
+      "\"I was born with religion.\" (The opening of the graphic novel. Establishes faith as both personal and political from the very first page.)",
+      "\"I was finally free.\" (Said upon leaving Iran, but Satrapi immediately undercuts it: freedom without belonging is its own trap.)",
+      "\"One must forgive but never forget.\" (Marji's grandmother's wisdom. The tension between forgiveness and memory runs throughout the text.)",
+      "\"I had survived the revolution, the war, the bombs, and prison. I had survived everything.\" (Survival as both triumph and burden.)"
+    ],
+    "mistakes": [
+      "Treating the graphic novel form as incidental rather than analyzing how Satrapi uses black-and-white imagery and panel structure as deliberate narrative choices.",
+      "Focusing only on the political context without tracing Marji's specific interior transformation.",
+      "Resolving Marji's arc as triumphant departure rather than acknowledging the grief and ambivalence Satrapi builds into the ending."
+    ]
+  },
+  {
+    "title": "La La Land",
+    "author_line": "Damien Chazelle",
+    "genre": "Musical drama film (2016)",
+    "cart_chars": "Mia Dolan (primary)",
+    "arc": "Begins as an aspiring actress repeatedly rejected by the industry, clinging to a dream she is starting to lose faith in. Her relationship with Sebastian briefly sustains her, but it is ultimately her willingness to stake everything on a one-woman show, and survive its apparent failure, that transforms her. Years later she has achieved what she wanted: the cost is the relationship. CART Character(s): Sebastian Wilder (secondary) Transformation Arc: Begins as an idealistic jazz purist who refuses to compromise his vision. Gradually compromises: joins a commercial band for financial stability and to support Mia. Achieves a version of success but at the cost of what made him interesting. His arc is a quieter tragedy than Mia's.",
+    "uht": "The dreams we pursue most fiercely sometimes require us to sacrifice the relationships that made us brave enough to pursue them.",
+    "themes": "artistic ambition and its personal cost, the tension between love and individual purpose, nostalgia as both inspiration and trap, the gap between the dream and its achievement, compromise as a form of self-loss, Los Angeles as a symbol of manufactured hope, the relationship between art and authenticity, what we give up to become who we wanted to be, the idealization of the past, bittersweet success and what it actually feels like, the role of a partner in enabling a dream, endings that are not failures, sacrifice without resentment, the cost of making it, time and the roads not taken.",
+    "clusters": "Cluster 5 (Legacy and Purpose): Both Mia and Sebastian are driven by a vision of the life they want to build. The film asks what that vision costs. Cluster 1 (Identity and Self-Knowledge): Mia's transformation is ultimately about discovering who she is when stripped of the relationship that defined her. Cluster 3 (Loss, Recovery, and Resilience): The epilogue asks whether the version of themselves they became was worth what they gave up to get there.",
+    "approaches": [
+      "Although Mia and Sebastian's relationship appears to be the film's emotional center, Chazelle reveals that its real subject is what each person becomes in the absence of the other: love as a catalyst, not a destination.",
+      "Although Sebastian's compromises appear to be acts of love and maturity, Chazelle frames them as a slow surrender of identity: he achieves stability but loses the passionate conviction that made him worth loving.",
+      "Although the film's epilogue offers Mia the success she dreamed of, Chazelle refuses to frame this as unambiguous triumph: the imagined alternate life in the final sequence makes clear that something real was also lost.",
+      "Although La La Land uses the conventions of the Hollywood musical, Chazelle subverts them by refusing the genre's traditional happy ending, suggesting that the most honest stories about ambition cannot also be love stories."
+    ],
+    "quotes": [
+      "\"Here's to the ones who dream, foolish as they may seem.\" (Mia's audition song. The film's thesis about the cost and necessity of artistic ambition.)",
+      "\"You're a barista who's obsessed with dead people.\" (Sebastian to Mia, early in the film. The wry self-awareness about the romanticism of its protagonists.)",
+      "\"Yes you are.\" (The relationship's function: to keep each other believing until belief becomes unnecessary.)",
+      "\"I'm always going to love you.\" (The epilogue. Love and loss held together without resolution. The film refuses to make the goodbye clean.)"
+    ],
+    "mistakes": [
+      "Reading the epilogue as sad or as a failure rather than analyzing Chazelle's deliberate ambivalence: Mia has what she wanted, and the film asks whether that is enough.",
+      "Choosing Sebastian as the CART character without enough material to sustain a full arc: his transformation is real but less developed than Mia's.",
+      "Focusing on the romance rather than tracing the individual transformation of the chosen character."
+    ]
+  },
+  {
+    "title": "Whiplash",
+    "author_line": "Damien Chazelle",
+    "genre": "Psychological drama film (2014)",
+    "cart_chars": "Andrew Neiman (primary)",
+    "arc": "Begins as a driven but insecure young drummer who wants to be one of the greats. Under Fletcher's abusive mentorship, he sacrifices his relationship, his wellbeing, and his sense of self to the pursuit of perfection. The final sequence is deliberately ambiguous: Andrew achieves a transcendent performance, but the film refuses to confirm whether this represents triumph or the completion of his destruction. CART Character(s): Terence Fletcher (secondary) Transformation Arc: Presents himself as a teacher who pushes students toward greatness through cruelty. His transformation is a revelation rather than a change: we come to understand that his methods are not pedagogically justified but personally driven by his own frustrated greatness and need for control.",
+    "uht": "The pursuit of greatness at any cost risks destroying not just the person pursuing it but the very thing that made greatness worth wanting.",
+    "themes": "ambition and its psychological cost, the relationship between suffering and artistic achievement, mentor as abuser, the line between discipline and destruction, identity consumed by a single goal, the sacrifice of relationships for art, what greatness actually requires vs. what we believe it requires, the seduction of approval from a cruel authority, trauma as a driver of performance, control and submission, the cost of needing to be the best, whether the end justifies the means, masculinity and toughness as performance, the question of whether Fletcher made Andrew or destroyed him, the ambiguity of success.",
+    "clusters": "Cluster 1 (Identity and Self-Knowledge): Andrew's arc is about what happens to a self when it is entirely subsumed by a single ambition. Cluster 2 (Moral Obligation and Action): Fletcher's methods raise sustained questions about what obligation a teacher has to a student's humanity rather than just their talent. Cluster 5 (Legacy and Purpose): The film asks what kind of legacy is built on destruction, and whether a performance achieved through trauma counts as greatness.",
+    "approaches": [
+      "Although Andrew initially experiences Fletcher's abuse as a challenge to overcome, Chazelle reveals that the drive to satisfy a cruel authority is itself a form of psychological damage rather than genuine artistic ambition.",
+      "Although the final performance appears to be Andrew's triumph, Chazelle frames it as profoundly ambiguous: Andrew has achieved something extraordinary, but at the cost of everything that made him a person rather than a performer.",
+      "Although Fletcher justifies his methods by pointing to the greatness they occasionally produce, Chazelle shows that the students who survive Fletcher do so despite his cruelty rather than because of it.",
+      "Although Andrew sacrifices his relationship with Nicole for his art, Chazelle suggests this sacrifice does not ennoble him: it simply leaves him more alone and more dependent on the approval of a man who does not respect him."
+    ],
+    "quotes": [
+      "\"There are no two words in the English language more harmful than good job.\" (Fletcher's philosophy. The argument for cruelty as pedagogy, stated at its most seductive.)",
+      "\"I will never apologize for how I push my students.\" (Fletcher's self-justification. Positions abuse as method.)",
+      "\"I think you're a drummer.\" (The most significant compliment Fletcher offers. Its rarity is what makes Andrew so hungry for it.)",
+      "\"Not quite my tempo.\" (Fletcher's recurring power move. Establishes his control over the terms of success and failure.)"
+    ],
+    "mistakes": [
+      "Treating the final scene as a clear triumph rather than engaging with Chazelle's deliberate ambiguity about what Andrew has actually achieved.",
+      "Choosing Fletcher as the CART character without a clear transformation arc: his function is primarily to reveal Andrew's arc rather than to undergo his own.",
+      "Arguing that Fletcher's methods are effective or justified rather than analyzing the film's more complex argument about the relationship between cruelty and achievement."
+    ]
+  },
+  {
+    "title": "Boy",
+    "author_line": "Taika Waititi",
+    "genre": "Dramatic comedy film (2010)",
+    "cart_chars": "Boy (Alamein Jr.) (primary)",
+    "arc": "Begins as an 11-year-old Maori boy in rural New Zealand living with his grandmother, sustained by a fantasy version of his absent father. His father Alamein Sr. returns from prison, and Boy's idealized image of him is slowly dismantled by reality. By the film's end Boy has not only lost the fantasy but has stepped into the role of emotional caretaker for his younger brother Rocky, recognizing his father for who he actually is. His arc moves from fantasy-dependent child to a boy beginning to parent himself.",
+    "uht": "The stories we tell ourselves about the people we love protect us until they do not: growth requires the grief of seeing clearly.",
+    "themes": "the father-son relationship and its mythologies, the loss of childhood idealization, growing up too fast in the absence of reliable adults, Maori identity and cultural pride, the function of fantasy as a coping mechanism, the cost of loving someone who cannot be what you need, resilience built without adult support, the relationship between storytelling and survival, sibling bonds as substitute family, disappointment as a form of knowledge, the gap between the parent we imagine and the parent we have, community and belonging in rural New Zealand, humor as a way of holding pain, self-reliance as both strength and loss, the moment a child stops being a child.",
+    "clusters": "Cluster 1 (Identity and Self-Knowledge): Boy's arc is fundamentally about the painful process of replacing a fantasy self-concept with an accurate one. Cluster 3 (Loss, Recovery, and Resilience): The film traces the specific losses of childhood idealization and asks what grows in their place. Cluster 4 (Belonging and Social Pressure): Boy's relationship to his community, his culture, and his absent father all shape his sense of who he is and where he belongs.",
+    "approaches": [
+      "Although Boy worships his father as a hero, Waititi reveals that the fantasy is not innocent: it allows Boy to avoid the grief of knowing the truth, and that avoidance has its own costs.",
+      "Although Alamein Sr. is presented with humor and affection, Waititi refuses to excuse his failures: the film holds both the love Boy has for his father and the damage that love causes.",
+      "Although Boy's fantasy life appears to be escapism, Waititi suggests it is also the creative and emotional resource that allows him to survive: the question is when imagination becomes a barrier to living.",
+      "Although the film ends without resolution or reunion, Waititi frames Boy's acceptance of his father's limitations as a genuine act of maturity: the child who stops needing the hero has become something more."
+    ],
+    "quotes": [
+      "\"I just wanted you to be proud of me.\" (The emotional core of Boy's arc. Everything he does is in service of this unspoken need.)",
+      "\"My dad's not a loser. He's just... finding himself.\" (Boy's defense of his father. The fantasy is still intact here, but the cracks are showing.)",
+      "\"That's the thing about being a kid, you just believe whatever people tell you.\" (Boy's retrospective narration. The film's most direct statement about the arc from belief to knowledge.)",
+      "\"Sometimes I think about that day and how different things might have been.\" (The elegiac quality of the ending. Loss acknowledged without bitterness.)"
+    ],
+    "mistakes": [
+      "Treating the film's humor as evidence that the subject matter is light: Waititi uses comedy to approach genuinely painful material, and essays that miss this miss the film's emotional depth.",
+      "Focusing on Alamein Sr. as the character of analysis rather than keeping Boy himself as the center of the transformation arc.",
+      "Underanalyzing Rocky: his relationship with Boy is one of the film's most important dynamics and reveals how Boy has internalized the parenting role his father has abandoned."
+    ]
+  },
+  {
+    "title": "Jojo Rabbit",
+    "author_line": "Taika Waititi",
+    "genre": "Satirical war drama film (2019)",
+    "cart_chars": "Jojo Betzler (primary)",
+    "arc": "Begins as a fiercely devoted ten-year-old member of the Hitler Youth, whose imaginary friend is a buffoonish version of Hitler himself. The discovery that his mother is hiding a Jewish girl named Elsa in their walls forces a slow and painful confrontation with the ideology he has been raised to believe. By the film's end Jojo has lost his mother, his imaginary friend, and his certainty: what remains is something more honest and more fragile.",
+    "uht": "Hatred is always taught, never innate: and the hardest thing a person can do is unlearn what they were given before they were old enough to question it.",
+    "themes": "indoctrination and its undoing, the relationship between ideology and identity, childhood innocence weaponized by the state, the process of unlearning hatred, grief as a catalyst for change, love as a counter to propaganda, the cost of seeing through a belief system that has structured your entire world, satire as a tool for approaching atrocity, friendship across lines of dehumanization, the mother-child relationship as a moral anchor, courage in the absence of certainty, the child as moral lens, the violence of conformity, what remains after ideology collapses, becoming human in an inhuman system.",
+    "clusters": "Cluster 1 (Identity and Self-Knowledge): Jojo's entire identity is constructed by the Nazi state. His arc is the dismantling of that construction and the terrifying question of what he is without it. Cluster 2 (Moral Obligation and Action): The film repeatedly asks what obligation Jojo has to Elsa, to his mother, and to his own emerging conscience when those obligations conflict with everything he has been taught. Cluster 3 (Loss, Recovery, and Resilience): The film is structured around a series of losses: each one strips away another layer of ideology and forces Jojo into more honest contact with the world.",
+    "approaches": [
+      "Although Jojo begins the film as a committed young Nazi, Waititi insists he is not a monster but a child: the film's argument is that ordinary children become capable of hatred when the adults around them teach it.",
+      "Although Elsa initially appears as a device to challenge Jojo's ideology, Waititi develops her into a fully realized character whose own grief and resilience are central to the film's moral argument.",
+      "Although Jojo's imaginary Hitler is played for comedy, Waititi uses the device to reveal the absurdity of the ideology from the inside: the imaginary friend is not a neutral figure but a projection of everything Jojo has been taught to want.",
+      "Although Jojo's transformation appears to accelerate after his mother's death, Waititi shows that the process began much earlier: grief does not cause the change so much as it removes the last barrier to what Jojo already knew."
+    ],
+    "quotes": [
+      "\"You're not a Nazi, Jojo. You're a ten-year-old kid who likes dressing up in a funny uniform and wants to be part of a club.\" (Rosie's assessment of her son. The film's most direct statement about the relationship between performance and belief.)",
+      "\"Isn't it strange that we can feel something for people we've never met?\" (Elsa to Jojo. The moment the ideology begins to fracture: empathy has entered.)",
+      "\"They're scared. That's why they build walls and hate what they don't understand.\" (Rosie on fear as the engine of hatred. Her moral philosophy distilled.)",
+      "\"I'd rather have a boy who doesn't know what to do with himself than one who knows exactly what to do.\" (Rosie's implicit argument against the certainty that ideology offers.)"
+    ],
+    "mistakes": [
+      "Treating the film's humor as a reason to underestimate its seriousness: the satire is the argument, not a decoration on top of it.",
+      "Underanalyzing Rosie: she is not simply a plot device but the film's moral conscience, and her arc and choices deserve sustained analysis.",
+      "Resolving Jojo's transformation too neatly: Waititi is careful not to suggest that",
+      "Jojo has become fully enlightened. What he has become is open, uncertain, and more honestly himself."
+    ]
+  },
+  {
+    "title": "Beautiful Boy",
+    "author_line": "Felix Van Groeningen",
+    "genre": "Biographical drama film (2018)",
+    "cart_chars": "Nic Sheff (primary)",
+    "arc": "Begins as a gifted, beloved son whose addiction to crystal meth dismantles his relationships, his ambitions, and his sense of self across multiple cycles of recovery and relapse. His arc refuses the satisfying shape of a recovery narrative: there is no single transformative moment, only the ongoing, exhausting work of choosing to try again. CART Character(s): David Sheff (secondary) Transformation Arc: Begins as a loving, attentive father who believes that if he can just understand his son's addiction well enough, he can save him. His transformation is the slow and painful relinquishment of that belief: learning that love is not sufficient, and that his own survival requires accepting limits he cannot control.",
+    "uht": "Recovery is not a destination but a practice, and learning to love someone through addiction requires accepting that you cannot love them into recovery.",
+    "themes": "addiction and its cycles, the father-son relationship under strain, the limits of love as a rescue mechanism, recovery as non-linear, the self that addiction constructs vs. the self that existed before, grief without death, the cost of hope in the face of repeated relapse, the family system shaped by one member's addiction, guilt and its relationship to enabling, self-destruction and the people it takes with it, the relationship between trauma and substance use, identity fragmentation, what it means to keep choosing life, the gap between the person someone was and the person they have become, forgiveness as ongoing rather than completed.",
+    "clusters": "Cluster 3 (Loss, Recovery, and Resilience): The film's structure is the cycle of loss and attempted recovery, and it refuses to resolve that cycle into a clean arc. Cluster 1 (Identity and Self-Knowledge): Nic's arc is about losing and partially recovering a sense of self that addiction has dismantled. Cluster 2 (Moral Obligation and Action): David's arc raises sustained questions about what a parent owes a child in crisis, and where the obligation to help ends and the obligation to survive begins.",
+    "approaches": [
+      "Although Nic's addiction appears to begin as a choice, Van Groeningen shows that the disease logic of addiction makes the framework of choice increasingly inadequate: what begins as agency becomes compulsion.",
+      "Although David's love for Nic is genuine and sustained, the film reveals that love without boundaries enables as much as it supports: his transformation is learning the difference.",
+      "Although the film refuses to end with Nic fully recovered, Van Groeningen frames this not as failure but as honesty: the most truthful stories about addiction resist the satisfying arc of permanent cure.",
+      "Although Nic and David appear to be the film's dual protagonists, Van Groeningen structures their arcs to mirror each other: both must learn to accept the limits of what they can control."
+    ],
+    "quotes": [
+      "\"I love you and I'm not giving up on you, but I also can't let you destroy me.\" (David's impossible position made explicit. Love and self-preservation in direct tension.)",
+      "\"I don't know who I am anymore.\" (Nic at his lowest. The self that addiction has constructed is incompatible with any other version of him.)",
+      "\"No matter what, you're still my beautiful boy.\" (David to Nic. The title made literal: love that persists even when the person being loved has become unrecognizable.)",
+      "\"I just want to be normal.\" (Nic's articulation of what addiction has taken. Not greatness, just ordinary life.)"
+    ],
+    "mistakes": [
+      "Treating the film as a cautionary tale or anti-drug narrative rather than as a complex portrait of two people trying to survive an impossible situation.",
+      "Choosing Nic as the CART character without acknowledging that his arc resists the traditional transformation model: recovery is not his destination in the film but his ongoing practice.",
+      "Underanalyzing David's arc: his transformation from rescue-mode parent to someone learning to accept limits is as central to the film as Nic's addiction itself."
+    ]
+  },
+  {
+    "title": "The Painted Door",
+    "author_line": "Sinclair Ross",
+    "genre": "Short story (1939)",
+    "cart_chars": "Ann (primary)",
+    "arc": "Begins as a farm wife alone during a winter storm, waiting for her husband John who has gone to check on his father. Her isolation and longing are crystallized by the arrival of Steven, a neighbor. The story traces a single night in which loneliness, desire, and a moment of infidelity converge. By morning John is dead in the snow, and Ann understands that he came home in the night and saw. Her transformation is not moral growth but devastatingly clear self-knowledge: she sees exactly what she has done and what it cost.",
+    "uht": "The loneliness we cannot speak becomes the choice we cannot take back.",
+    "themes": "isolation and its psychological cost, the interior life of women in constrained circumstances, loneliness as a form of violence, marriage and what it fails to provide, desire and its consequences, guilt and the knowledge that arrives too late, the prairie landscape as an expression of emotional state, the cost of unspoken need, fidelity as both loyalty and trap, the moment a choice becomes irreversible, self-deception in the moment of decision, grief compounded by guilt, the relationship between physical environment and psychological state, what we owe the people who love us without complexity, the limits of endurance.",
+    "clusters": "Cluster 1 (Identity and Self-Knowledge): The story ends with Ann having the self-knowledge she avoided: she sees exactly who she is and what she did. Cluster 3 (Loss, Recovery, and Resilience): There is no recovery in this story: only the loss of John and the irrevocable knowledge of what caused it. Cluster 4 (Belonging and Social Pressure): Ann's isolation is not just geographical but social: the prairie world offers her no language for what she needs.",
+    "approaches": [
+      "Although Ann's infidelity with Steven appears to be an impulsive act born of loneliness, Ross shows it is also the culmination of years of unspoken need that John's devotion, however genuine, was incapable of meeting.",
+      "Although John appears throughout the story as a simple, devoted man, Ross frames his simplicity not as a flaw but as a tragic mismatch: his love is real, but it cannot reach Ann where she is.",
+      "Although Ann's choice appears to be about desire, Ross suggests it is more fundamentally about the desperate need to feel known: Steven offers not love but recognition, and Ann cannot resist it.",
+      "Although the painted door appears to be a small realistic detail, Ross makes it the story's moral crux: the white paint on John's hand is the evidence that Ann's self-deception is over."
+    ],
+    "quotes": [
+      "\"She felt the panic of one who has let slip some irretrievable moment.\" (Ann's recognition that she has passed a point of no return. The story's central emotional movement in a single sentence.)",
+      "\"It was the silence weighing on her that was the worst.\" (The prairie silence as psychological pressure. Setting and interiority made identical.)",
+      "\"She had not let him in.\" (The story's most devastating line in retrospect. Read forward it is a statement about the storm; read backward it is a verdict about the marriage.)",
+      "\"A man so devoid of suspicion, so incapable of understanding.\" (Ann's assessment of John. What she experiences as limitation is also the measure of his love.)"
+    ],
+    "mistakes": [
+      "Treating the story as a simple morality tale about infidelity rather than as a complex psychological portrait of isolation and unmet need.",
+      "Missing the significance of the painted door as the story's structural and moral pivot: the white paint is not incidental detail but the story's entire resolution.",
+      "Underanalyzing the prairie setting: Ross uses the physical landscape as an extension of Ann's psychological state, and failing to analyze this loses half the story's meaning."
+    ]
+  },
+  {
+    "title": "The Paper Menagerie",
+    "author_line": "Ken Liu",
+    "genre": "Short story (2011)",
+    "cart_chars": "Jack (primary)",
+    "arc": "Begins as a boy enchanted by his Chinese mother's gift of origami animals that come alive, a magic he shares only with her. As he grows older and becomes aware of the social cost of his mixed-race identity, he rejects his mother, her language, and her magic in favor of assimilation. After her death he discovers a letter she folded into one of the origami animals: the story she never told him about her life before America. His transformation is retrospective: he cannot repair the relationship, but he comes to understand, grieve, and finally inherit what she left him.",
+    "uht": "The parts of ourselves we reject in order to belong are often the parts that contain the most of who we actually are.",
+    "themes": "the cost of assimilation and cultural rejection, the mother-child relationship and its unspoken grief, immigrant experience and what it requires of identity, magic realism as a way of rendering love and loss, the gap between the parent's inner life and what the child can see, rejection as a form of self-harm, belonging at the cost of origin, grief that arrives after it is too late to act on, the letter as a device for posthumous understanding, language and cultural inheritance, what we owe the people who made us, the child's cruelty as a response to social pressure rather than genuine feeling, reconciliation through imagination rather than presence, the weight of what is left unsaid, love expressed through making.",
+    "clusters": "Cluster 1 (Identity and Self-Knowledge): Jack's arc is about learning to know himself through the mother he rejected: her story is part of his identity whether he accepts it or not. Cluster 3 (Loss, Recovery, and Resilience): The story traces a very specific form of grief: the loss of someone you pushed away and cannot call back. Cluster 4 (Belonging and Social Pressure): Jack's rejection of his mother is driven entirely by social pressure: the desire to belong to an American identity that has no room for what she represents.",
+    "approaches": [
+      "Although Jack rejects his mother's culture in order to belong, Liu shows that the rejection costs him the one relationship that offered him unconditional love: assimilation purchases belonging at the price of home.",
+      "Although Jack's mother never confronts him directly about his rejection of her, her letter reveals the depth of what she carried in silence: Liu suggests that her restraint was itself an act of love, refusing to burden a child with guilt he could not yet carry.",
+      "Although the magic of the origami animals appears to be the story's most distinctive element, Liu uses it to represent something precise: the mother's love is not abstract but made visible, physical, and alive, and Jack's rejection of the animals is his rejection of that love.",
+      "Although Jack's transformation arrives too late to repair anything, Liu frames retrospective understanding as its own form of recovery: grief that sees clearly is not wasted, even when action is impossible."
+    ],
+    "quotes": [
+      "\"Laohu, xiao laohu.\" (The mother's call to the paper tiger. The language Jack rejected is also the language in which he was most loved.)",
+      "\"I couldn't stand it anymore, the way you acted as if I was something to be ashamed of.\" (Jack's crushing statement to his mother. The moment he makes official what had been implicit.)",
+      "\"She wrote it in Chinese, of course. I couldn't read it then.\" (The letter's double irony: she wrote in the language he rejected, about the life he never asked to understand.)",
+      "\"All the magic I have left, I put into this.\" (The mother on her origami. Love made into a last physical act when all other forms of connection had been refused.)"
+    ],
+    "mistakes": [
+      "Treating the magic realism as decorative rather than analyzing it as the story's central metaphor for the mother's love and Jack's rejection of it.",
+      "Resolving Jack's arc as redemptive in a way the story does not support: he cannot undo what he did, and essays that soften this miss Liu's insistence on the irreversibility of certain choices.",
+      "Underanalyzing the letter: it is the story's structural and emotional center, and the decision to delay its revelation until after the mother's death is a precise narrative choice about what grief and understanding require of us."
+    ]
+  }
+]

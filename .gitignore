@@ -1,0 +1,13 @@
+# Separate project — hosted in its own repository
+shakespeare-guided-reading/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
