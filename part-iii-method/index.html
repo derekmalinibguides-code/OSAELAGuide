@@ -3,10 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Part III · How We Read & Write · OSA English Course Guide</title>
+  <title>Part III · Reading &amp; Writing Toolkit · OSA English Course Guide</title>
   <link rel="stylesheet" href="../assets/osa-course-guide.css">
 </head>
-<body class="page-dashboard" data-part="part-iii">
+<body class="page-section" data-part="part-iii">
+
+  <div class="progress-bar" id="progress" aria-hidden="true"></div>
 
   <header class="topbar">
     <a class="topbar-brand" href="../index.html">
@@ -26,82 +28,281 @@
     </nav>
   </header>
 
-  <header class="part-hero">
-    <p class="part-hero-eyebrow">Part III</p>
-    <h1 class="part-hero-title">How We Read & Write</h1>
-    <p class="part-hero-dek">Shared analytical method across grades, texts, and both assessment pathways.</p>
-    <div class="page-meta"><span class="pill pill-all">Students</span><span class="pill pill-print">Print core</span><span class="page-status">Outline / placeholder</span></div>
-  </header>
+  <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="side-nav">Sections</button>
 
-  <div class="dashboard-layout">
-    <div class="dashboard-main">
-      <div class="section-header">
-        <div class="section-pip"></div>
-        <h2 class="section-label">Sections</h2>
-        <div class="section-rule"></div>
-      </div>
-      <div class="section-list">
-        <a class="section-card available" href="01-analytical-contract.html">
-          <div class="card-num">01</div>
-          <div class="card-body">
-            <div class="card-title">The Analytical Contract</div>
-            <div class="card-desc">The core analytical standard across every assessment: Technique · Moment · Effect (T·M·E).</div>
-            <span class="card-time">3 content blocks · outline</span>
-          </div>
-        </a>
-        <a class="section-card available" href="02-annotation.html">
-          <div class="card-num">02</div>
-          <div class="card-body">
-            <div class="card-title">Annotation Habits</div>
-            <div class="card-desc">Moving beyond passive highlighting to write margin notes that produce arguable micro-claims.</div>
-            <span class="card-time">3 content blocks · outline</span>
-          </div>
-        </a>
-        <a class="section-card available" href="03-paragraph-architecture.html">
-          <div class="card-num">03</div>
-          <div class="card-body">
-            <div class="card-title">Paragraph Architecture</div>
-            <div class="card-desc">Our standard five-part paragraph model for high-scoring analytical essays in Alberta and IB.</div>
-            <span class="card-time">3 content blocks · outline</span>
-          </div>
-        </a>
-        <a class="section-card available" href="04-discussion.html">
-          <div class="card-num">04</div>
-          <div class="card-body">
-            <div class="card-title">Discussion Guidelines</div>
-            <div class="card-desc">Classroom norms for rigorous, respectful seminar discussions and active listening.</div>
-            <span class="card-time">2 content blocks · outline</span>
-          </div>
-        </a>
-        <a class="section-card available" href="05-film-as-text.html">
-          <div class="card-num">05</div>
-          <div class="card-body">
-            <div class="card-title">Film as Text</div>
-            <div class="card-desc">Cinematic vocabulary and visual literacy tools for treating film as a serious literary medium.</div>
-            <span class="card-time">3 content blocks · outline</span>
-          </div>
-        </a>
-        <a class="section-card available" href="06-literary-lenses.html">
-          <div class="card-num">06</div>
-          <div class="card-body">
-            <div class="card-title">Literary Lenses · Reference</div>
-            <div class="card-desc">A concise reference to formalist, psychological, social, and feminist critical reading lenses.</div>
-            <span class="card-time">2 content blocks · outline</span>
-          </div>
-        </a>
-      </div>
-    </div>
-    <aside class="dashboard-sidebar">
-      <div class="sidebar-panel">
-        <h2 class="col-heading">Part outline</h2>
-        <ul class="sidebar-outline"><li><strong>01</strong> The Analytical Contract — 3 blocks</li><li><strong>02</strong> Annotation Habits — 3 blocks</li><li><strong>03</strong> Paragraph Architecture — 3 blocks</li><li><strong>04</strong> Discussion Guidelines — 2 blocks</li><li><strong>05</strong> Film as Text — 3 blocks</li><li><strong>06</strong> Literary Lenses · Reference — 2 blocks</li></ul>
-      </div>
-      <div class="sidebar-panel sidebar-panel-dark">
-        <h2 class="col-heading">Status</h2>
-        <p class="sidebar-note">All sections are structural placeholders. Use this part index to review planned coverage before writing.</p>
-        <a class="sidebar-link" href="../index.html">← Back to guide home</a>
-      </div>
+  <div class="page-shell">
+    <aside class="side-nav" id="side-nav" aria-label="Guide sections">
+      <a class="side-nav-link" href="../index.html"><span class="side-nav-icon">⌂</span> Guide home</a>
+      <div class="side-nav-group-label">Parts</div>
+      <a class="side-nav-link side-nav-part" href="../part-i-program/index.html">Part I · How Our Program Works</a>
+      <a class="side-nav-link side-nav-part" href="../part-ii-pathways/index.html">Part II · Pathways · Alberta &amp; IB</a>
+      <a class="side-nav-link side-nav-part is-active" href="../part-iii-method/index.html">Part III · Reading &amp; Writing Toolkit</a>
+      <a class="side-nav-link side-nav-part" href="../part-iv-texts/index.html">Part IV · Texts &amp; Reading Program</a>
+      <a class="side-nav-link side-nav-part" href="../part-v-diploma/index.html">Part V · Diploma Exam Prep</a>
+      <a class="side-nav-link side-nav-part" href="../part-vi-ib/index.html">Part VI · IB Orientation</a>
+      <a class="side-nav-link side-nav-part" href="../part-vii-signature/index.html">Part VII · Signature Experiences</a>
+      <a class="side-nav-link side-nav-part" href="../part-viii-resources/index.html">Part VIII · Resources &amp; Appendices</a>
     </aside>
+
+    <main class="page-main">
+      <header class="page-header">
+        <p class="page-breadcrumb">Course Guide · <span>Part III</span></p>
+        <div class="page-header-watermark" aria-hidden="true">III</div>
+        <h1 class="page-title">Reading &amp; Writing Toolkit</h1>
+        <p class="page-subtitle">The analytical toolkit for every grade: margin annotations, five-part paragraphs, seminar discussions, film-as-text craft, and critical lenses.</p>
+        <div class="page-meta">
+          <span class="pill pill-all">All Students</span>
+        </div>
+      </header>
+
+      <div class="main-columns">
+        <div class="main-content">
+
+          <!-- 01 The Analytical Contract -->
+          <section class="content-block" id="analytical-contract">
+            <h2 class="content-heading">The core analytical standard</h2>
+            <div class="body-copy">
+              <blockquote class="pull-quote">Technique without effect is feature-spotting. Effect without technique is assertion.</blockquote>
+              <p>Across every assessment in high school English, strong marks reward the exact same contract:</p>
+              <ul class="content-list">
+                <li><strong>Description:</strong> What happens / what the text is about (plot summary alone is not analysis).</li>
+                <li><strong>Craft analysis:</strong> Named authorial choice + specific textual moment + argued reader effect.</li>
+              </ul>
+              <p><strong>Micro-claim (T · M · E):</strong> Technique · Moment · Effect — the smallest unit that still argues. Margin work and paragraph points should produce claims, not passive highlight colours.</p>
+            </div>
+          </section>
+
+          <section class="content-block" id="macro-vs-micro">
+            <h2 class="content-heading">Macro vs. micro authorial choices</h2>
+            <div class="body-copy">
+              <p><strong>Macro:</strong> Structure, narrative voice, chronology, and form — choices shaping the whole text.</p>
+              <p><strong>Micro:</strong> Syntax, diction, sound, and figurative language — fine-grain choices at the line and sentence level.</p>
+              <p>High-scoring analysis connects both levels: showing how sentence-level micro choices reinforce large-scale macro structures.</p>
+              <p><a class="content-link-card" href="https://ibguides.netlify.app/authorial-choice-checklist.html" target="_blank" rel="noopener">Open Authorial Choice Checklist (Shared Across Assessments) →</a></p>
+            </div>
+          </section>
+
+          <!-- 02 Annotation Habits -->
+          <section class="content-block" id="annotation-habits">
+            <h2 class="content-heading">What strong annotation produces</h2>
+            <div class="body-copy">
+              <p>Annotations should demonstrate thinking in conversation with the text: margin comments that summarize, question, track themes, define vocabulary, notice structural shifts, or name authorial craft.</p>
+              <p>Strong annotation tracks <strong>what</strong> the text is doing, <strong>how</strong> it does it, and <strong>why</strong> that matters (in the scene, across the work, and beyond the text), building evidence towards an argument rather than leaving isolated highlights.</p>
+            </div>
+          </section>
+
+          <section class="content-block" id="passage-analysis-stages">
+            <h2 class="content-heading">How to analyze a literary passage (3 stages)</h2>
+            <div class="body-copy">
+              <p>Literary analysis progresses through three distinct stages — the same habits that strong margin notes rehearse:</p>
+              <div class="table-wrap">
+                <table class="content-table verb-table">
+                  <thead>
+                    <tr><th>Stage</th><th>Focus</th><th>Key Questions</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>1. Comprehension</strong></td>
+                      <td>The whole text sequence</td>
+                      <td>Where/when is the setting? Who matters? What is the basic narrative arc from beginning to end?</td>
+                    </tr>
+                    <tr>
+                      <td><strong>2. Interpretation</strong></td>
+                      <td>Close reading of craft</td>
+                      <td>How do POV, imagery, syntax, symbolism, and foil contrasts create specific impressions or tensions?</td>
+                    </tr>
+                    <tr>
+                      <td><strong>3. Drawing conclusions</strong></td>
+                      <td>Synthesis &amp; claims</td>
+                      <td>What governing thematic argument emerges? What position does the author take on the core human question?</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <aside class="callout">
+            <p class="callout-title">The three stages in action</p>
+            <div class="callout-body">
+              <p><strong>Comprehension:</strong> Hare boasts; tortoise accepts; hare naps; tortoise wins.</p>
+              <p><strong>Interpretation:</strong> Hare’s nap reveals hubris (characterization); the steady plodding contrasted with bursts of speed creates structural tension (juxtaposition); the moral is stated directly at the close (authorial framing).</p>
+              <p><strong>Conclusion:</strong> Disciplined perseverance overcomes complacent privilege — a simple fable, but the exact same three-stage process scales to <em>Hamlet</em>, <em>The Great Gatsby</em>, or an unseen diploma poem.</p>
+            </div>
+          </aside>
+
+          <!-- 03 Paragraph Architecture -->
+          <section class="content-block" id="five-part-paragraph">
+            <h2 class="content-heading">The five-part paragraph architecture</h2>
+            <div class="body-copy">
+              <p>The standard paragraph structure across Alberta CART essays, IB written papers, and daily classroom analysis:</p>
+              <div class="table-wrap">
+                <table class="content-table verb-table">
+                  <thead>
+                    <tr><th>Element</th><th>Function</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>1. Claim</strong></td><td>Topic sentence advancing the central thesis or organizing prompt</td></tr>
+                    <tr><td><strong>2. Technique + evidence</strong></td><td>Named craft choice paired with quoted or line-referenced moment</td></tr>
+                    <tr><td><strong>3. Effect</strong></td><td>What the choice does to meaning, tone, and reader positioning</td></tr>
+                    <tr><td><strong>4. Evaluation</strong></td><td>Why this choice matters for the overall character trajectory or theme</td></tr>
+                    <tr><td><strong>5. Link</strong></td><td>Connects back to the thesis, guiding question, or global issue</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="body-copy-note">Under timed conditions, these elements may compress — but all five must be actively present to earn full analytical marks.</p>
+            </div>
+          </section>
+
+          <section class="content-block" id="cart-transformation-arc">
+            <h2 class="content-heading">Character transformation arc (CART)</h2>
+            <div class="body-copy">
+              <figure class="content-figure">
+                <img src="../In%20action/Arc%20of%20the%20CART.JPG" alt="CART transformation arc diagram" loading="lazy">
+                <figcaption class="image-caption">Arc of the CART: Where a character starts (BP1 · What) → Changing conditions &amp; pressures (BP2 · How) → The change / result (BP3 · How) → Extracted lesson about the topic (BP4 · Why).</figcaption>
+              </figure>
+              <p class="body-copy-note">For the complete 4-stage CART essay architecture and rubric breakdown, see <a href="../part-v-diploma/01-cart.html#essay-structure-a-character-transformation-arc">Part V · CART Character Transformation Arc</a>.</p>
+            </div>
+          </section>
+
+          <!-- 04 Discussion Guidelines -->
+          <section class="content-block" id="classroom-discussion">
+            <h2 class="content-heading">Classroom discussion guidelines</h2>
+            <div class="body-copy">
+              <ul class="content-list">
+                <li>Allow everyone an equitable chance to speak and contribute.</li>
+                <li>Listen respectfully, actively, and without interruption.</li>
+                <li>Critique ideas and arguments, never individuals.</li>
+                <li>Commit to collaborative learning rather than winning a debate.</li>
+                <li>Avoid blame, speculation, and inflammatory rhetoric.</li>
+                <li>Strive for intellectual humility — willingly grapple with challenging, ambiguous texts.</li>
+                <li>Differentiate personal opinion from informed, textual evidence; hold initial impressions lightly.</li>
+                <li>Notice defensive reactions and examine what in the text or argument triggered them.</li>
+                <li>Differentiate intellectual comfort from intellectual safety — embrace productive struggle for academic growth.</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- 05 Film as Text -->
+          <section class="content-block" id="film-terminology">
+            <h2 class="content-heading">Film study terminology &amp; angles</h2>
+            <div class="body-copy">
+              <p>Reading moving images requires the same attention to authorial craft as printed text:</p>
+              <div class="table-wrap">
+                <table class="content-table verb-table">
+                  <thead>
+                    <tr><th>Camera Angle</th><th>Analytical Effect</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>High angle</strong></td><td>Camera positioned above subject — communicates vulnerability, weakness, or isolation</td></tr>
+                    <tr><td><strong>Low angle</strong></td><td>Camera positioned below subject — conveys authority, menace, dominance, or power</td></tr>
+                    <tr><td><strong>Neutral / eye-level</strong></td><td>Level with subject — fosters direct connection or neutral reality</td></tr>
+                    <tr><td><strong>Bird’s eye / overhead</strong></td><td>Directly above — emphasizes spatial patterns, detachment, or overarching fate</td></tr>
+                    <tr><td><strong>Dutch / canted</strong></td><td>Tilted horizon — signals psychological disorientation, danger, or moral decay</td></tr>
+                    <tr><td><strong>Angle of destiny</strong></td><td>Elevated corner shot — frames a pivotal moment before irreversible action occurs</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section class="content-block" id="shots-composition">
+            <h2 class="content-heading">Shots &amp; mise-en-scène composition</h2>
+            <div class="body-copy">
+              <div class="table-wrap">
+                <table class="content-table verb-table">
+                  <thead>
+                    <tr><th>Shot / Device</th><th>Visual Function</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Extreme long shot</strong></td><td>Subject appears small; physical environment or landscape dominates</td></tr>
+                    <tr><td><strong>Medium shot</strong></td><td>Waist-up framing — balances character expression with contextual surroundings</td></tr>
+                    <tr><td><strong>Close-up / Extreme close-up</strong></td><td>Face or single object fills frame — demands intense emotional scrutiny</td></tr>
+                    <tr><td><strong>Mise-en-scène</strong></td><td>Total arrangement of set, lighting, costume, and staging to build narrative meaning</td></tr>
+                    <tr><td><strong>Depth of field / Rack focus</strong></td><td>Directs viewer attention by shifting focus between foreground and background</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- 06 Critical Lenses -->
+          <section class="content-block" id="critical-lenses">
+            <h2 class="content-heading">Critical lenses reference table</h2>
+            <div class="body-copy">
+              <p>A critical lens is an entry-point question to illuminate textual contradictions and power structures — not a rigid formula or buzzword to paste into a paragraph:</p>
+              <div class="table-wrap">
+                <table class="content-table verb-table">
+                  <thead>
+                    <tr><th>Lens</th><th>Central Question</th><th>What to Notice in the Text</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Formalism / New Criticism</strong></td>
+                      <td>How does the text function as an aesthetic object?</td>
+                      <td>Close reading of motifs, syntax, sound, and structural unities; text as self-contained.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Feminist Criticism</strong></td>
+                      <td>How are gender, agency, and power constructed?</td>
+                      <td>Marginalized voices, patriarchal assumptions, and subversive character choices.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Marxist Criticism</strong></td>
+                      <td>How do class, labor, and economic conditions shape action?</td>
+                      <td>Material wealth, social hierarchy, labor exploitation, and ideological pressure.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Post-Colonial Criticism</strong></td>
+                      <td>How do imperial dominance and othering appear?</td>
+                      <td>Cultural hegemony, displaced voices, exoticized settings, and colonial resistance.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Deconstruction</strong></td>
+                      <td>Where do meanings destabilize or contradict themselves?</td>
+                      <td>Binary oppositions that unravel under scrutiny; inherent textual ambiguities.</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Queer Theory</strong></td>
+                      <td>How are desire, heteronormativity, and identity performed?</td>
+                      <td>Disruptions of normative gender expectations and subversion of binary codes.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section class="content-block" id="avoiding-lens-bingo">
+            <h2 class="content-heading">Avoiding "lens bingo"</h2>
+            <div class="body-copy">
+              <p><strong>Lens bingo</strong> is naming a critical theory without demonstrating how specific textual devices build the claim. Keep three core principles:</p>
+              <ol class="content-list ordered">
+                <li><strong>One lens, one line of inquiry:</strong> Choose the single framework that illuminates the text most productively; do not pile multiple -isms into one paragraph.</li>
+                <li><strong>Evidence still wins:</strong> Every lens-driven claim requires named technique · quoted moment · argued reader effect.</li>
+                <li><strong>Prove patterns in language:</strong> Ground theoretical claims in dialogue, imagery, and structural choices rather than asserting outside assumptions.</li>
+              </ol>
+            </div>
+          </section>
+
+          <nav class="page-nav" aria-label="Part navigation">
+            <a class="page-nav-prev" href="../part-ii-pathways/index.html">← Part II · Pathways</a>
+            <a class="page-nav-next" href="../part-iv-texts/index.html">Part IV · Texts &amp; Reading →</a>
+          </nav>
+
+          <footer class="page-footer">
+            <p>OSA English Course Guide · Part III · <a href="../index.html">Home</a></p>
+          </footer>
+
+        </div>
+
+        <aside class="page-toc" aria-label="On this page">
+          <div class="toc-label">On this page</div>
+          <nav class="toc-nav"></nav>
+        </aside>
+
+      </div>
+    </main>
   </div>
 
   <script src="../assets/osa-course-guide.js"></script>
