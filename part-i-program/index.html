@@ -3,10 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Part I · Our ELA Program · OSA English Course Guide</title>
+  <title>Part I · How Our Program Works · OSA English Course Guide</title>
   <link rel="stylesheet" href="../assets/osa-course-guide.css">
 </head>
-<body class="page-dashboard" data-part="part-i">
+<body class="page-section" data-part="part-i">
+
+  <div class="progress-bar" id="progress" aria-hidden="true"></div>
 
   <header class="topbar">
     <a class="topbar-brand" href="../index.html">
@@ -26,74 +28,220 @@
     </nav>
   </header>
 
-  <header class="part-hero">
-    <p class="part-hero-eyebrow">Part I</p>
-    <h1 class="part-hero-title">Our ELA Program</h1>
-    <p class="part-hero-dek">Philosophy, responsibilities, feedback culture, and classroom policies for students and families.</p>
-    <div class="page-meta"><span class="pill pill-all">All audiences</span><span class="pill pill-print">Print core</span><span class="page-status">Outline / placeholder</span></div>
-  </header>
+  <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="side-nav">Sections</button>
 
-  <div class="dashboard-layout">
-    <div class="dashboard-main">
-      <div class="section-header">
-        <div class="section-pip"></div>
-        <h2 class="section-label">Sections</h2>
-        <div class="section-rule"></div>
-      </div>
-      <div class="section-list">
-        <a class="section-card available" href="01-program-philosophy.html">
-          <div class="card-num">01</div>
-          <div class="card-body">
-            <div class="card-title">Program Philosophy &amp; Approach</div>
-            <div class="card-desc">Why ELA at OSA is skills-based, feedback-driven, and built around deliberate practice.</div>
-            <span class="card-time">4 content blocks · outline</span>
-          </div>
-        </a>
-        <a class="section-card available" href="02-student-responsibilities.html">
-          <div class="card-num">02</div>
-          <div class="card-body">
-            <div class="card-title">Student Responsibilities</div>
-            <div class="card-desc">Core daily expectations: attendance, preparation, active participation, and ownership of learning.</div>
-            <span class="card-time">3 content blocks · outline</span>
-          </div>
-        </a>
-        <a class="section-card available" href="03-feedback-culture.html">
-          <div class="card-num">03</div>
-          <div class="card-body">
-            <div class="card-title">Feedback Culture</div>
-            <div class="card-desc">How teacher feedback works, how to process critiques, and how to carry suggestions into the next draft.</div>
-            <span class="card-time">3 content blocks · outline</span>
-          </div>
-        </a>
-        <a class="section-card available" href="04-academic-honesty.html">
-          <div class="card-num">04</div>
-          <div class="card-body">
-            <div class="card-title">Academic Honesty &amp; AI</div>
-            <div class="card-desc">Clear standards on authentic authorship, plagiarism, citation rules, and responsible AI boundaries.</div>
-            <span class="card-time">3 content blocks · outline</span>
-          </div>
-        </a>
-        <a class="section-card available" href="05-homework-policies.html">
-          <div class="card-num">05</div>
-          <div class="card-body">
-            <div class="card-title">Homework, Missed Work &amp; Replacements</div>
-            <div class="card-desc">Reading workloads, Tuesday/Friday after-school exam rewrites, and how replacement opportunities function.</div>
-            <span class="card-time">3 content blocks · outline</span>
-          </div>
-        </a>
-      </div>
-    </div>
-    <aside class="dashboard-sidebar">
-      <div class="sidebar-panel">
-        <h2 class="col-heading">Part outline</h2>
-        <ul class="sidebar-outline"><li><strong>01</strong> Program Philosophy & Approach — 4 blocks</li><li><strong>02</strong> Student Responsibilities — 3 blocks</li><li><strong>03</strong> Feedback Culture — 3 blocks</li><li><strong>04</strong> Academic Honesty & AI — 3 blocks</li><li><strong>05</strong> Homework, Missed Work & Replacements — 3 blocks</li></ul>
-      </div>
-      <div class="sidebar-panel sidebar-panel-dark">
-        <h2 class="col-heading">Status</h2>
-        <p class="sidebar-note">All sections are structural placeholders. Use this part index to review planned coverage before writing.</p>
-        <a class="sidebar-link" href="../index.html">← Back to guide home</a>
-      </div>
+  <div class="page-shell">
+    <aside class="side-nav" id="side-nav" aria-label="Guide sections">
+      <a class="side-nav-link" href="../index.html"><span class="side-nav-icon">⌂</span> Guide home</a>
+      <div class="side-nav-group-label">Parts</div>
+      <a class="side-nav-link side-nav-part is-active" href="../part-i-program/index.html">Part I · How Our Program Works</a>
+      <a class="side-nav-link side-nav-part" href="../part-ii-pathways/index.html">Part II · Pathways · Alberta &amp; IB</a>
+      <a class="side-nav-link side-nav-part" href="../part-iii-method/index.html">Part III · Reading &amp; Writing Toolkit</a>
+      <a class="side-nav-link side-nav-part" href="../part-iv-texts/index.html">Part IV · Texts &amp; Reading Program</a>
+      <a class="side-nav-link side-nav-part" href="../part-v-diploma/index.html">Part V · Diploma Exam Prep</a>
+      <a class="side-nav-link side-nav-part" href="../part-vi-ib/index.html">Part VI · IB Orientation</a>
+      <a class="side-nav-link side-nav-part" href="../part-vii-signature/index.html">Part VII · Signature Experiences</a>
+      <a class="side-nav-link side-nav-part" href="../part-viii-resources/index.html">Part VIII · Resources &amp; Appendices</a>
     </aside>
+
+    <main class="page-main">
+      <header class="page-header">
+        <p class="page-breadcrumb"><a href="../index.html">Course Guide</a> · <span>Part I</span></p>
+        <div class="page-header-watermark" aria-hidden="true">I</div>
+        <h1 class="page-title">How Our Program Works</h1>
+        <p class="page-subtitle">Course philosophy, daily responsibilities, feedback culture, and classroom policies for students and families.</p>
+        <div class="page-meta">
+          <span class="pill pill-all">Parents and Students</span>
+        </div>
+      </header>
+
+      <div class="main-columns">
+        <div class="main-content">
+
+          <!-- 01 Program Philosophy -->
+          <section class="content-block" id="program-philosophy">
+            <h2 class="content-heading">Program philosophy &amp; approach</h2>
+            <div class="body-copy">
+              <p>We want students to value learning itself and build the problem-solving habits and confidence that come from hard work. English Language Arts at OSA is a <strong>skills-based</strong> course: growth comes through practice, feedback, and revision, not through memorizing plot or collecting technique labels.</p>
+              <p>That only works if students take academic risks and use feedback on the next draft. Read hard texts. Attempt demanding writing tasks. Come back knowing what to fix.</p>
+              <p>Old Scona Academic is a university preparatory school. ELA builds the reading, writing, and analytical habits students need on Alberta diploma assessments and, for IB students, HL work.</p>
+            </div>
+          </section>
+
+          <section class="content-block" id="what-success-looks-like">
+            <h2 class="content-heading">What success looks like</h2>
+            <div class="body-copy">
+              <p>Success in ELA shows up in <strong>progression</strong>. Each writing assignment is another chance to sharpen your craft: stronger theses, tighter evidence, clearer analysis of authorial choice, more controlled register.</p>
+              <p>We do not measure success by whether a student already writes at diploma level in grade 10. We measure it by whether they build transferable skills across the program: reading for craft, building arguments matched to task, and using rubrics and feedback on purpose.</p>
+            </div>
+          </section>
+
+          <aside class="callout callout-green">
+            <p class="callout-title">For parents</p>
+            <div class="callout-body">
+              <p>Support at home works best when it reinforces process, not product. Encourage reading (including for pleasure), sleep, and catching up across subjects. Remind students they are capable — and that specific questions for teachers beat vague requests like “Is this good?”</p>
+              <p>You do not need to be an English expert to help. Ask what criterion they are targeting, what feedback they received last time, and what one change they are making in the next draft.</p>
+            </div>
+          </aside>
+
+          <section class="content-block" id="program-promises">
+            <h2 class="content-heading">Program promises</h2>
+            <div class="body-copy">
+              <div class="table-wrap">
+                <table class="content-table verb-table">
+                  <thead>
+                    <tr><th>We believe</th><th>Students will</th><th>Families can expect</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>ELA is skills-based and cumulative</td><td>Take academic risks and learn from feedback</td><td>Clear policies on homework, honesty, and missed work</td></tr>
+                    <tr><td>All students prepare for Alberta Diploma English</td><td>Practice CART, PRTT, and Reading Comprehension</td><td>Reading lists and assessment timelines by grade</td></tr>
+                    <tr><td>IB is built in, not a separate subject</td><td>Own IB deadlines with teacher support in class</td><td>Orientation summaries + links to full IB guides</td></tr>
+                    <tr><td>Close reading and craft analysis are shared method</td><td>Build habits course-long, not night-before</td><td>This guide as a single reference point</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- 02 Student Responsibilities -->
+          <section class="content-block" id="student-responsibilities">
+            <h2 class="content-heading">Student responsibilities</h2>
+            <div class="body-copy">
+              <p>The high school ELA classroom requires that students do certain things to set themselves up for success:</p>
+              <ul class="content-list">
+                <li>Best attendance possible</li>
+                <li>Come prepared to class</li>
+                <li>Engage with course material</li>
+                <li>Participate in class discussion</li>
+                <li>Use class time effectively</li>
+                <li>Take ownership of missed assessments</li>
+                <li>Self-advocate for learning</li>
+              </ul>
+              <p>We will help, but limited time and resources mean students who take these responsibilities seriously do better.</p>
+            </div>
+          </section>
+
+          <section class="content-block" id="google-classroom">
+            <h2 class="content-heading">Google Classroom norms</h2>
+            <div class="body-copy">
+              <p>Google Classroom is the primary source of materials and assessments. Parents and guardians may email the teacher to be added.</p>
+              <p>Students must use the workspace provided on Google Classroom — not create separate documents — so teachers can monitor progress and validate authenticity of work.</p>
+            </div>
+          </section>
+
+          <!-- 03 Feedback Culture -->
+          <section class="content-block" id="feedback-culture">
+            <h2 class="content-heading">Feedback culture</h2>
+            <div class="body-copy">
+              <p>You will not grow in ELA without reflecting on your work. Read teacher feedback and use it on the next assessment. Feedback names what worked and what to fix next. It is always aimed at building skill.</p>
+              <p>When you get feedback:</p>
+              <ul class="content-list">
+                <li>Take it seriously — we give it because we want you to improve</li>
+                <li>Read it carefully before reacting</li>
+                <li>Wait at least <strong>24 hours</strong> before asking for clarification if something still confuses you</li>
+                <li>Come to the teacher first with questions about the assignment</li>
+                <li>Apply it on the next piece of work</li>
+              </ul>
+            </div>
+          </section>
+
+          <aside class="callout">
+            <p class="callout-title">Asking better questions</p>
+            <div class="callout-body">
+              <p>“Is this good?” and “How do I make this better?” are natural questions, but they tend to produce generalized answers. Stronger questions name the task and the criterion: <em>“Does my thesis answer the diploma topic’s causal verb?”</em> or <em>“Is Criterion B weak because I name techniques without arguing effects?”</em></p>
+            </div>
+          </aside>
+
+          <section class="content-block" id="feedback-requests">
+            <h2 class="content-heading">Weak vs. strong feedback requests</h2>
+            <div class="body-copy">
+              <div class="table-wrap">
+                <table class="content-table verb-table">
+                  <thead>
+                    <tr><th>Weaker request</th><th>Stronger request</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Is this good?</td><td>Does my thesis show cause → effect for the diploma topic?</td></tr>
+                    <tr><td>How do I improve this?</td><td>Which rubric criterion should I target first on revision?</td></tr>
+                    <tr><td>Can you read my whole essay?</td><td>Does paragraph 2’s topic sentence advance my thesis?</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- 04 Academic Honesty -->
+          <section class="content-block" id="academic-honesty">
+            <h2 class="content-heading">Academic honesty &amp; AI</h2>
+            <div class="body-copy">
+              <p>Students are expected to be honest in their work.</p>
+              <ul class="content-list">
+                <li><strong>Plagiarism</strong> — submitting another person’s words or ideas as your own — is unacceptable</li>
+                <li><strong>Cheating</strong> — including sharing exam content before another student writes — is unacceptable</li>
+              </ul>
+              <p>Students caught plagiarizing may receive 0% on the assignment and jeopardize university recommendations from the school.</p>
+            </div>
+          </section>
+
+          <section class="content-block" id="ai-policy">
+            <h2 class="content-heading">AI policy</h2>
+            <div class="body-copy">
+              <p>Students have access to AI tools and may be tempted to use them for coursework. The same academic integrity rules apply to AI-generated content: ideas presented must be your own, and any referenced work must be cited properly.</p>
+            </div>
+          </section>
+
+          <section class="content-block" id="mla-citation">
+            <h2 class="content-heading">MLA citation quick reference</h2>
+            <div class="body-copy">
+              <figure class="content-figure">
+                <img src="../Guides/Basic MLA Citation.png" alt="Basic MLA citation format" loading="lazy">
+                <figcaption class="image-caption">One-page reference for in-text and works cited basics.</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <!-- 05 Homework & Missed Work -->
+          <section class="content-block" id="homework-expectations">
+            <h2 class="content-heading">Homework expectations</h2>
+            <div class="body-copy">
+              <p>Class time covers much of the work, but you will sometimes need to finish at home, especially when reading whole texts or long sections. Use class time well and the take-home load stays manageable.</p>
+              <p>At-home work follows the same academic integrity rules as in-class work. Plan reading time instead of leaving it to the night before.</p>
+            </div>
+          </section>
+
+          <section class="content-block" id="missed-assessments">
+            <h2 class="content-heading">Missed assessments &amp; exam sittings</h2>
+            <div class="body-copy">
+              <p>Students might miss assessments for many reasons. It is the <strong>student’s responsibility</strong> to make up missed assignments, essays, or exams. Communicate with your teacher first to determine how to proceed.</p>
+              <p>Missed exams: students may write on <strong>Tuesdays and Fridays after school</strong>. Unless extenuating circumstances have been arranged with the teacher, missed exams must be completed within the <strong>next two available after-school sittings</strong>. Failure to do so may result in a score of zero.</p>
+            </div>
+          </section>
+
+          <aside class="callout">
+            <p class="callout-title">Replacement opportunities</p>
+            <div class="callout-body">
+              <p>ELA is skills-based: each new writing task is another chance to show growth. There are no preset replacement exams or essays. Depending on the year’s schedule, teachers may offer specific chances to show learning in certain areas.</p>
+            </div>
+          </aside>
+
+          <nav class="page-nav" aria-label="Part navigation">
+            <a class="page-nav-index" href="../index.html">← Guide Home</a>
+            <a class="page-nav-next" href="../part-ii-pathways/index.html">Part II · Pathways →</a>
+          </nav>
+
+          <footer class="page-footer">
+            <p>OSA English Course Guide · Part I · <a href="../index.html">Home</a></p>
+          </footer>
+
+        </div>
+
+        <aside class="page-toc" aria-label="On this page">
+          <div class="toc-label">On this page</div>
+          <nav class="toc-nav"></nav>
+        </aside>
+
+      </div>
+    </main>
   </div>
 
   <script src="../assets/osa-course-guide.js"></script>

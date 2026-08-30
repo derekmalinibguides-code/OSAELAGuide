@@ -3,10 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Part II · Pathways · Alberta & IB · OSA English Course Guide</title>
+  <title>Part II · Pathways · Alberta &amp; IB · OSA English Course Guide</title>
   <link rel="stylesheet" href="../assets/osa-course-guide.css">
 </head>
-<body class="page-dashboard" data-part="part-ii">
+<body class="page-section" data-part="part-ii">
+
+  <div class="progress-bar" id="progress" aria-hidden="true"></div>
 
   <header class="topbar">
     <a class="topbar-brand" href="../index.html">
@@ -26,74 +28,245 @@
     </nav>
   </header>
 
-  <header class="part-hero">
-    <p class="part-hero-eyebrow">Part II</p>
-    <h1 class="part-hero-title">Pathways · Alberta & IB</h1>
-    <p class="part-hero-dek">Shared core, diploma preparation for all students, and what the IB layer adds.</p>
-    <div class="page-meta"><span class="pill pill-all">All audiences</span><span class="pill pill-print">Print core</span><span class="page-status">Outline / placeholder</span></div>
-  </header>
+  <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="side-nav">Sections</button>
 
-  <div class="dashboard-layout">
-    <div class="dashboard-main">
-      <div class="section-header">
-        <div class="section-pip"></div>
-        <h2 class="section-label">Sections</h2>
-        <div class="section-rule"></div>
-      </div>
-      <div class="section-list">
-        <a class="section-card available" href="01-shared-core.html">
-          <div class="card-num">01</div>
-          <div class="card-body">
-            <div class="card-title">Shared ELA Core</div>
-            <div class="card-desc">The foundational curriculum, texts, and close-reading habits shared by every student in grades 10–12.</div>
-            <span class="card-time">Draft · pathway diagram</span>
-          </div>
-        </a>
-        <a class="section-card available" href="02-alberta-pathway.html">
-          <div class="card-num">02</div>
-          <div class="card-body">
-            <div class="card-title">Alberta Diploma Pathway</div>
-            <div class="card-desc">The standard graduation track: CART essays, PRTT responses, and Part B reading comprehension.</div>
-            <span class="card-time">2 content blocks · outline</span>
-          </div>
-        </a>
-        <a class="section-card available" href="03-ib-pathway.html">
-          <div class="card-num">03</div>
-          <div class="card-body">
-            <div class="card-title">IB HL Pathway</div>
-            <div class="card-desc">What the IB HL elective adds: coursework timeline, ENG 35, and international assessment components.</div>
-            <span class="card-time">3 content blocks · outline</span>
-          </div>
-        </a>
-        <a class="section-card available" href="04-organising-principles.html">
-          <div class="card-num">04</div>
-          <div class="card-body">
-            <div class="card-title">Organising Principles · Distinction Table</div>
-            <div class="card-desc">A side-by-side guide distinguishing topics, themes, portable observations, global issues, and lines of inquiry.</div>
-            <span class="card-time">3 content blocks · outline</span>
-          </div>
-        </a>
-        <a class="section-card available" href="05-year-at-a-glance.html">
-          <div class="card-num">05</div>
-          <div class="card-body">
-            <div class="card-title">Year at a Glance</div>
-            <div class="card-desc">Term-by-term curriculum map and major milestones across Grades 10, 11, and 12.</div>
-            <span class="card-time">3 content blocks · outline</span>
-          </div>
-        </a>
-      </div>
-    </div>
-    <aside class="dashboard-sidebar">
-      <div class="sidebar-panel">
-        <h2 class="col-heading">Part outline</h2>
-        <ul class="sidebar-outline"><li><strong>01</strong> Shared ELA Core — 2 blocks</li><li><strong>02</strong> Alberta Diploma Pathway — 2 blocks</li><li><strong>03</strong> IB HL Pathway — 3 blocks</li><li><strong>04</strong> Organising Principles · Distinction Table — 3 blocks</li><li><strong>05</strong> Year at a Glance — 3 blocks</li></ul>
-      </div>
-      <div class="sidebar-panel sidebar-panel-dark">
-        <h2 class="col-heading">Status</h2>
-        <p class="sidebar-note">All sections are structural placeholders. Use this part index to review planned coverage before writing.</p>
-        <a class="sidebar-link" href="../index.html">← Back to guide home</a>
-      </div>
+  <div class="page-shell">
+    <aside class="side-nav" id="side-nav" aria-label="Guide sections">
+      <a class="side-nav-link" href="../index.html"><span class="side-nav-icon">⌂</span> Guide home</a>
+      <div class="side-nav-group-label">Parts</div>
+      <a class="side-nav-link side-nav-part" href="../part-i-program/index.html">Part I · How Our Program Works</a>
+      <a class="side-nav-link side-nav-part is-active" href="../part-ii-pathways/index.html">Part II · Pathways · Alberta &amp; IB</a>
+      <a class="side-nav-link side-nav-part" href="../part-iii-method/index.html">Part III · Reading &amp; Writing Toolkit</a>
+      <a class="side-nav-link side-nav-part" href="../part-iv-texts/index.html">Part IV · Texts &amp; Reading Program</a>
+      <a class="side-nav-link side-nav-part" href="../part-v-diploma/index.html">Part V · Diploma Exam Prep</a>
+      <a class="side-nav-link side-nav-part" href="../part-vi-ib/index.html">Part VI · IB Orientation</a>
+      <a class="side-nav-link side-nav-part" href="../part-vii-signature/index.html">Part VII · Signature Experiences</a>
+      <a class="side-nav-link side-nav-part" href="../part-viii-resources/index.html">Part VIII · Resources &amp; Appendices</a>
     </aside>
+
+    <main class="page-main">
+      <header class="page-header">
+        <p class="page-breadcrumb"><a href="../index.html">Course Guide</a> · <span>Part II</span></p>
+        <div class="page-header-watermark" aria-hidden="true">II</div>
+        <h1 class="page-title">Pathways · Alberta &amp; IB</h1>
+        <p class="page-subtitle">How the Alberta diploma core and IB HL elective connect, with grade-by-grade timelines and key curriculum distinctions.</p>
+        <div class="page-meta">
+          <span class="pill pill-all">Parents and Students</span>
+        </div>
+      </header>
+
+      <div class="main-columns">
+        <div class="main-content">
+
+          <!-- 01 Shared ELA Core -->
+          <section class="content-block content-block--shared" id="shared-core">
+            <span class="content-block-badge content-block-badge--shared">Shared Core · Grades 10–12</span>
+            <h2 class="content-heading">One program, two pathways</h2>
+            <div class="body-copy">
+              <p>Every OSA English student follows the <strong>Alberta Education -1 program</strong> and prepares for the Alberta English Diploma in grade 12. Students who elect the IB path add HL assessments and ENG 35 — but they do not stop being Alberta diploma candidates.</p>
+              <p>What is shared across both pathways:</p>
+              <ul class="content-list">
+                <li>Close reading for authorial choice (technique + moment + effect)</li>
+                <li>Argument architecture matched to assessment format</li>
+                <li>Course-long tools: annotation, text observations, rubric language</li>
+                <li>Major Alberta assessments: CART, PRTT, Reading Comprehension</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="content-block content-block--shared" id="pathway-architecture">
+            <span class="content-block-badge content-block-badge--shared">Pathway Flow</span>
+            <h2 class="content-heading">Pathway Structure &amp; Course Flow</h2>
+            <div class="body-copy">
+              <figure class="pathway-diagram" aria-labelledby="pathway-diagram-title">
+                <p id="pathway-diagram-title" class="visually-hidden">OSA English: shared core for all students branching to Alberta Diploma assessments for everyone and elective IB HL assessments.</p>
+                <div class="pathway-flow">
+                  <div class="pathway-step pathway-step--root">
+                    <span class="pathway-label">Program</span>
+                    <strong class="pathway-title">OSA English Language Arts</strong>
+                    <span class="pathway-meta">Alberta Education · English Language Arts 10-1, 20-1, 30-1</span>
+                  </div>
+                  <div class="pathway-join" aria-hidden="true"></div>
+                  <div class="pathway-step pathway-step--core">
+                    <span class="pathway-badge pathway-badge--all">All students</span>
+                    <strong class="pathway-title">Shared ELA core · Grades 10–12</strong>
+                    <ul class="pathway-chip-list">
+                      <li>Close reading · technique + moment + effect</li>
+                      <li>Argument architecture per assessment</li>
+                      <li>Annotation · text observations · rubric language</li>
+                    </ul>
+                    <p class="pathway-links"><a href="../part-iii-method/index.html">Part III · Method</a> · <a href="../part-iv-texts/index.html">Part IV · Texts</a></p>
+                  </div>
+                  <div class="pathway-join pathway-join--fork" aria-hidden="true"></div>
+                  <div class="pathway-fork">
+                    <article class="pathway-door pathway-door--alberta">
+                      <span class="pathway-badge pathway-badge--alberta">Baseline · all students</span>
+                      <h3 class="pathway-door-title">Alberta Diploma</h3>
+                      <p class="pathway-door-dek">Every OSA English student prepares for the grade 12 Alberta English Diploma Exam.</p>
+                      <ul class="pathway-door-list">
+                        <li><strong>CART</strong> · critical analytical response</li>
+                        <li><strong>PRTT</strong> · personal response to text</li>
+                        <li><strong>Reading Comprehension</strong> · Part B multiple choice</li>
+                      </ul>
+                      <p class="pathway-links"><a href="../part-v-diploma/index.html">Part V · Diploma Exam Prep</a></p>
+                    </article>
+                    <article class="pathway-door pathway-door--ib">
+                      <span class="pathway-badge pathway-badge--ib">Elective · IB HL</span>
+                      <h3 class="pathway-door-title">IB Literature HL</h3>
+                      <p class="pathway-door-dek">Students who elect IB add HL assessments and <strong>ENG 35</strong> — they remain Alberta diploma candidates.</p>
+                      <ul class="pathway-door-list">
+                        <li>Paper 1 · Paper 2 · Individual Oral · HL Essay · Extended Essay</li>
+                      </ul>
+                      <p class="pathway-links"><a href="../part-vi-ib/index.html">Part VI · IB Orientation</a> · <a href="https://ibguides.netlify.app/" target="_blank" rel="noopener">ibguides</a></p>
+                    </article>
+                  </div>
+                </div>
+              </figure>
+            </div>
+          </section>
+
+          <!-- 02 Alberta Diploma Pathway -->
+          <section class="content-block content-block--alberta" id="alberta-pathway">
+            <span class="content-block-badge content-block-badge--alberta">Alberta Diploma · Universal Requirement</span>
+            <h2 class="content-heading">Alberta major assessments</h2>
+            <div class="body-copy">
+              <div class="table-wrap">
+                <table class="content-table verb-table">
+                  <thead>
+                    <tr><th>Assessment</th><th>What it asks</th><th>Full guide</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>CART</strong></td><td>Thesis-driven analysis of one text and one character; authorial craft and diploma topic</td><td><a href="../part-v-diploma/01-cart.html">Part V · CART</a></td></tr>
+                    <tr><td><strong>PRTT</strong></td><td>Personal, creative, or analytical response with clear focus and development</td><td><a href="../part-v-diploma/02-prtt.html">Part V · PRTT</a></td></tr>
+                    <tr><td><strong>Reading Comprehension</strong></td><td>MC questions across fiction, nonfiction, poetry, drama, visual texts</td><td><a href="../part-v-diploma/03-reading-comprehension.html">Part V · Reading Comp</a></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section class="content-block content-block--alberta" id="assessment-rewards">
+            <span class="content-block-badge content-block-badge--alberta">Alberta Evaluation Criteria</span>
+            <h2 class="content-heading">What Examiners Look For</h2>
+            <div class="body-copy">
+              <p><strong>CART (Critical / Analytical Response to Literary Texts):</strong> Evaluates thesis-driven argumentation and authorial craft analysis. Strong responses prove <em>how</em> specific stylistic and structural choices develop character and theme in direct response to the diploma prompt.</p>
+              <p><strong>PRTT (Personal Response to Texts):</strong> Evaluates purposeful exploration of the prompt—whether analytical, personal, or creative—sustained by coherent thematic development and authentic connection to the provided text.</p>
+              <p><strong>Reading Comprehension (Part B):</strong> Evaluates nuanced interpretation across multiple literary forms (prose, drama, poetry, non-fiction, visual texts), testing inference, authorial purpose, and tone under timed conditions.</p>
+            </div>
+          </section>
+
+          <!-- 03 IB HL Pathway -->
+          <section class="content-block content-block--ib" id="ib-pathway">
+            <span class="content-block-badge content-block-badge--ib">IB Literature HL · Elective Pathway</span>
+            <h2 class="content-heading">IB in practice at OSA</h2>
+            <div class="body-copy">
+              <p>IB students take <strong>ENG 35</strong>, typically in the first semester of grade 11. Class time supports IB assessments, but students own completion and official IB submission deadlines.</p>
+              <p>Confirm text choices with your IB coordinator — the same work cannot be reused across different official IB assessments.</p>
+              <p>Full HL preparation, planning tools, and exemplars live at <a href="https://ibguides.netlify.app/" target="_blank" rel="noopener">ibguides.netlify.app</a> and <a href="https://osaeeguide.netlify.app/" target="_blank" rel="noopener">osaeeguide.netlify.app</a>.</p>
+            </div>
+          </section>
+
+          <!-- 04 Organising Principles -->
+          <section class="content-block" id="distinction-table">
+            <h2 class="content-heading">Organising principles</h2>
+            <div class="body-copy">
+              <p>Students routinely import the wrong structure between assessments. This table clarifies what each analytical task requires:</p>
+              <div class="table-wrap">
+                <table class="content-table verb-table">
+                  <thead>
+                    <tr><th>Label</th><th>What it is</th><th>Problem if confused</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Topic</strong></td><td>Content area (grief, power, identity)</td><td>Not arguable; cannot open a paragraph</td></tr>
+                    <tr><td><strong>Theme</strong></td><td>Craft-grounded claim about what the text argues</td><td>Can still be too broad</td></tr>
+                    <tr><td><strong>Portable observation</strong></td><td>Technique + effect deployable across prompts</td><td>Course-long Paper 2 goal</td></tr>
+                    <tr><td><strong>Guiding question</strong></td><td>Exam contract per unseen text (Paper 1)</td><td>Must be parsed and answered</td></tr>
+                    <tr><td><strong>Global issue</strong></td><td>Mechanism-based transnational principle (Oral)</td><td>Not a theme label</td></tr>
+                    <tr><td><strong>Line of inquiry</strong></td><td>Focused arguable question on one work (HL Essay)</td><td>On cover form; not a title</td></tr>
+                    <tr><td><strong>Research question</strong></td><td>Investigable question at EE scale</td><td>Not a topic area</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section class="content-block" id="common-pitfalls">
+            <h2 class="content-heading">Common import errors to avoid</h2>
+            <div class="body-copy">
+              <div class="table-wrap">
+                <table class="content-table verb-table">
+                  <thead>
+                    <tr><th>Do not import…</th><th>Into…</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Paper 2 block comparison</td><td>Individual Oral</td></tr>
+                    <tr><td>Theme essay / global issue label</td><td>HL Essay</td></tr>
+                    <tr><td>Whole-work plot summary</td><td>Paper 1 extract analysis</td></tr>
+                    <tr><td>HL Essay without research architecture</td><td>Extended Essay</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- 05 Year at a Glance -->
+          <section class="content-block" id="year-at-a-glance">
+            <h2 class="content-heading">Three stages of preparation</h2>
+            <div class="body-copy">
+              <div class="table-wrap">
+                <table class="content-table verb-table">
+                  <thead>
+                    <tr><th>Stage</th><th>When</th><th>What students build</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Course-long</strong></td><td>During each text study</td><td>Text profiles, portable observations, evidence banks, active margin annotations</td></tr>
+                    <tr><td><strong>Pre-assessment</strong></td><td>Weeks before a deadline</td><td>Comparative matrices, line of inquiry and global issue testing, timed planning outlines</td></tr>
+                    <tr><td><strong>Assessment day</strong></td><td>Under exam conditions</td><td>A tested planning ritual, checklist review, criteria-aligned self-assessment</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section class="content-block" id="course-phases">
+            <h2 class="content-heading">How preparation unfolds across the year</h2>
+            <div class="body-copy">
+              <div class="table-wrap">
+                <table class="content-table verb-table">
+                  <thead>
+                    <tr><th>Stage</th><th>Core Guides &amp; Toolkits</th><th>Classroom Focus &amp; Milestones</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Early course (every text)</strong></td><td>Paper 2 Guide, Text Profiles, Authorial Choice Checklist</td><td>Building portable observations (technique + moment + effect) as we read, rather than cramming before exams</td></tr>
+                    <tr><td><strong>Mid course (per unit)</strong></td><td>Paper 1 Toolkit, Form Analysis Guides</td><td>Drafting sentence-level craft claims and analyzing unseen extracts across drama, poetry, and prose</td></tr>
+                    <tr><td><strong>Oral window</strong></td><td>Individual Oral Guide</td><td>Pairing literary and non-literary extracts under a shared global issue, followed by timed spoken rehearsal</td></tr>
+                    <tr><td><strong>HL Essay window</strong></td><td>HL Essay Guide</td><td>Developing an arguable line of inquiry, one-on-one supervisor feedback, and focused draft revision</td></tr>
+                    <tr><td><strong>Final exam prep</strong></td><td>Paper 1 &amp; Paper 2 Exam Suites</td><td>Timed outline practice, full mock papers under exam conditions, and benchmarking against top rubric bands</td></tr>
+                    <tr><td><strong>Extended Essay (parallel)</strong></td><td>Diploma EE Guide → English Literature EE Guide</td><td>Developing an original research question, engaging critical sources, and completing official reflection forms</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <nav class="page-nav" aria-label="Part navigation">
+            <a class="page-nav-prev" href="../part-i-program/index.html">← Part I · Program</a>
+            <a class="page-nav-next" href="../part-iii-method/index.html">Part III · Toolkit →</a>
+          </nav>
+
+          <footer class="page-footer">
+            <p>OSA English Course Guide · Part II · <a href="../index.html">Home</a></p>
+          </footer>
+
+        </div>
+
+        <aside class="page-toc" aria-label="On this page">
+          <div class="toc-label">On this page</div>
+          <nav class="toc-nav"></nav>
+        </aside>
+
+      </div>
+    </main>
   </div>
 
   <script src="../assets/osa-course-guide.js"></script>
