@@ -55,7 +55,7 @@ def part6():
 <tr><td>C</td><td>Focused argument; paragraphs accumulate</td><td>Line-by-line walkthrough</td></tr>
 <tr><td>D</td><td>Analytical register; precise verbs</td><td>Vague verbs (“shows,” “uses”)</td></tr>
 </tbody></table>""")}
-{callout("Course-long prep", "<p>Teach form before technique bingo. Margin annotation should produce <strong>3–5 micro-claims</strong> per text (T·M·E), not highlight colour.</p>")}
+{callout("Course-long prep", "<p>Teach form before technique bingo. Annotations must record arguable micro-claims (T·M·E), not decorative highlighting.</p>")}
 {link_card("Full Paper 1 guide", "https://ibguides.netlify.app/Paper%201/", "Open Paper 1 · 10 sections", "", "ibguides.netlify.app")}
 </div>""",
         },
@@ -96,7 +96,7 @@ def part6():
             "status": "draft",
             "html": f"""<div class="content-body">
 {content_section("Assessment snapshot", "<p><strong>4,000 words max</strong> · Criteria <strong>A–E</strong> · Graded A–E · Up to 3 bonus diploma points with TOK.</p>")}
-{content_section("Two-layer structure", """<p><strong>EE Foundation</strong> — universal criteria, research question, RPF, submission (all subjects).</p>
+{content_section("Two-part structure", """<p><strong>EE Foundation</strong> — universal criteria, research question, RPF, submission (all subjects).</p>
 <p><strong>English EE</strong> — literary method after Foundation: text choice, close reading, critics, sustained argument.</p>""")}
 {link_card("Full EE guide", "https://osaeeguide.netlify.app/", "Open EE Mastery Guide", "", "osaeeguide.netlify.app")}
 </div>""",
@@ -106,7 +106,7 @@ def part6():
 
 def part7():
     return {
-        "part-vii-signature/01-shakespeare-film-festival": {
+        "part-vii-signature/index": {
             "status": "draft",
             "note": "Full Shakespeare Short Film Project assignment — Hamlet and Macbeth festival cycle.",
             "html": """<div class="content-body">
@@ -224,100 +224,14 @@ def part7():
                 """<p><strong>Close reading</strong> — scene selection and line-level interpretation · <strong>Film-as-text</strong> — director style analysis (<a href="../part-iii-method/05-film-as-text.html">angles, shots, sound</a>) · <strong>Collaboration</strong> — production roles · <strong>Written craft rationale</strong> — same analytical contract as Parts III and V</p>""",
             ) + """</div>""",
         },
-        "part-vii-signature/02-in-action": {
-            "status": "draft",
-            "note": "Classroom artifacts, reference sheets, and CART process samples from In action materials.",
-            "html": """<div class="content-body">
-""" + content_section(
-                "What this page shows",
-                """<p>These are real classroom materials — parent notices, foundation references, and student process work — that show how the method in <a href="../part-iii-method/index.html">Part III</a> and assessments in <a href="../part-v-diploma/index.html">Part V</a> look in practice.</p>
-<p>Other <em>In action</em> sources already live elsewhere in the guide: <a href="../part-iii-method/02-annotation.html">annotation checklist</a>, <a href="../part-iii-method/04-discussion.html">discussion guidelines</a>, <a href="../part-iii-method/05-film-as-text.html">film terminology</a>, and the <a href="../part-v-diploma/01-cart.html">CART arc diagram</a>.</p>""",
-            ) + content_section(
-                "Visual literacy · Blindspotting (parent notice)",
-                """<p><em>May 2024 · ELA 30-1 @ OSA</em></p>
-<p>Our grade 12 visual literacy unit culminates in <strong>Blindspotting</strong> — chosen because it extends course themes of social prejudice (race, gender, class, belief) and demonstrates character transformation plus the film techniques studied in class.</p>
-<p><strong>Rating:</strong> 14A in Canada — primarily for explicit and racially charged language; some violence. Language and violence serve the film&rsquo;s perspective on those themes.</p>
-<p>Students were informed in advance; a substitute text is available on request, though those students may miss class discussions tied to the unit. The film has been used successfully in prior classes with engaged student response.</p>
-<p>Other 14A films that may appear in the course include <em>Blade Runner 2049</em> and <em>V for Vendetta</em> — both support visual literacy and diploma preparation.</p>
-<p class="body-copy-note">Film profile and diploma angles: <a href="../part-iv-texts/05-text-quick-guide.html#blindspotting">Text Quick Guide · Blindspotting</a></p>""",
-                "In action/Blindspotting Film Letter.docx",
-            ) + table_block(
-                "Short story elements · setting",
-                f"""<table {T}>
-<thead><tr><th>Element</th><th>What to notice</th></tr></thead>
-<tbody>
-<tr><td><strong>Place</strong></td><td>Country, city, indoors/outdoors, building, home</td></tr>
-<tr><td><strong>Time</strong></td><td>Year, season, time of day, decade, political/cultural moment</td></tr>
-<tr><td><strong>Mood / atmosphere</strong></td><td>Weather, music, description — emotional feel of the story</td></tr>
-<tr><td><strong>Function</strong></td><td>Does setting shape conflict? Provide atmosphere? Reveal character or theme?</td></tr>
-</tbody></table>""",
-                "In action/Short Story Elements.docx",
-            ) + table_block(
-                "Short story elements · plot structure",
-                f"""<table {T}>
-<thead><tr><th>Stage</th><th>Role</th></tr></thead>
-<tbody>
-<tr><td><strong>Introduction / exposition</strong></td><td>Background needed to understand events and characters</td></tr>
-<tr><td><strong>Initial incident</strong></td><td>First event that sets the story in motion</td></tr>
-<tr><td><strong>Rising action</strong></td><td>Incidents that develop conflict and build suspense; foreshadowing often appears here</td></tr>
-<tr><td><strong>Climax</strong></td><td>Moment of highest tension or significance — often the turning point</td></tr>
-<tr><td><strong>Falling action</strong></td><td>How the conflict moves toward resolution after the climax</td></tr>
-<tr><td><strong>Resolution</strong></td><td>Conflict resolved — not always tidy or happy</td></tr>
-</tbody></table>
-<p class="body-copy-note">This skeleton is a common pattern, not a rule — authors rearrange and manipulate structure deliberately.</p>""",
-                "In action/Short Story Elements.docx",
-            ) + table_block(
-                "Short story elements · conflict types",
-                f"""<table {T}>
-<thead><tr><th>Type</th><th>Description</th></tr></thead>
-<tbody>
-<tr><td><strong>Person vs self</strong> (internal)</td><td>Dilemma only the character can resolve</td></tr>
-<tr><td><strong>Person vs person</strong></td><td>Opposition from another character</td></tr>
-<tr><td><strong>Person vs nature</strong></td><td>Struggle against natural forces</td></tr>
-<tr><td><strong>Person vs society</strong></td><td>Opposition to a group or social order</td></tr>
-<tr><td><strong>Person vs supernatural</strong></td><td>Conflict with supernatural force or experience</td></tr>
-</tbody></table>""",
-                "In action/Short Story Elements.docx",
-            ) + content_section(
-                "Short story elements · point of view, character, theme",
-                """<p><strong>Narrative POV:</strong> First person (I/we) · third-person omniscient (all-knowing narrator) · third-person limited (one character&rsquo;s perspective). Ask what the narrator can and cannot know.</p>
-<p><strong>Character:</strong> Revealed through what others say, actions, dialogue/thought, and physical description. <em>Flat</em> vs <em>round</em>; <em>static</em> vs <em>dynamic</em>; archetypal/stock types.</p>
-<p><strong>Theme:</strong> One-sentence universal moral message — derived from protagonist change, central conflict and resolution, and title clues. Theme is sensed through careful reading, not a single line in the text.</p>""",
-                "In action/Short Story Elements.docx",
-            ) + content_section(
-                "Short story elements · style & mood",
-                """<p><strong>Style:</strong> diction · tone · figurative language (simile, metaphor, personification, irony, symbolism) · dialogue · imagery.</p>
-<p><strong>Mood:</strong> Emotion the story creates in the reader — built indirectly through setting, character, events, and style. Mood is not stated; it is sensed. Tone is the author&rsquo;s attitude toward the subject and may diverge from mood (e.g. satire).</p>""",
-                "In action/Short Story Elements.docx",
-            ) + image_block(
-                "CART process · OTRR brainstorming",
-                "../In%20action/OTRR%20CART%20brainstorming.JPG",
-                "Student brainstorming for On the Rainy River CART essay",
-                "Early diploma prep: mapping topic connections, character moments, and evidence before thesis drafting.",
-                "In action/OTRR CART brainstorming.JPG",
-            ) + image_block(
-                "CART process · thesis attempts",
-                "../In%20action/OTRR%20CART%20Thesis%20Attempts.JPG",
-                "Multiple thesis attempts for On the Rainy River",
-                "Shows iterative thesis work — moving from topic-level statements toward arguable cause → effect claims.",
-                "In action/OTRR CART Thesis Attempts.JPG",
-            ) + content_section(
-                "How these connect to the guide",
-                """<ul class="content-list">
-<li><strong>Blindspotting notice</strong> → <a href="../part-iii-method/05-film-as-text.html">Film as Text</a> + grade 12 visual literacy; profile at <a href="../part-iv-texts/05-text-quick-guide.html#blindspotting">Text Quick Guide</a></li>
-<li><strong>Short story elements</strong> → foundation for <a href="../part-iii-method/02-annotation.html">annotation</a> and close reading before analytical writing</li>
-<li><strong>OTRR CART artifacts</strong> → <a href="../part-v-diploma/01-cart.html">CART method</a> (topic decoding, transformation arc, thesis iteration)</li>
-</ul>""",
-            ) + """</div>""",
-        },
     }
 
 
 def part8():
-    method_rows = """<tr><td><strong>Analytical contract</strong></td><td>Named authorial choice + specific moment + argued effect — the move rewarded across Alberta and IB writing</td></tr>
+    method_rows = """<tr><td><strong>Analytical contract</strong></td><td>Named authorial choice + specific moment + argued effect — the core standard rewarded across Alberta and IB writing</td></tr>
 <tr><td><strong>Authorial choice</strong></td><td>Deliberate craft decision (diction, structure, POV, sound, etc.) with traceable effect on meaning or reader</td></tr>
-<tr><td><strong>Micro-claim (T·M·E)</strong></td><td>Technique · Moment · Effect — smallest unit that still argues; margin work should produce these, not highlight colour</td></tr>
-<tr><td><strong>Five-move paragraph</strong></td><td>Claim → technique + evidence → effect → evaluation → link (to thesis, guiding question, GI, or LOI)</td></tr>
+<tr><td><strong>Micro-claim (T·M·E)</strong></td><td>Technique · Moment · Effect — smallest unit that still argues; margin notes must record arguable claims, not decorative highlighting</td></tr>
+<tr><td><strong>Five-part paragraph</strong></td><td>Claim → technique + evidence → effect → evaluation → link (to thesis, guiding question, GI, or LOI)</td></tr>
 <tr><td><strong>Macro / micro</strong></td><td>Macro = whole-text choices (structure, voice, chronology); micro = sentence-level craft — strong work connects both</td></tr>
 <tr><td><strong>Portable observation</strong></td><td>Technique + effect claim deployable across multiple Paper 2 prompt types — course-long reading goal</td></tr>
 <tr><td><strong>Evidence bank</strong></td><td>Course-long collection of essay-ready textual moments tied to craft analysis (HL Essay, EE, diploma prep)</td></tr>
@@ -330,7 +244,7 @@ def part8():
 <tr><td><strong>Global issue (GI)</strong></td><td>Mechanism-based, transnational organising principle linking two works (Individual Oral) — not a theme label</td></tr>
 <tr><td><strong>Line of inquiry (LOI)</strong></td><td>Focused, arguable question on one work (HL Essay) — stated on cover form</td></tr>
 <tr><td><strong>Research question (RQ)</strong></td><td>Focused, investigable question at Extended Essay scale — not a topic area</td></tr>
-<tr><td><strong>Directional statement</strong></td><td>CART introduction move after thesis — previews how the essay will use the text to support the argument</td></tr>"""
+<tr><td><strong>Directional statement</strong></td><td>CART introduction element after thesis — previews how the essay will use the text to support the argument</td></tr>"""
 
     alberta_rows = """<tr><td><strong>CART</strong></td><td>Critical Analytical Response to Text — author → text → diploma topic; one text, one character, craft-tied argument</td></tr>
 <tr><td><strong>PRTT</strong></td><td>Personal Response to Text — reader's response to unseen text and topic; analytical, hybrid, creative, or personal format</td></tr>
@@ -343,7 +257,7 @@ def part8():
 
     ib_rows = """<tr><td><strong>Text profile</strong></td><td>Course-long document: voice, structure, time, language, imagery, character, setting — feeds Paper 2 and HL Essay</td></tr>
 <tr><td><strong>Paper 2 Matrix</strong></td><td>Maps each studied text against common prompt types — pre-exam fit rating</td></tr>
-<tr><td><strong>Comparative threading</strong></td><td>Genuine comparison woven through each paragraph — not alternating mini-essays on each text</td></tr>
+<tr><td><strong>Comparative threading</strong></td><td>Comparative analysis integrated within each paragraph, rather than alternating block summaries of each text</td></tr>
 <tr><td><strong>Block essay</strong></td><td>All of Text A, then all of Text B — primary Paper 2 structural failure; comparison disappears</td></tr>
 <tr><td><strong>Best-fit marking</strong></td><td>IB rubric applied per criterion independently — strong A does not rescue weak C</td></tr>
 <tr><td><strong>Ceiling pattern</strong></td><td>Habitual error that caps work at a band (e.g. technique spotted but effect asserted, walkthrough structure, vague GI)</td></tr>
@@ -372,19 +286,19 @@ def part8():
             "status": "draft",
             "html": f"""<div class="content-body">
 {content_section("For parents", """<ul class="content-list">
-<li>Help students stay caught up across <em>all</em> subjects — falling behind in one spills over</li>
-<li>Ensure readiness to learn — sleep and health affect focus and retention</li>
-<li>Encourage reading for enjoyment alongside school texts</li>
-<li>Offer general support — remind students they are capable</li>
+<li>Help students establish a consistent daily reading schedule and dedicated drafting blocks</li>
+<li>Support healthy routines: regular sleep schedules directly impact reading focus and analytical stamina</li>
+<li>Encourage reading for enjoyment alongside assigned course texts</li>
+<li>Support productive study habits by helping students manage coursework timelines across subjects</li>
 </ul>""", "OSA FAQ")}
 {content_section("For students", """<ul class="content-list">
-<li>Start with teacher communication — come with <strong>specific questions</strong></li>
-<li>Read on your own — comprehension and vocabulary pay off long-term</li>
-<li>Use exemplar resources to study assignment shape (see Part V and IB guides)</li>
-<li>Participate purposefully in class discussion</li>
-<li>Study partners from the same class help retention</li>
-<li>Practice writing — growth comes from volume + feedback</li>
-<li>AI tools: same honesty rules; optional pointed feedback on <em>your</em> draft if used carefully</li>
+<li>Start with teacher communication — come with <strong>specific questions</strong> about assignments or text moments</li>
+<li>Read independently — active reading habits and vocabulary development build long-term analytical skill</li>
+<li>Study assignment benchmarks to understand structural expectations (see Part V and IB guides)</li>
+<li>Participate actively and constructively in class discussions</li>
+<li>Form study partnerships to discuss texts and test interpretations</li>
+<li>Draft and revise consistently — analytical skill develops through repeated writing and targeted feedback</li>
+<li>Use digital tools responsibly: ideas and prose must be entirely your own</li>
 </ul>""", "OSA FAQ")}
 </div>""",
         },
@@ -392,7 +306,7 @@ def part8():
             "status": "draft",
             "note": "Method, Alberta, and IB program terms — shared vocabulary across the guide.",
             "html": f"""<div class="content-body">
-{content_section("How to use this glossary", """<p>Terms appear throughout Parts III–VI and in classroom feedback. When a teacher marks &ldquo;too thematic&rdquo; or &ldquo;block structure,&rdquo; this page is the reference. Alberta diploma terms apply to all students; IB terms apply to the HL pathway.</p>""")}
+{content_section("How to use this glossary", """<p>Terms appear throughout Parts III–VI and in classroom feedback. When a teacher marks &ldquo;too thematic&rdquo; or &ldquo;block structure,&rdquo; this page is the reference. Alberta diploma terms apply to all students; IB terms apply to IB Literature HL.</p>""")}
 {table_block("Method & reading terms", f"""<table {T}>
 <thead><tr><th>Term</th><th>Definition</th></tr></thead>
 <tbody>{method_rows}</tbody></table>""", "Part III · IB-ELA-Course-Guide-Context.md §2")}

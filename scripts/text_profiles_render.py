@@ -36,12 +36,14 @@ def render_profile(p: dict) -> str:
   <h2 class="content-heading">{escape(p['title'])}</h2>
   <div class="body-copy">
     <p class="profile-meta"><strong>{escape(p.get('author_line', ''))}</strong> · {escape(p.get('genre', ''))}</p>
-    <table class="content-table profile-table"><tbody>
-      <tr><th>CART character(s)</th><td>{escape(p.get('cart_chars', ''))}</td></tr>
-      <tr><th>Transformation arc</th><td>{escape(p.get('arc', ''))}</td></tr>
-      <tr><th>Universal human truth</th><td><em>{escape(p.get('uht', ''))}</em></td></tr>
-      <tr><th>CART themes</th><td>{escape(p.get('themes', ''))}</td></tr>
-    </tbody></table>
+    <div class="table-responsive">
+      <table class="content-table profile-table"><tbody>
+        <tr><th>CART character(s)</th><td>{escape(p.get('cart_chars', ''))}</td></tr>
+        <tr><th>Transformation arc</th><td>{escape(p.get('arc', ''))}</td></tr>
+        <tr><th>Universal human truth</th><td><em>{escape(p.get('uht', ''))}</em></td></tr>
+        <tr><th>CART themes</th><td>{escape(p.get('themes', ''))}</td></tr>
+      </tbody></table>
+    </div>
     <h3 class="profile-subhead">Best diploma topic clusters</h3>
     {clusters}
     <h3 class="profile-subhead">General topic approach ideas</h3>
@@ -50,8 +52,10 @@ def render_profile(p: dict) -> str:
     <ul class="content-list quotes-list">{quotes}</ul>
     <h3 class="profile-subhead">Common student mistakes</h3>
     <ul class="content-list mistakes-list">{mistakes}</ul>
+    <div class="card-back-to-top">
+      <a href="#text-nav" class="back-to-top-link"><span aria-hidden="true">↑</span> Back to Top / Text Index</a>
+    </div>
   </div>
-  <p class="content-source"><strong>Source:</strong> {escape(SOURCE)}</p>
 </section>"""
 
 
@@ -61,9 +65,13 @@ def render_all() -> str:
         f'<li><a href="#{slug(p["title"])}">{escape(p["title"])}</a></li>'
         for p in profiles
     )
+    chips = "".join(
+        f'<a href="#{slug(p["title"])}" class="jump-chip">{escape(p["title"])}</a>'
+        for p in profiles
+    )
     body = "".join(render_profile(p) for p in profiles)
     return f"""<div class="content-body">
-<section class="content-block">
+<section class="content-block" id="diploma-text-profiles-quick-reference">
   <h2 class="content-heading">Diploma text profiles · quick reference</h2>
   <div class="body-copy">
     <p>Twenty texts from the OSA Text Quick Guide — CART-ready profiles with transformation arcs, universal human truths, topic clusters, approach ideas, anchor quotes, and common mistakes.</p>
@@ -72,7 +80,6 @@ def render_all() -> str:
       <ul class="profile-toc-list">{toc}</ul>
     </nav>
   </div>
-  <p class="content-source"><strong>Source:</strong> {escape(SOURCE)}</p>
 </section>
 {body}
 </div>"""

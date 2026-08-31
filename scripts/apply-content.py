@@ -92,22 +92,11 @@ def apply_page(path: Path, key: str, data: dict) -> None:
     html = add_section_ids(html)
     html = ensure_main_columns(html)
 
-    # Update page status badge
-    status = STATUS_LABELS.get(data.get("status", "partial"), "Partial")
-    html = re.sub(
-        r'<span class="page-status(?: is-\w+)?">[^<]*</span>',
-        f'<span class="page-status is-{data.get("status", "partial")}">{status}</span>',
-        html,
-        count=1,
-    )
+    # Remove page status badge if present
+    html = re.sub(r'\s*<span class="page-status(?: is-\w+)?">[^<]*</span>', '', html)
 
-    # Update outline note
-    html = re.sub(
-        r'<p class="page-outline-note">[^<]*</p>',
-        f'<p class="page-outline-note">{note}</p>',
-        html,
-        count=1,
-    )
+    # Remove page-outline callout if present
+    html = re.sub(r'<aside class="page-outline">[\s\S]*?</aside>\s*', '', html)
 
     path.write_text(html, encoding="utf-8")
     print(f"  updated {path.relative_to(ROOT)}")

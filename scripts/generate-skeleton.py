@@ -15,7 +15,7 @@ PARTS = [
         "roman": "I",
         "title": "Our ELA Program",
         "folder": "part-i-program",
-        "audience": ["All audiences", "Print core"],
+        "audience": ["Parents and Students"],
         "dek": "Philosophy, responsibilities, feedback culture, and classroom policies — the parent-facing foundation of the guide.",
         "sections": [
             {
@@ -111,8 +111,8 @@ PARTS = [
         "roman": "II",
         "title": "Pathways · Alberta & IB",
         "folder": "part-ii-pathways",
-        "audience": ["All audiences", "Print core"],
-        "dek": "Shared core, diploma preparation for all students, and what the IB layer adds.",
+        "audience": ["Parents and Students"],
+        "dek": "Shared core, diploma preparation for all students, and what IB adds.",
         "sections": [
             {
                 "num": "01",
@@ -121,7 +121,7 @@ PARTS = [
                 "dek": "What every OSA English student experiences regardless of pathway.",
                 "outline": ["Grades 10–12 progression", "Shared texts and skills", "Alberta -1 diploma as baseline for all"],
                 "blocks": [
-                    {"type": "Diagram", "print": "Full", "heading": "One program, two doors", "note": "Pathway diagram — shared core, Alberta diploma (all), IB HL layer (elective).", "source": "Original · Context Documents/OSA FAQ English.pdf"},
+                    {"type": "Diagram", "print": "Full", "heading": "One program, two doors", "note": "Diagram — shared core, Alberta diploma (all), IB HL (elective).", "source": "Original · Context Documents/OSA FAQ English.pdf"},
                     {"type": "Prose", "print": "Full", "heading": "All students, Alberta Diploma", "note": "FAQ: all students prepare for Alberta Education English Diploma in grade 12.", "source": "Context Documents/OSA FAQ English.pdf § Differences Between -1 and IB"},
                 ],
             },
@@ -151,11 +151,11 @@ PARTS = [
             {
                 "num": "04",
                 "slug": "organising-principles",
-                "title": "Organising Principles · Distinction Table",
+                "title": "Organising Principles",
                 "dek": "Topic, theme, portable observation, guiding question, global issue, line of inquiry, research question.",
-                "outline": ["Why distinctions matter", "Full comparison table", "Common import errors", "Teaching when each applies"],
+                "outline": ["Why distinctions matter", "Organising principles overview", "Common import errors", "Teaching when each applies"],
                 "blocks": [
-                    {"type": "Table", "print": "Full", "heading": "Distinction table", "note": "Label / what it is / problem if confused — from IB context doc §2.", "source": "Guides/IB/IB-ELA-Course-Guide-Context.md"},
+                    {"type": "Table", "print": "Full", "heading": "Organising principles", "note": "Label / what it is / problem if confused — from IB context doc §2.", "source": "Guides/IB/IB-ELA-Course-Guide-Context.md"},
                     {"type": "Table", "print": "Full", "heading": "Wrong moves to avoid", "note": "Oral ≠ Paper 2; HL Essay ≠ theme essay; etc.", "source": "Guides/IB/IB-ELA-Course-Guide-Context.md §10"},
                     {"type": "Callout", "print": "Full", "heading": "Print priority", "note": "This table belongs in the family print edition — prevents years of imported structures.", "source": "Original"},
                 ],
@@ -167,8 +167,8 @@ PARTS = [
                 "dek": "Grade-by-grade focus areas across both pathways.",
                 "outline": ["Grade 10 focus", "Grade 11 focus (ENG 35, Oral, HL Essay)", "Grade 12 focus (diploma exams)", "Course-long vs exam-prep phases"],
                 "blocks": [
-                    {"type": "Table", "print": "Full", "heading": "Three time-scales", "note": "Course-long / pre-assessment / assessment day — from IB context doc.", "source": "Guides/IB/IB-ELA-Course-Guide-Context.md §3"},
-                    {"type": "Table", "print": "Full", "heading": "Integration by course phase", "note": "Early / mid / oral window / HL Essay / exam prep / EE parallel.", "source": "Guides/IB/IB-ELA-Course-Guide-Context.md §3"},
+                    {"type": "Table", "print": "Full", "heading": "Three stages of preparation", "note": "Course-long / pre-assessment / assessment day — from IB context doc.", "source": "Guides/IB/IB-ELA-Course-Guide-Context.md §3"},
+                    {"type": "Table", "print": "Full", "heading": "How preparation unfolds across the year", "note": "Early / mid / oral window / HL Essay / exam prep / EE parallel.", "source": "Guides/IB/IB-ELA-Course-Guide-Context.md §3"},
                     {"type": "Timeline", "print": "Full", "heading": "Assessment calendar", "note": "Visual timeline: HL Essay, Oral, Paper 1, Paper 2, Alberta diploma — by month.", "source": "OSA FAQ · course outlines"},
                 ],
             },
@@ -179,7 +179,7 @@ PARTS = [
         "roman": "III",
         "title": "How We Read & Write",
         "folder": "part-iii-method",
-        "audience": ["Students", "Print core"],
+        "audience": ["All Students"],
         "dek": "Shared analytical method across grades, texts, and both assessment pathways.",
         "sections": [
             {
@@ -259,7 +259,7 @@ PARTS = [
         "roman": "IV",
         "title": "Texts & Reading Program",
         "folder": "part-iv-texts",
-        "audience": ["Students", "Print reference"],
+        "audience": ["All Students"],
         "dek": "Grade-band reading lists and text profiles for diploma-ready reading.",
         "sections": [
             {
@@ -329,7 +329,7 @@ PARTS = [
         "roman": "V",
         "title": "Alberta Diploma Hub",
         "folder": "part-v-diploma",
-        "audience": ["All students", "Print core"],
+        "audience": ["All Students"],
         "dek": "CART, PRTT, and Reading Comprehension — methods, rubrics, and exemplars.",
         "sections": [
             {
@@ -392,7 +392,7 @@ PARTS = [
         "roman": "VI",
         "title": "IB Orientation",
         "folder": "part-vi-ib",
-        "audience": ["IB students", "Print summary"],
+        "audience": ["IB Students"],
         "dek": "One-page orientations per component — full preparation at ibguides.netlify.app.",
         "sections": [
             {
@@ -460,11 +460,11 @@ PARTS = [
                 "num": "06",
                 "slug": "extended-essay",
                 "title": "Extended Essay · Orientation",
-                "dek": "Diploma core — criteria A–E, RPF, English literary layer.",
-                "outline": ["EE Foundation first", "English EE layer", "Research question vs topic", "QR to osaeeguide"],
+                "dek": "Diploma core — criteria A–E, RPF, English literature focus.",
+                "outline": ["EE Foundation first", "English EE focus", "Research question vs topic", "QR to osaeeguide"],
                 "blocks": [
                     {"type": "At a glance", "print": "Full", "heading": "Assessment snapshot", "note": "4,000 words · criteria A–E · bonus points with TOK.", "source": "Guides/IB/IB-ELA-Course-Guide-Context.md §8–9"},
-                    {"type": "Prose", "print": "Summary", "heading": "Two-layer structure", "note": "EE Foundation → English EE for literary method.", "source": "Guides/IB/IB-ELA-Course-Guide-Context.md"},
+                    {"type": "Prose", "print": "Summary", "heading": "Two-part structure", "note": "EE Foundation → English EE for literary method.", "source": "Guides/IB/IB-ELA-Course-Guide-Context.md"},
                     {"type": "Link", "print": "QR", "heading": "Full EE guide", "note": "osaeeguide.netlify.app", "source": "https://osaeeguide.netlify.app/"},
                 ],
             },
@@ -475,7 +475,7 @@ PARTS = [
         "roman": "VII",
         "title": "Signature Experiences",
         "folder": "part-vii-signature",
-        "audience": ["Community", "Print core"],
+        "audience": ["All Students"],
         "dek": "Program identity events and exemplar classroom work.",
         "sections": [
             {
@@ -492,18 +492,6 @@ PARTS = [
                     {"type": "Callout", "print": "Full", "heading": "For families", "note": "What attendance/support looks like; how this differs from a regular assignment.", "source": "Original"},
                 ],
             },
-            {
-                "num": "02",
-                "slug": "in-action",
-                "title": "In Action · Classroom Highlights",
-                "dek": "Sample assignments and processes that show the method in real class work.",
-                "outline": ["Blindspotting film letter", "Short story elements reference", "CART brainstorming artifacts", "How these connect to Parts III and V"],
-                "blocks": [
-                    {"type": "Worksheet", "print": "Optional", "heading": "Blindspotting film letter", "note": "Assignment overview from In action doc.", "source": "In action/Blindspotting Film Letter.docx"},
-                    {"type": "Reference", "print": "Summary", "heading": "Short story elements", "note": "Foundation reference sheet.", "source": "In action/Short Story Elements.docx"},
-                    {"type": "Gallery", "print": "Optional", "heading": "Process artifacts", "note": "Photos/scans of class brainstorming, drafts, discussion boards.", "source": "In action/"},
-                ],
-            },
         ],
     },
     {
@@ -511,7 +499,7 @@ PARTS = [
         "roman": "VIII",
         "title": "Resources & Appendices",
         "folder": "part-viii-resources",
-        "audience": ["Reference", "Print appendix"],
+        "audience": ["Parents and Students"],
         "dek": "External tools, home support, glossary, and printable rubrics.",
         "sections": [
             {
@@ -614,20 +602,8 @@ def topbar_html(root_prefix: str) -> str:
 
 
 def pills_html(tags: list[str]) -> str:
-    mapping = {
-        "All audiences": "pill-all",
-        "Print core": "pill-print",
-        "Students": "pill-all",
-        "Print reference": "pill-print",
-        "All students": "pill-all",
-        "IB students": "pill-link",
-        "Print summary": "pill-print",
-        "Community": "pill-all",
-        "Reference": "pill-print",
-        "Print appendix": "pill-print",
-    }
     return "".join(
-        f'<span class="pill {mapping.get(t, "pill-soon")}">{t}</span>' for t in tags
+        f'<span class="pill pill-all">{t}</span>' for t in tags
     )
 
 
@@ -642,7 +618,6 @@ def placeholder_block(block: dict) -> str:
         <div class="placeholder-box" aria-hidden="true">
           <span class="placeholder-box-label">Content placeholder</span>
         </div>
-        <p class="placeholder-source"><strong>Source:</strong> {block['source']}</p>
       </article>"""
 
 
@@ -690,18 +665,11 @@ def section_page(part: dict, section: dict) -> str:
         <p class="page-subtitle">{section['dek']}</p>
         <div class="page-meta">
           {pills_html(part['audience'])}
-          <span class="page-status">Outline / placeholder</span>
         </div>
       </header>
 
       <div class="main-columns">
         <div class="main-content">
-
-      <aside class="page-outline">
-        <h2 class="page-outline-title">This page will include</h2>
-        <ul class="page-outline-list">{outline_items}</ul>
-        <p class="page-outline-note">Blocks below mark where each piece of content will live. Nothing on this page is final copy yet.</p>
-      </aside>
 
       <div class="placeholder-grid">
 {blocks}
@@ -743,14 +711,13 @@ def part_index_page(part: dict) -> str:
           <div class="card-body">
             <div class="card-title">{sec['title']}</div>
             <div class="card-desc">{sec['dek']}</div>
-            <span class="card-time">{len(sec['blocks'])} content blocks · outline</span>
           </div>
         </a>"""
         )
     cards_html = "\n".join(cards)
     outline_all = []
     for sec in part["sections"]:
-        outline_all.append(f"<li><strong>{sec['num']}</strong> {sec['title']} — {len(sec['blocks'])} blocks</li>")
+        outline_all.append(f"<li><strong>{sec['num']}</strong> <a href=\"{sec['num']}-{sec['slug']}.html\">{sec['title']}</a></li>")
     outline_list = "".join(outline_all)
 
     return f"""<!DOCTYPE html>
@@ -769,7 +736,7 @@ def part_index_page(part: dict) -> str:
     <p class="part-hero-eyebrow">Part {part['roman']}</p>
     <h1 class="part-hero-title">{part['title']}</h1>
     <p class="part-hero-dek">{part['dek']}</p>
-    <div class="page-meta">{pills_html(part['audience'])}<span class="page-status">Outline / placeholder</span></div>
+    <div class="page-meta">{pills_html(part['audience'])}</div>
   </header>
 
   <div class="dashboard-layout">
@@ -789,8 +756,8 @@ def part_index_page(part: dict) -> str:
         <ul class="sidebar-outline">{outline_list}</ul>
       </div>
       <div class="sidebar-panel sidebar-panel-dark">
-        <h2 class="col-heading">Status</h2>
-        <p class="sidebar-note">All sections are structural placeholders. Use this part index to review planned coverage before writing.</p>
+        <h2 class="col-heading">Overview</h2>
+        <p class="sidebar-note">{part['dek']}</p>
         <a class="sidebar-link" href="{root}index.html">← Back to guide home</a>
       </div>
     </aside>

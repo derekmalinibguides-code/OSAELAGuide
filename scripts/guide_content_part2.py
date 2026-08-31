@@ -1,7 +1,16 @@
 # -*- coding: utf-8 -*-
 """Parts III–VIII content — imported by guide_content.py"""
 
-from content_helpers import callout, content_section, image_block, link_card, pending, table_block
+from content_helpers import (
+    callout,
+    content_section,
+    image_block,
+    link_card,
+    pending,
+    table_block,
+    text_card,
+    text_cards_grid,
+)
 from text_profiles_render import render_all as render_text_profiles
 
 T = 'class="content-table verb-table"'
@@ -16,18 +25,18 @@ def part3():
 """ + content_section(
                 "The central analytical move",
                 """<blockquote class="pull-quote">Technique without effect is feature-spotting. Effect without technique is assertion.</blockquote>
-<p>Across every assessment, the mark scheme rewards the same contract:</p>
+<p>Every high school English assessment evaluates the same core analytical standard:</p>
 <ul class="content-list">
-<li><strong>Description</strong> — what happens / what the text is about</li>
-<li><strong>Craft analysis</strong> — named authorial choice + specific textual moment + argued effect</li>
+<li><strong>Description</strong> — what happens / what the text is about (plot summary alone is not analysis)</li>
+<li><strong>Craft analysis</strong> — named authorial choice + specific textual moment + argued reader effect</li>
 </ul>
-<p><strong>Micro-claim (T · M · E):</strong> Technique · Moment · Effect — the smallest unit that still argues. Margin work should produce claims, not highlight colour.</p>""",
+<p><strong>Micro-claim (T · M · E):</strong> Technique · Moment · Effect — a micro-claim is the smallest complete analytical argument. Annotations should record claims, not decorative highlighting.</p>""",
                 "Guides/IB/IB-ELA-Course-Guide-Context.md §2",
             ) + content_section(
                 "Macro vs micro",
                 """<p><strong>Macro</strong> — structure, narrative voice, chronology, form — choices shaping the whole text.</p>
 <p><strong>Micro</strong> — syntax, diction, sound, figurative language — fine-grain choices at sentence level.</p>
-<p>High-scoring work connects levels: analyse how micro choices reinforce macro patterns.</p>""",
+<p>Top-band essays show how line-level diction and imagery build overall structural and thematic arcs.</p>""",
             ) + link_card(
                 "Authorial choice checklist",
                 "https://ibguides.netlify.app/authorial-choice-checklist.html",
@@ -42,8 +51,8 @@ def part3():
             "html": """<div class="content-body">
 """ + content_section(
                 "What annotation should produce",
-                """<p>Annotations should demonstrate thoughtful connection to the text’s premises and literary devices — comments that accomplish varied purposes: summary, questions, theme, vocabulary, structure, author’s craft.</p>
-<p>Strong annotation reflects the <strong>what, how, and why</strong> of the text (about the text, in the text, beyond the text) with supporting details that develop understanding — not isolated highlights.</p>""",
+                """<p>Effective margin notes track narrative shifts, define key vocabulary, and identify how craft creates meaning.</p>
+<p>Strong annotation tracks the <strong>what, how, and why</strong> of the text (about the text, in the text, beyond the text) with supporting details that develop understanding — not isolated highlights.</p>""",
                 "In action/Annotation Checklist.docx",
             ) + table_block(
                 "Annotation quality indicators",
@@ -59,7 +68,7 @@ def part3():
                 "In action/Annotation Checklist.docx",
             ) + content_section(
                 "How to analyze a literary passage",
-                """<p>Literary analysis moves through three stages — the same moves strong annotation should rehearse in the margin:</p>
+                """<p>Literary analysis progresses through three stages — the same habits that strong margin notes rehearse:</p>
 <ol class="content-list ordered">
 <li><strong>Comprehension</strong> — basic understanding of how the story fits together</li>
 <li><strong>Interpretation</strong> — close reading of stated and implied details</li>
@@ -98,7 +107,7 @@ def part3():
 <li><strong>Symbolism &amp; motif</strong> — what recurs and what does it accumulate toward?</li>
 <li><strong>Structure &amp; contrast</strong> — foils, suspense, hubris, irony — how do parts comment on each other?</li>
 </ul>
-<p>Margin notes at this stage should produce <strong>micro-claims</strong> (technique · moment · effect), not colour-coded highlights alone.</p>""",
+<p>Margin notes at this stage should produce <strong>micro-claims</strong> (technique · moment · effect), not decorative highlighting alone.</p>""",
                 "How to analyze a literary passage.docx · Part III §01 analytical contract",
             ) + content_section(
                 "Stage 3 · Drawing conclusions",
@@ -111,19 +120,19 @@ def part3():
 <p>There is no single correct conclusion — but conclusions must be <em>earned</em> by the evidence and interpretation you have built. In diploma and IB writing, this stage becomes your thesis and directional plan.</p>""",
                 "How to analyze a literary passage.docx",
             ) + callout(
-                "Worked example · compression",
+                "The three stages in action",
                 """<p><strong>Comprehension:</strong> Hare boasts; tortoise accepts; hare naps; tortoise wins.</p>
 <p><strong>Interpretation:</strong> Hare&rsquo;s nap shows contempt (character); steady plodding vs. burst speed (contrast); moral stated plainly at close (author choice).</p>
-<p><strong>Conclusion:</strong> Perseverance outlasts hubris — a simple fable, but the same three-stage move scales to Hamlet, Gatsby, or a diploma unseen poem.</p>""",
+<p><strong>Conclusion:</strong> Perseverance outlasts hubris — a simple fable, but the same three-stage analytical process scales to Hamlet, Gatsby, or a diploma unseen poem.</p>""",
             ) + pending("Image", "Optional", "Sample annotated page", "Teacher model with visible margin claims.", "In action/") + """</div>""",
         },
         "part-iii-method/03-paragraph-architecture": {
             "status": "partial",
             "html": """<div class="content-body">
 """ + table_block(
-                "The five-move paragraph",
+                "The five-part paragraph",
                 f"""<table {T}>
-<thead><tr><th>Move</th><th>Function</th></tr></thead>
+<thead><tr><th>Element</th><th>Function</th></tr></thead>
 <tbody>
 <tr><td><strong>1. Claim</strong></td><td>Topic sentence advancing the organising question or thesis</td></tr>
 <tr><td><strong>2. Technique + evidence</strong></td><td>Named choice with quoted or line-referenced moment</td></tr>
@@ -131,14 +140,9 @@ def part3():
 <tr><td><strong>4. Evaluation</strong></td><td>Why the choice matters for the argument</td></tr>
 <tr><td><strong>5. Link</strong></td><td>Back to thesis, guiding question, global issue, or comparative thread</td></tr>
 </tbody></table>
-<p class="body-copy-note">Under time pressure, moves may compress — but all five should be present somewhere in the paragraph for full analytical credit.</p>""",
+<p class="body-copy-note">In timed writing, you may combine these moves, but a complete analytical paragraph must contain all five elements.</p>
+<p class="body-copy-note"><strong>Whole-essay transformation arcs:</strong> For how these individual paragraphs map across a full 4-body-paragraph essay, see <a href="../part-v-diploma/01-cart.html#essay-structure-a-character-transformation">Part V · CART Character Transformation Arc</a>.</p>""",
                 "Guides/IB/IB-ELA-Course-Guide-Context.md §2",
-            ) + image_block(
-                "Arc of the CART",
-                "../In%20action/Arc%20of%20the%20CART.JPG",
-                "CART transformation arc diagram",
-                "Visual model for character transformation in Alberta analytical writing.",
-                "In action/Arc of the CART.JPG",
             ) + pending("Examples", "Summary", "Weak vs strong topic sentences", "Modeled rewrites from diploma and IB exemplars.", "Guides/Alberta Diploma · ibguides") + """</div>""",
         },
         "part-iii-method/04-discussion": {
@@ -147,18 +151,16 @@ def part3():
 """ + content_section(
                 "Classroom discussion guidelines",
                 """<ul class="content-list">
-<li>Allow everyone a chance to speak</li>
-<li>Listen respectfully and actively</li>
-<li>Criticize ideas, not individuals</li>
-<li>Commit to learning, not debating</li>
-<li>Avoid blame, speculation, and inflammatory language</li>
-<li>Strive for intellectual humility — grapple with challenging ideas</li>
-<li>Differentiate opinion from informed knowledge; hold opinions lightly</li>
-<li>Let go of anecdotal evidence; look at broader patterns</li>
-<li>Notice defensive reactions; use them for self-knowledge</li>
-<li>Recognize how social positionality informs perspectives</li>
-<li>Differentiate safety and comfort — accept discomfort for growth</li>
-<li>Avoid assumptions about others based on perceived social group</li>
+<li>Allow everyone an equitable chance to speak and contribute</li>
+<li>Listen respectfully and actively without interruption</li>
+<li>Critique ideas and arguments, never individuals</li>
+<li>Commit to collaborative learning rather than winning a debate</li>
+<li>Avoid blame, speculation, and inflammatory rhetoric</li>
+<li>Be willing to revise your interpretation when textual evidence contradicts it</li>
+<li>Distinguish personal opinion from textually grounded evidence; hold initial impressions lightly</li>
+<li>Notice defensive reactions and examine what in the text or argument triggered them</li>
+<li>Engaging with complex and challenging literary themes requires intellectual rigor and open, evidence-based debate</li>
+<li>Consider how a character's social and historical context shapes their actions</li>
 </ul>""",
                 "In action/Classroom Discussion Guidelines.docx",
             ) + content_section(
@@ -194,7 +196,7 @@ def part3():
 <tr><td>Medium shot</td><td>Waist up — intimacy with context</td></tr>
 <tr><td>Close-up</td><td>Face dominates</td></tr>
 <tr><td>Extreme close-up</td><td>Single detail isolated</td></tr>
-<tr><td>Mise-en-scène</td><td>Arrangement of elements to tell the scene’s story</td></tr>
+<tr><td>Mise-en-scène</td><td>The deliberate arrangement of scenery, props, lighting, costume, and actor blocking within the frame</td></tr>
 <tr><td>Depth of field / focus</td><td>What is sharp vs blurred — directs attention</td></tr>
 </tbody></table>""",
                 "In action/Film Study Terminology.docx",
@@ -206,7 +208,7 @@ def part3():
             "html": """<div class="content-body">
 """ + callout(
                 "Scope note",
-                """<p>This is a <strong>practical reference</strong>, not a full theory course. The complete Literary Theory document stays a teacher resource. Lenses help you ask better questions — they do not replace the <a href="01-analytical-contract.html">analytical contract</a> (technique · moment · effect).</p>""",
+                """<p>Use these critical lenses to generate lines of inquiry, not as decorative jargon. Lenses help you ask better questions — they do not replace the <a href="01-analytical-contract.html">analytical contract</a> (technique · moment · effect).</p>""",
             ) + content_section(
                 "What literary criticism is (here)",
                 """<p>Literary criticism is <strong>interpretation</strong>, not a thumbs-up/thumbs-down review. Critics examine what a text means, how it produces meaning, and what philosophical or social questions it raises — with evidence from the text itself.</p>
@@ -217,7 +219,7 @@ def part3():
                 """<ul class="content-list">
 <li><strong>All students</strong> — lenses inform class discussion and richer reading; Alberta diploma writing still centres authorial craft and topic argument (CART/PRTT), not named theory.</li>
 <li><strong>IB students · course-long</strong> — portable observations and Paper 2 lens thinking build <em>while studying each text</em>, not the night before the exam. You cannot retrofit a lens onto finished reading without rereading.</li>
-<li><strong>Entry point question</strong> (any lens): Where does conflict exist? What is weird, contradictory, or unstated? What sticks out against the surface reading?</li>
+<li><strong>Entry point question</strong> (any lens): Identify where the text contradicts itself, subverts expectations, or leaves crucial tensions unresolved.</li>
 </ul>""",
                 "Literary Theory doc · IB-ELA-Course-Guide-Context.md §3",
             ) + table_block(
@@ -272,7 +274,8 @@ def part4():
 <tr><td>Batman Begins (F)</td><td>The Great Gatsby</td><td>Born a Crime</td></tr>
 <tr><td>Black Panther (F)</td><td>A Doll's House</td><td>Kitchen</td></tr>
 <tr><td>Gladiator (F)</td><td>The Outsider</td><td>Death of a Salesman</td></tr>
-<tr><td>Interstellar (F)</td><td>Blindspotting (F)</td><td>—</td></tr>
+<tr><td>—</td><td>Blindspotting (F)</td><td>—</td></tr>
+<tr><td>—</td><td>Interstellar (F)</td><td>—</td></tr>
 </tbody></table>"""
 
     alt_table = f"""<table {T}>
@@ -300,35 +303,458 @@ def part4():
 <tr><td>Death of a Salesman</td><td><a href="05-text-quick-guide.html#death-of-a-salesman">Profile</a></td></tr>
 </tbody></table>"""
 
+    # Grade 10 Core Text Cards
+    card_rj = text_card(
+        title="Romeo and Juliet",
+        creator="William Shakespeare",
+        form="Play · Drama",
+        badge_type="play",
+        cover_src="../assets/covers/romeo-and-juliet.jpg",
+        craft_focus=[
+            "<strong>Dramatic irony &amp; prologic framing:</strong> The Act 1 Prologue fixes the fatal catastrophe before the action starts, positioning the audience as foreknowing witnesses.",
+            "<strong>Character foil architecture:</strong> Mercutio's bawdy cynicism foils Romeo's Petrarchan melodrama; Tybalt's combustible aggression contrasts Benvolio's pacifism.",
+            "<strong>Meter &amp; verse shifts:</strong> Blank verse for public rhetoric, embedded shared sonnets for romantic intimacy, and prose for comedic or lower-status speech.",
+        ],
+        themes=[
+            "Fate vs. human agency and impulsive choice",
+            "Tribal familial loyalty vs. individual autonomy",
+            "The destructive velocity of unmediated passion",
+        ],
+        chips=["Dramatic Irony", "Shared Sonnet", "Character Foils", "Light/Dark Motif", "Prose vs Verse"],
+    )
+
+    card_pi = text_card(
+        title="Life of Pi",
+        creator="Yann Martel",
+        form="Novel · Philosophical Fiction",
+        badge_type="novel",
+        cover_src="../assets/covers/life-of-pi.jpg",
+        craft_focus=[
+            "<strong>Frame narrative &amp; layered perspective:</strong> An authorial persona frames Pi's retrospective, multi-layered account of survival in the Pacific.",
+            "<strong>Zoomorphic symbolism &amp; allegory:</strong> The animal passengers (Richard Parker, orangutan, zebra, hyena) operate as psychological projections and survival mechanisms.",
+            "<strong>Dual-ending epistemological challenge:</strong> The narrative confronts the reader with two competing versions of reality, testing the role of faith in choosing 'the better story.'",
+        ],
+        themes=[
+            "Survival instinct vs. moral conscience and spiritual discipline",
+            "Storytelling as psychological preservation and meaning-making",
+            "Faith, rationality, and the human need for transcendent narrative",
+        ],
+        chips=["Frame Narrative", "Allegory", "Unreliable Narration", "Zoomorphism", "Epistemology"],
+    )
+
+    card_alc = text_card(
+        title="The Alchemist",
+        creator="Paulo Coelho",
+        form="Novel · Allegorical Fable",
+        badge_type="novel",
+        cover_src="../assets/covers/the-alchemist.jpg",
+        craft_focus=[
+            "<strong>Parabolic fable structure:</strong> Follows the classic Monomyth / Hero's Journey across Andalusian pastures and the North African desert.",
+            "<strong>Recurring symbolic motifs:</strong> The <em>Personal Legend</em>, the <em>Soul of the World</em>, <em>Maktub</em> ('it is written'), and reading environmental omens.",
+            "<strong>Aphoristic syntax &amp; stylistic economy:</strong> Clear, declarative sentences that distill complex philosophical propositions into accessible maxims.",
+        ],
+        themes=[
+            "The courage to pursue one's purpose vs. the comfort of routine",
+            "Listening to intuition and overcoming the fear of failure",
+            "Spiritual transformation through connection with the natural world",
+        ],
+        chips=["Allegory / Fable", "Hero's Journey", "Motif Tracking", "Archetype", "Aphorism"],
+    )
+
+    card_bb = text_card(
+        title="Batman Begins",
+        creator="dir. Christopher Nolan (2005)",
+        form="Film (F) · Cinematic Craft",
+        badge_type="film",
+        cover_src="../assets/covers/batman-begins.jpg",
+        craft_focus=[
+            "<strong>Chiaroscuro lighting &amp; visual motif:</strong> Chiaroscuro lighting and subterranean settings externalize Wayne's trauma and moral conflict.",
+            "<strong>Non-linear cross-cutting:</strong> Interweaving childhood trauma with rigorous ascetic training in Bhutan to demonstrate internal metamorphosis.",
+            "<strong>Acoustic leitmotif &amp; soundscape:</strong> Hans Zimmer and James Newton Howard's ascending dual-chord hero motif and ambient bat frequencies.",
+        ],
+        themes=[
+            "Fear as weapon, motivator, and psychological threshold",
+            "Justice vs. retributive vengeance and societal decay",
+            "The construction of identity through deliberate action ('What I do defines me')",
+        ],
+        chips=["Mise-en-Scène", "Non-Linear Editing", "Leitmotif", "Visual Rhetoric", "Heroic Archetype"],
+    )
+
+    card_bp = text_card(
+        title="Black Panther",
+        creator="dir. Ryan Coogler (2018)",
+        form="Film (F) · Cinematic Craft",
+        badge_type="film",
+        cover_src="../assets/covers/black-panther.jpg",
+        craft_focus=[
+            "<strong>Dialectical character conflict:</strong> T'Challa's defensive isolationism directly confronts Killmonger's revolutionary pan-African interventionism.",
+            "<strong>Costume &amp; production design semiotics:</strong> Ruth Carter's Afrofuturist costuming and Hannah Beachler's architectural blending of traditional tribal forms with advanced technology.",
+            "<strong>Auditory juxtaposition:</strong> Ludwig Göransson's score juxtaposes traditional Senegalese talking drums and Fula flutes with Western symphonic strings and modern 808 beats.",
+        ],
+        themes=[
+            "Global moral responsibility vs. national self-preservation",
+            "Historical trauma, colonial displacement, and the diaspora",
+            "Legitimacy of power and ethical leadership in times of transition",
+        ],
+        chips=["Dialectical Conflict", "Production Design", "Soundscape", "Visual Semiotics", "Political Allegory"],
+    )
+
+    card_glad = text_card(
+        title="Gladiator",
+        creator="dir. Ridley Scott (2000)",
+        form="Film (F) · Cinematic Craft",
+        badge_type="film",
+        cover_src="../assets/covers/gladiator.jpg",
+        craft_focus=[
+            "<strong>Color grading &amp; spatial contrast:</strong> Frigid, desaturated blue-greys of Germania vs. warm golden Elysian wheatfields vs. the sun-baked ochre and crimson of the Colosseum.",
+            "<strong>Camera vantage &amp; spectator ethics:</strong> High-angle framing of imperial privilege contrasted against kinetic, low-angle handheld tracking shots during gladiatorial combat.",
+            "<strong>Lyrical memory montage:</strong> Slow-motion sensory close-ups (brushing wheat, soil) paired with Lisa Gerrard's mournful score to articulate the longing for transcendence.",
+        ],
+        themes=[
+            "Republican virtue and personal integrity vs. tyrannical decadence",
+            "Honor, stoicism, and legacy ('What we do in life echoes in eternity')",
+            "State spectacle, propaganda, and mass distraction",
+        ],
+        chips=["Color Grading", "Spectator Ethics", "Camera Framing", "Sensory Montage", "Epic Narrative"],
+    )
+
+    grade10_cards_html = "\n".join([card_rj, card_pi, card_alc, card_bb, card_bp, card_glad])
+
+    # Grade 11 Core Text Cards
+    card_mac = text_card(
+        title="Macbeth",
+        creator="William Shakespeare",
+        form="Play · Tragic Drama",
+        badge_type="play",
+        cover_src="../assets/covers/macbeth.jpg",
+        craft_focus=[
+            "<strong>Equivocation &amp; paradoxical rhetoric:</strong> The Witches' chiasmus ('Fair is foul, and foul is fair') infects Macbeth's syntax, systematically blurring moral distinction and agency.",
+            "<strong>Soliloquy as psychological dissection:</strong> From the speculative 'dagger of the mind' to the nihilistic cadence of 'Tomorrow, and tomorrow, and tomorrow', charting the progressive disintegration of conscience.",
+            "<strong>Motifs of blood, darkness, &amp; inverted nature:</strong> Lady Macbeth's somnambulism and permanent bloodstaining ('All the perfumes of Arabia') physicalize unpardonable guilt and psychological breakdown.",
+        ],
+        themes=[
+            "Unchecked ambition vs. moral disintegration and cosmic order",
+            "Fate, prophecy, and the fatal self-fulfilling illusion of agency",
+            "Tyranny, guilt, and the psychological corrosion of illegitimate power",
+        ],
+        chips=["Equivocation", "Soliloquy", "Hamartia", "Blood Motif", "Chiasmus", "Shakespearean Tragedy"],
+    )
+
+    card_per = text_card(
+        title="Persepolis",
+        creator="Marjane Satrapi",
+        form="Graphic Memoir · Non-Fiction",
+        badge_type="memoir",
+        cover_src="../assets/covers/persepolis.jpg",
+        craft_focus=[
+            "<strong>Graphic syntax &amp; high-contrast woodcut aesthetic:</strong> Stark black-and-white panels strip away visual realism to emphasize ideological absolutism and emotional severity.",
+            "<strong>Dual perspective / retrospective vantage:</strong> Juxtaposition between Marji's naive child narration and the adult author's knowing, ironic structural framing.",
+            "<strong>Visual metaphor &amp; gutter transitions:</strong> The space between panels forces the reader to actively synthesize political violence, displacement, and personal trauma.",
+        ],
+        themes=[
+            "Identity reconstruction across political rupture and cultural exile",
+            "Private autonomy vs. totalitarian state surveillance and religious dogma",
+            "Humor and irreverence as essential instruments of psychological resistance",
+        ],
+        chips=["Graphic Syntax", "Dual Vantage", "Gutter Transition", "Visual Metaphor", "Political Memoir"],
+        link_href="05-text-quick-guide.html#persepolis",
+        link_label="View Full Diploma Profile",
+    )
+
+    card_cruc = text_card(
+        title="The Crucible",
+        creator="Arthur Miller",
+        form="Play · Historical Allegory",
+        badge_type="play",
+        cover_src="../assets/covers/the-crucible.jpg",
+        craft_focus=[
+            "<strong>Allegorical double-vision:</strong> The 1692 Salem witch trials systematically dramatize the hysteria, blacklists, and ideological paranoia of 1950s McCarthyism.",
+            "<strong>Proctor's tragic arc &amp; courtroom dialectic:</strong> Escalation from private moral compromise (adultery with Abigail) to the ultimate defense of individual name and integrity.",
+            "<strong>Authorial expository essays (overt narration):</strong> Miller's embedded historical commentary interrupts dramatic action to frame institutional dogmatism directly for the reader.",
+        ],
+        themes=[
+            "Individual conscience and integrity vs. state-enforced mass conformity",
+            "Mass hysteria, weaponized morality, and institutional preservation",
+            "The sanctity of one's name and the price of ethical redemption",
+        ],
+        chips=["Allegory", "Authorial Aside", "Dialectic", "Tragic Flaw", "Institutional Paranoia"],
+    )
+
+    card_gats = text_card(
+        title="The Great Gatsby",
+        creator="F. Scott Fitzgerald",
+        form="Novel · Modernist Fiction",
+        badge_type="novel",
+        cover_src="../assets/covers/the-great-gatsby.jpg",
+        craft_focus=[
+            "<strong>Retrospective participant-narrator (Nick Carraway):</strong> 'Simultaneously enchanted and repelled', Nick's ambivalent moral lens mediates Gatsby's constructed persona.",
+            "<strong>Symbolic geography &amp; architectural contrast:</strong> East Egg (inherited aristocracy), West Egg (vulgar new money), and the Valley of Ashes (industrial exploitation under Dr. Eckleburg).",
+            "<strong>Lyrical elegiac cadence &amp; temporal distortion:</strong> Shifting between chronological memory and mythic longing ('boats against the current') to expose the illusion of repeating the past.",
+        ],
+        themes=[
+            "The American Dream as corrupting myth vs. romantic aspiration",
+            "Class insulation, aristocratic cruelty, and the illusion of reinvention",
+            "The destructive weight of idealizing memory over present reality",
+        ],
+        chips=["Unreliable Narrator", "Symbolic Geography", "Elegiac Cadence", "Green Light", "Modernism"],
+        link_href="05-text-quick-guide.html#the-great-gatsby",
+        link_label="View Full Diploma Profile",
+    )
+
+    card_doll = text_card(
+        title="A Doll's House",
+        creator="Henrik Ibsen",
+        form="Play · Modern Realist Drama",
+        badge_type="play",
+        cover_src="../assets/covers/a-dolls-house.jpg",
+        craft_focus=[
+            "<strong>Subversion of the 'Well-Made Play' formula:</strong> Replaces the expected climactic reconciliation with a rigorous analytical debate and the legendary slammed door.",
+            "<strong>Visual motifs &amp; stage properties:</strong> The locked letterbox, the hidden macaroons, the doll-like nursery setting, and the frantic, uninhibited <em>Tarantella</em> dance.",
+            "<strong>Dialogue of progressive disillusionment:</strong> Nora's realization of Torvald's petty vanity shifts the play from domestic melodrama into a sociological reckoning with bourgeois patriarchy.",
+        ],
+        themes=[
+            "Individual self-realization and human duty vs. patriarchal domestic cages",
+            "Social respectability, fiscal deceit, and the performance of gender roles",
+            "Sacrifice, hypocrisy, and the illusion of marital equality",
+        ],
+        chips=["Modern Realism", "Tarantella Motif", "Well-Made Play Subversion", "Stage Properties", "Feminist Critique"],
+    )
+
+    card_camus = text_card(
+        title="The Outsider",
+        creator="Albert Camus",
+        form="Novel · Absurdist Fiction",
+        badge_type="novel",
+        cover_src="../assets/covers/the-outsider.jpg",
+        craft_focus=[
+            "<strong>Detached first-person narration &amp; syntactic parataxis:</strong> Camus uses flat, paratactic sentences to establish Meursault's emotional detachment from social conventions.",
+            "<strong>The sun and sensory tyranny:</strong> The blinding, oppressive Algerian heat and glare function as physical triggers that shatter Meursault's passive equilibrium on the beach.",
+            "<strong>Trial as existential satire / courtroom farce:</strong> The court condemns Meursault not for the killing itself, but for his refusal to weep at his mother's funeral and perform normative grief.",
+        ],
+        themes=[
+            "The Absurd and the universe's 'benign indifference' to human meaning",
+            "Society's terror of emotional non-conformity and radical honesty",
+            "Physical immediacy vs. moral/religious rationalization",
+        ],
+        chips=["The Absurd", "Parataxis", "Existential Irony", "Sensory Motif", "First-Person Detachment"],
+    )
+
+    card_blind = text_card(
+        title="Blindspotting",
+        creator="dir. Carlos López Estrada (2018)",
+        form="Film (F) · Contemporary Social Drama",
+        badge_type="film",
+        cover_src="../assets/covers/blindspotting.jpg",
+        craft_focus=[
+            "<strong>Spoken-word verse &amp; linguistic code-switching:</strong> Heightened rhythmic verse disrupts realism to allow Collin to reclaim agency and verbal power in the climactic confrontation.",
+            "<strong>Visual semiotics of gentrification:</strong> Green juice, hipster barbershops, and changing Oakland streetscapes establish spatial displacement and cultural erasure.",
+            "<strong>Sound design &amp; psychological trauma:</strong> Diegetic siren echoes, pulsating beats, and recurring auditory triggers simulate the claustrophobic dread of Collin's final probation days.",
+        ],
+        themes=[
+            "Systemic racism, police brutality, and the criminalization of the Black body",
+            "Gentrification, loss of cultural belonging, and urban identity",
+            "Friendship, loyalty, and the differing costs of reckless behavior across racial lines",
+        ],
+        chips=["Spoken Word", "Code-Switching", "Sound Design", "Visual Semiotics", "Contemporary Drama"],
+        link_href="05-text-quick-guide.html#blindspotting",
+        link_label="View Full Diploma Profile",
+    )
+
+    card_inter = text_card(
+        title="Interstellar",
+        creator="dir. Christopher Nolan (2014)",
+        form="Film (F) · Philosophical Sci-Fi",
+        badge_type="film",
+        cover_src="../assets/covers/interstellar.jpg",
+        craft_focus=[
+            "<strong>Cross-cutting across relativistic time:</strong> Parallel editing between Cooper experiencing minutes on Miller's planet and Murphy aging decades on Earth dramatizes the tragic velocity of time.",
+            "<strong>Acoustic scale &amp; organ score:</strong> Hans Zimmer's pipe organ compositions alternate between overwhelming sonic wall and total vacuum silence, emphasizing cosmic vastness and human vulnerability.",
+            "<strong>Symbolic tactile motifs:</strong> The mechanical wristwatch, falling dust patterns, and the tesseract construct bridge abstract physics with tangible parental love.",
+        ],
+        themes=[
+            "Survival of the human species vs. individual love and familial promise",
+            "Time as a physical constraint, tragic currency, and emotional dimension",
+            "Scientific rationalism vs. transcendent intuition ('Love is the one thing that transcends dimensions of time and space')",
+        ],
+        chips=["Parallel Editing", "Acoustic Scale", "Relativistic Time", "Tactile Motifs", "Philosophical Sci-Fi"],
+    )
+
+    grade11_cards_html = "\n".join([
+        card_mac,
+        card_per,
+        card_cruc,
+        card_gats,
+        card_doll,
+        card_camus,
+        card_blind,
+        card_inter,
+    ])
+
+    # Grade 12 Core Text Cards
+    card_ham = text_card(
+        title="Hamlet",
+        creator="William Shakespeare",
+        form="Play · Shakespearean Tragedy",
+        badge_type="play",
+        cover_src="../assets/covers/hamlet.jpg",
+        craft_focus=[
+            "<strong>Soliloquy as hyper-intellection:</strong> The seven major soliloquies chart the paralyzing friction between moral conscience and active revenge (<em>'To be, or not to be'</em>, <em>'Thinking too precisely on the event'</em>).",
+            "<strong>Antic disposition &amp; weaponized wordplay:</strong> Bitter ironies, puns, and subversive double-entendres function simultaneously as protective political camouflage and psychological erosion.",
+            "<strong>Metatheater &amp; dramaturgical traps (<em>The Mousetrap</em>):</strong> The play-within-a-play serves as a moral testing ground, asserting the unique capacity of drama to expose hidden political guilt.",
+        ],
+        themes=[
+            "The paralysis of over-intellection vs. the demand for decisive moral action",
+            "Systemic corruption, espionage, and surveillance within the Danish court",
+            "Mortality, existential decay, and fatalistic surrender (<em>'The readiness is all'</em>)",
+        ],
+        chips=["Soliloquy", "Metatheater", "Antic Disposition", "Hamartia", "Revenge Tragedy", "Existential Doubt"],
+        link_href="05-text-quick-guide.html#hamlet",
+        link_label="View Full Diploma Profile",
+    )
+
+    card_ttc = text_card(
+        title="The Things They Carried",
+        creator="Tim O'Brien",
+        form="Short Story Cycle · Metafiction",
+        badge_type="novel",
+        cover_src="../assets/covers/the-things-they-carried.jpg",
+        craft_focus=[
+            "<strong>Metafictional narrative layering (<em>'Story-Truth'</em> vs. <em>'Happening-Truth'</em>):</strong> O'Brien blurs memoir and fiction to show that emotional truth often matters more than factual accuracy.",
+            "<strong>Catalogue syntax &amp; dual-weight inventory:</strong> Systematically intertwining tangible military hardware (flak jackets, morphine) with intangible psychological burdens (guilt, embarrassment, grief).",
+            "<strong>Fragmented non-linear chronology:</strong> Recursive shifts between pre-war moral cowardice (<em>'On the Rainy River'</em>), combat trauma, and post-war domestic isolation (<em>'Speaking of Courage'</em>).",
+        ],
+        themes=[
+            "Social shame as the primary driver of conformity and military submission",
+            "Storytelling as psychological confrontation, survival mechanism, and memorialization",
+            "The moral ambiguity of trauma and the inadequacy of conventional heroic tropes",
+        ],
+        chips=["Metafiction", "Story-Truth", "Catalogue Syntax", "Trauma Narrative", "Fragmented Chronology"],
+        link_href="05-text-quick-guide.html#the-things-they-carried",
+        link_label="View Full Diploma Profile",
+    )
+
+    card_kite = text_card(
+        title="The Kite Runner",
+        creator="Khaled Hosseini",
+        form="Novel · Retrospective Prose",
+        badge_type="novel",
+        cover_src="../assets/covers/the-kite-runner.jpg",
+        craft_focus=[
+            "<strong>Prolepsis &amp; retrospective first-person framing:</strong> Framing the narrative from 2001 San Francisco (<em>'There is a way to be good again'</em>), pre-loading every childhood memory with impending moral betrayal.",
+            "<strong>Symbolic motifs (the kite):</strong> Kite flying and running operate as evolving markers of paternal longing, social dominance, cowardly abandonment, and active atonement.",
+            "<strong>Micro-betrayal mirroring macro-history:</strong> Amir's personal abandonment of Hassan directly mirrors Afghanistan's descent from monarchy to Soviet invasion and Taliban tyranny.",
+        ],
+        themes=[
+            "The persistent, lifelong velocity of unaddressed childhood cowardice",
+            "The difficult boundary between passive remorse and active, costly redemption",
+            "Ethnic discrimination (Pashtun vs. Hazara) and the insulation of class privilege",
+        ],
+        chips=["Prolepsis", "Retrospective Framing", "Kite Motif", "Atonement Arc", "Class Hierarchy"],
+        link_href="05-text-quick-guide.html#the-kite-runner",
+        link_label="View Full Diploma Profile",
+    )
+
+    card_born = text_card(
+        title="Born a Crime",
+        creator="Trevor Noah",
+        form="Memoir · Autobiographical Prose",
+        badge_type="memoir",
+        cover_src="../assets/covers/born-a-crime.jpg",
+        craft_focus=[
+            "<strong>Linguistic code-switching &amp; chameleonic agency:</strong> Multi-lingual fluency (Zulu, Xhosa, Tsonga, Afrikaans, English) deployed as both protective armor and bridge across segregated worlds.",
+            "<strong>Satiric irony &amp; comedic framing:</strong> Using sharp humor to expose the administrative absurdity and cruelty of apartheid without trivializing its generational trauma.",
+            "<strong>Episodic vignettes anchored by maternal tribute:</strong> Structuring formative boyhood memories around Patricia Noah's fiercely independent, subversive love and spiritual defiance.",
+        ],
+        themes=[
+            "Language as self-constructed identity and instrument of liberation",
+            "Systemic institutional racism and the criminalization of mixed-race existence",
+            "Resilience, imagination, and the boundless courage of maternal guidance",
+        ],
+        chips=["Code-Switching", "Satiric Irony", "Autobiographical Vignette", "Apartheid System", "Maternal Tribute"],
+        link_href="05-text-quick-guide.html#born-a-crime",
+        link_label="View Full Diploma Profile",
+    )
+
+    card_kit = text_card(
+        title="Kitchen",
+        creator="Banana Yoshimoto",
+        form="Novella · Japanese Realist Fiction",
+        badge_type="novel",
+        cover_src="../assets/covers/kitchen.jpg",
+        craft_focus=[
+            "<strong>Domestic spatial symbolism:</strong> The kitchen as the sensory, humming sanctuary of nourishment, labor, and domestic survival following catastrophic bereavement.",
+            "<strong>Lyrical impressionism &amp; understated interiority:</strong> Restrained, intimate first-person reflection that captures the non-linear, quiet texture of grief without sentimentality.",
+            "<strong>Chosen family &amp; queer kinship:</strong> Eriko's vibrant transgender maternal presence offering Mikage a non-traditional blueprint for healing and self-reinvention.",
+        ],
+        themes=[
+            "The sensory and emotional process of grief recovery through mundane rituals",
+            "Chosen family and the courage to accept unexpected tenderness after loss",
+            "Impermanence (<em>mono no aware</em>), domestic sanctuary, and resilience",
+        ],
+        chips=["Domestic Space", "Lyrical Impressionism", "Chosen Family", "Grief Recovery", "Sensory Motif"],
+        link_href="05-text-quick-guide.html#kitchen",
+        link_label="View Full Diploma Profile",
+    )
+
+    card_sales = text_card(
+        title="Death of a Salesman",
+        creator="Arthur Miller",
+        form="Play · Modern American Tragedy",
+        badge_type="play",
+        cover_src="../assets/covers/death-of-a-salesman.jpg",
+        craft_focus=[
+            "<strong>Expressionistic mobile concurrency:</strong> Seamlessly dissolving boundaries between present domestic collapse and Willy's idealized past projections without scene breaks.",
+            "<strong>Scenographic permeability &amp; spatial entrapment:</strong> The skeletal house enveloped by towering, suffocating apartment buildings physicalizing corporate claustrophobia.",
+            "<strong>Dialectic of father-son mythology:</strong> Willy's tragic refusal to relinquish the myth of being <em>'well-liked'</em> contrasted against Biff's agonizing breakthrough to self-truth (<em>'He had the wrong dreams'</em>).",
+        ],
+        themes=[
+            "The destructive mythology and human casualties of the commodified American Dream",
+            "Self-deception, inherited generational damage, and the tragedy of unexamined ambition",
+            "Capitalist exploitation of the disposable worker vs. essential human dignity",
+        ],
+        chips=["Expressionism", "Mobile Concurrency", "American Tragedy", "Father-Son Dialectic", "Commodity Critique"],
+        link_href="05-text-quick-guide.html#death-of-a-salesman",
+        link_label="View Full Diploma Profile",
+    )
+
+    grade12_cards_html = "\n".join([
+        card_ham,
+        card_ttc,
+        card_kite,
+        card_born,
+        card_kit,
+        card_sales,
+    ])
+
     return {
         "part-iv-texts/01-reading-program-overview": {
             "status": "draft",
             "html": f"""<div class="content-body">
-{content_section("How the reading list works", """<p>Not every text is read in every course each year. Each teacher selects from the program list. Every course also includes short stories and poems. <strong>(F)</strong> denotes film.</p>
-<p><em>This list is subject to change and is constantly being updated.</em></p>""", "OSA FAQ")}
+{content_section("How the reading list works", """<p>Teachers select course texts annually from this approved departmental reading list. Every course also includes short stories, poetry, and supplementary essays. <strong>(F)</strong> denotes film.</p>
+<p><em>Reading selections are reviewed and updated annually.</em></p>""", "OSA FAQ")}
 {table_block("Grade-band reading lists", reading_table, "OSA FAQ")}
 {table_block("Alternative reading options", alt_table, "OSA FAQ")}
 {callout("Classroom libraries", "<p>Rooms <strong>209</strong> and <strong>212</strong> — additional reading opportunities beyond the core list.</p>", "callout-green")}
 </div>""",
         },
         "part-iv-texts/02-grade-10": {
-            "status": "partial",
+            "status": "draft",
             "html": f"""<div class="content-body">
 {table_block("Grade 10 core list", """<table """ + T + """><tbody>
-<tr><td>Romeo and Juliet · Life of Pi · The Alchemist · Batman Begins (F) · Black Panther (F) · Gladiator (F) · Interstellar (F)</td></tr>
+<tr><td>Romeo and Juliet · Life of Pi · The Alchemist · Batman Begins (F) · Black Panther (F) · Gladiator (F)</td></tr>
 </tbody></table>""", "OSA FAQ")}
-{pending("Card grid", "Per text", "Text profile placeholders", "One card per major work — genre, skills focus, link to profile when written.", "Unit materials")}
+{text_cards_grid("Grade 10 Core Text Profiles", grade10_cards_html, "Unit materials · OSA English Department", intro="Grade 10 introduces essential analytical tools across drama, prose, and film.")}
 </div>""",
         },
         "part-iv-texts/03-grade-11": {
-            "status": "partial",
+            "status": "draft",
             "html": f"""<div class="content-body">
 {table_block("Grade 11 core list", """<table """ + T + """><tbody>
-<tr><td>Macbeth · Persepolis · The Crucible · The Great Gatsby · A Doll's House · The Outsider · Blindspotting (F)</td></tr>
+<tr><td>Macbeth · Persepolis · The Crucible · The Great Gatsby · A Doll's House · The Outsider · Blindspotting (F) · Interstellar (F)</td></tr>
 </tbody></table>""", "OSA FAQ")}
+{text_cards_grid("Grade 11 Core Text Profiles", grade11_cards_html, "Unit materials · OSA English Department", intro="Grade 11 focuses on tragedy, modernist prose, historical allegory, and visual storytelling.")}
 {link_card("IB Text Profile tool", "https://ibguides.netlify.app/Paper%202/ib_text_profile_template.html", "Open text profile template", "Course-long observations for Paper 2, Oral, and HL Essay.", "ibguides.netlify.app")}
 {table_block("Quick Guide profiles (grade 11 texts)", quick_guide_links, "Text Quick Guide")}
-{pending("Card grid", "Per text", "Macbeth · Crucible · Doll's House profiles", "Not in Quick Guide — unit profiles still to build.", "Unit materials")}
 </div>""",
         },
         "part-iv-texts/04-grade-12": {
@@ -337,6 +763,7 @@ def part4():
 {table_block("Grade 12 core list", """<table """ + T + """><tbody>
 <tr><td>Hamlet · The Things They Carried · The Kite Runner · Born a Crime · Kitchen · Death of a Salesman</td></tr>
 </tbody></table>""", "OSA FAQ")}
+{text_cards_grid("Grade 12 Core Text Profiles", grade12_cards_html, "Unit materials · OSA English Department", intro="Grade 12 prepares students for diploma and IB analysis through advanced study of tragedy, metafiction, memoir, and modern drama.")}
 {content_section("Diploma text profiles", """<p>Full CART-ready profiles for all twenty Quick Guide texts — including films and stories taught in other grades — live on <a href="05-text-quick-guide.html"><strong>Section 05 · Diploma Text Quick Guide</strong></a>.</p>""", "Text Quick Guide")}
 {table_block("Profiles for grade 12 core texts", grade12_links, "Text Quick Guide")}
 </div>""",
@@ -357,92 +784,152 @@ def part5():
             "html": """<div class="content-body">
 """ + content_section(
                 "What CART is really asking",
-                """<p>The CART essay analyzes the relationship between <strong>author → text → topic</strong>: what the author is arguing about the diploma topic and how craft constructs that message. This is not personal response (that is PRTT).</p>
+                """<p>The CART essay analyzes the relationship between <strong>author → text → topic</strong>: what the author is arguing about the diploma topic and how craft constructs that message. This is not personal response (that is PRTT). Focus on authorial intent and literary architecture.</p>
 <ul class="content-list">
-<li><strong>Your job:</strong> Build a specific argument using one text and one character; tie every claim to authorial choice and effect</li>
-<li><strong>Not this:</strong> Plot summary, personal reaction, or broad thematic overview without craft analysis</li>
-<li><strong>Remember:</strong> You are not analyzing characters as people but as tools the author uses to establish an idea</li>
+<li><strong>Author → Text:</strong> What is the author arguing about the topic, and how does the text itself prove it?</li>
+<li><strong>Your job:</strong> Build a specific argument about the topic using one text and one character. Analyze how the writing constructs that argument, tying every claim to authorial choice and reader effect.</li>
+<li><strong>Not this:</strong> A plot summary, personal reaction, or broad thematic overview without craft analysis. Characters are artistic constructions the author uses to establish an idea, not real people.</li>
 </ul>
 <blockquote class="pull-quote">A specific, honest, well-argued thesis with competent evidence integration will always outscore a vague, beautifully worded essay that says nothing.</blockquote>""",
-                "CART Writing Notes · Diploma Exam Study Guide - CART.pdf",
+                "CART Writing Notes · ELA 30-1 Diploma Exam Study Guide CART Essay.docx §1",
             ) + content_section(
                 "Decoding the diploma topic",
-                """<p>Every topic follows the same sentence structure. Treat each keyword as a locked door you must open before writing.</p>
+                """<p>Every diploma topic follows the same sentence structure. Define every key term in the prompt before planning your argument.</p>
 <ol class="content-list ordered">
-<li><strong>Look up every abstract noun.</strong> Dictionary definitions reveal connotations — <em>longing</em> implies absence; <em>construction</em> implies active building.</li>
-<li><strong>Paraphrase the topic</strong> in your own words before writing. This is your comprehension checkpoint.</li>
-<li><strong>Check relationships between all words.</strong> Missing an element greatly impacts your grade.</li>
-<li><strong>Check the causal verb</strong> (affects, shapes, influences). Your thesis must show cause → effect — state cause before effect.</li>
-<li><strong>Watch for and / or.</strong> If two concepts appear, both must appear in your thesis.</li>
+<li><strong>Step 1 — Look up every abstract noun:</strong> Dictionary definitions reveal connotations you may have missed. <em>Longing</em> implies absence; <em>construction</em> implies active building. These nuances direct your argument.</li>
+<li><strong>Step 2 — Paraphrase the topic:</strong> Put the topic entirely in your own words before writing a single sentence of your essay. This is your comprehension checkpoint.</li>
+<li><strong>Step 3 — Check the causal verb:</strong> The verb linking the two concepts (<em>affects</em>, <em>shapes</em>, <em>plays</em>, <em>influences</em>) tells you the relationship you must argue. Your thesis must show this link as cause → effect.</li>
+<li><strong>Step 4 — Watch for And / Or:</strong> If two concepts appear in the topic, both must appear in your response. Check that your thesis addresses each one.</li>
 </ol>
-<p class="body-copy-note"><strong>Topic example (Jan 2025):</strong> <em>…an individual's longing for the comfort associated with a sense of place.</em> — <em>longing</em> signals desire for what is absent; <em>comfort</em> implies safety or contentment (not only coziness); <em>sense of place</em> can mean belonging across identity, family, and community, not only physical location.</p>""",
-                "-1 CART Writing Notes (revised).docx",
+<p class="body-copy-note"><strong>Topic example (Jan 2025):</strong> <em>…an individual's longing for the comfort associated with a sense of place.</em> — <em>longing</em> signals desire for what is absent; <em>comfort</em> implies safety, psychological refuge, or contentment (not merely physical coziness); <em>sense of place</em> can mean belonging across identity, family, and community, not only physical geography.</p>""",
+                "ELA 30-1 Diploma Exam Study Guide CART Essay.docx §2 · -1 CART Writing Notes (revised).docx",
             ) + table_block(
-                "Three thesis structures",
-                f"""<table {T}>
-<thead><tr><th>Structure</th><th>When to use</th><th>Pattern</th></tr></thead>
+                "Four thesis structures",
+                f"""<p>Your thesis is the anchor of your entire essay. A strong thesis states a specific argument, establishes cause → effect, and implies depth (how and why). Four structures are available to you as starting points or inspiration:</p>
+<table {T}>
+<thead><tr><th>Structure</th><th>When to use</th><th>Architectural Pattern</th></tr></thead>
 <tbody>
-<tr><td><strong>A · HOWEVER</strong></td><td>Character starts somewhere, faces disruption, ends differently</td><td>Under normal conditions, [X]; <em>however</em>, when [circumstance], [result] because [reason].</td></tr>
-<tr><td><strong>B · WHEN / BECAUSE</strong></td><td>Direct cause-and-effect with a clear mechanism</td><td>[Effect] occurs <em>when</em> [condition] <em>because</em> [human truth].</td></tr>
-<tr><td><strong>C · COMPLICATION</strong></td><td>Argument hinges on paradox or irony in the topic</td><td>[Quality], at [extreme], carries unexpected cost: rather than [expected], it produces [paradox] — revealing [deeper truth].</td></tr>
+<tr><td><strong>A · HOWEVER</strong></td><td>Character starts somewhere, faces disruption, ends differently</td><td>Under normal conditions, [X]; <em>however</em>, when [special circumstance], [result] because [underlying reason].</td></tr>
+<tr><td><strong>B · WHEN / BECAUSE</strong></td><td>Direct cause-and-effect with a clear mechanism</td><td>[Effect] occurs <em>when</em> [condition] <em>because</em> [underlying human truth].</td></tr>
+<tr><td><strong>C · COMPLICATION</strong></td><td>Argument hinges on paradox, irony, or extreme form</td><td>[Quality], when it reaches [extreme form], carries unexpected cost: rather than [expected], it produces [paradox] — revealing [deeper human truth].</td></tr>
+<tr><td><strong>D · CRAFT</strong></td><td>Explicitly driven by literary architecture and craft devices</td><td>[Author] utilizes [craft choice(s)] to illustrate [condition/action]; <em>however</em>, this [choice/mechanism] ultimately reveals [deeper underlying truth] regarding [topic].</td></tr>
 </tbody></table>
-<p class="body-copy-note"><strong>Words to avoid:</strong> shows / demonstrates (plot-summary signals) · can / may / might (lack of conviction) · good/bad dichotomies. <strong>Words to use:</strong> when, because, however — specific causal language. Thesis structures are entrance points; nuance of ideas matters more than the exact template.</p>""",
-                "Diploma Exam Study Guide - CART.pdf §3",
-            ) + table_block(
-                "Levels of thinking in the thesis",
-                f"""<table {T}>
-<thead><tr><th>Level</th><th>What the thesis does</th></tr></thead>
+<p class="body-copy-note"><strong>Words to avoid:</strong> <em>shows / demonstrates</em> (plot summary words) · <em>can / may / might</em> (signals lack of conviction) · <em>good or bad / positive or negative</em> (oversimplified false dichotomies). <strong>Words to use:</strong> <em>when, because, however, exposes, destabilizes, weaponizes, paralyzes</em> — rigorous causal and analytical phrasing.</p>""",
+                "ELA 30-1 Diploma Exam Study Guide CART Essay.docx §3",
+            ) + content_section(
+                "Thesis models in practice · Structures A, B, C & D",
+                """<p>See how each thesis structure operates across Satisfactory, Proficient, and Excellent benchmark tiers on a sample topic (e.g., <em>an individual's response to moral responsibility and self-awareness</em>):</p>
+<div class="table-wrap"><table class="content-table verb-table">
+<thead><tr><th>Structure</th><th>Level</th><th>Exemplar Thesis Statement</th><th>Marker Rationale</th></tr></thead>
 <tbody>
-<tr><td><strong>Satisfactory · Relevant</strong></td><td>States <em>what</em> happens — cause and effect exists but mechanism is thin</td></tr>
-<tr><td><strong>Proficient · Thoughtful</strong></td><td>Explains <em>how</em> and under what conditions — why this combination produces this result</td></tr>
-<tr><td><strong>Excellent · Insightful</strong></td><td>Synthesizes <em>why</em> it matters — what the pattern reveals about human nature or moral cost</td></tr>
-</tbody></table>""",
-                "CART Writing Notes · Diploma Exam Study Guide - CART.pdf",
-            ) + image_block(
-                "Arc of the CART",
-                "../In%20action/Arc%20of%20the%20CART.JPG",
-                "CART character transformation arc",
-                "Who they were → pressure point → result → lesson about the topic.",
-                "In action/",
-            ) + table_block(
-                "Essay structure A · Character transformation",
-                f"""<table {T}>
-<thead><tr><th>Stage</th><th>Function</th></tr></thead>
+<tr><td rowspan="3"><strong>Structure A<br>(HOWEVER)</strong></td><td>Satisfactory</td><td>Individuals who are self-aware tend to understand their responsibilities; however, when they face difficult circumstances, that self-awareness can make it harder for them to act.</td><td>States a basic contrast, but the mechanism remains general.</td></tr>
+<tr><td>Proficient</td><td>When an individual develops genuine self-awareness about their moral obligations, they are initially compelled to meet them; however, when that awareness exposes the personal cost of responsibility, they may choose avoidance because self-knowledge without courage produces paralysis rather than integrity.</td><td>Establishes a clear psychological turning point and causal mechanism.</td></tr>
+<tr><td>Excellent</td><td>When an individual possesses the moral clarity to recognize injustice, they are driven to act in its name; however, when that drive transforms into consuming self-scrutiny, it corrupts the very capacity for action it was meant to enable — leaving the individual not more virtuous, but more complicit, because understanding without will is its own form of moral failure.</td><td>Deep philosophical insight into moral complicity and psychological collapse.</td></tr>
+<tr><td rowspan="3"><strong>Structure B<br>(WHEN / BECAUSE)</strong></td><td>Satisfactory</td><td>An individual will struggle to deal with their responsibilities when they become too focused on themselves, because self-awareness can get in the way of action.</td><td>Direct cause and effect, but simplistic mechanism.</td></tr>
+<tr><td>Proficient</td><td>An individual's ability to fulfill their responsibilities deteriorates when their self-awareness becomes fixated on the consequences of action rather than its necessity, because a mind trained on risk and cost will always find reasons to delay what it cannot face.</td><td>Clear explanation of the internal thought process driving avoidance.</td></tr>
+<tr><td>Excellent</td><td>Moral collapse becomes inevitable when an individual allows self-awareness to deepen into self-absorption, because the shift from knowing one's obligations to cataloguing one's feelings about them replaces responsibility with introspection — and introspection, however sophisticated, is not the same as conscience.</td><td>Profound distinction between introspection and genuine moral conscience.</td></tr>
+<tr><td rowspan="3"><strong>Structure C<br>(COMPLICATION)</strong></td><td>Satisfactory</td><td>Self-awareness, when it becomes too intense, can make dealing with responsibility harder — revealing that knowing yourself is not always a good thing.</td><td>Names a paradox, but resolves it with an overgeneralized cliché.</td></tr>
+<tr><td>Proficient</td><td>Self-awareness, when it sharpens into an honest reckoning with one's own limitations, undermines an individual's confidence in their ability to act — revealing that the clearer a person sees their responsibilities, the more paralyzed they may become by the fear of failing them.</td><td>Explores the tension between clarity of vision and fear of failure.</td></tr>
+<tr><td>Excellent</td><td>Self-awareness, when it deepens into unsparing clarity, carries a destructive potential: rather than equipping an individual to meet their responsibilities with greater integrity, it exposes the gap between what they know they must do and what they are capable of doing — revealing that moral intelligence, without the will to act on it, is not a virtue but a source of private devastation.</td><td>Synthesizes the tragic irony of intellectual clarity divorced from courage.</td></tr>
+<tr><td rowspan="3"><strong>Structure D<br>(CRAFT)</strong></td><td>Satisfactory</td><td>In <em>Hamlet</em>, Shakespeare uses the motif of acting and performed identity to show that Hamlet is trying to trick Claudius; however, this choice makes it harder for him to take real responsibility for his actions.</td><td><strong>Why it's only Satisfactory:</strong> It states what the choice is, but treats the outcome as a simple plot point rather than an explored mechanism.</td></tr>
+<tr><td>Proficient</td><td>Shakespeare utilizes Hamlet's performance of madness to shield the protagonist from the political dangers of Elsinore; however, this deliberate fragmentation of self ultimately paralyzes his capacity for authentic action, because a life built on illusion eventually erodes the clarity required for moral responsibility.</td><td><strong>Why it's Proficient:</strong> It establishes a clear cause-and-effect chain, showing exactly how the authorial choice impacts the character's internal state.</td></tr>
+<tr><td>Excellent</td><td>Shakespeare weaponizes theatrical performance to expose the futility of calculated action; however, as Hamlet's strategic play-acting devolves into genuine psychological paralysis, his reliance on illusion becomes his prison. Ultimately, this reveals that substituting the performance of justice for the execution of duty renders an individual complicit in the very corruption they sought to cleanse.</td><td><strong>Why it's Excellent:</strong> It synthesizes why it matters, moving from the literary device to a profound, universal commentary on human nature and the specific cost of that craft choice.</td></tr>
+</tbody></table></div>
+<p class="body-copy-note"><strong>Why markers favor Structure D:</strong> Use Structure D when you want your essay to be explicitly driven by how the author constructs the text, directly linking literary architecture to thematic meaning. This structure ensures your essay never slips into a plot summary.</p>""",
+                "ELA 30-1 Diploma Exam Study Guide CART Essay.docx §3",
+            ) + content_section(
+                "Levels of thinking in the thesis · The What, How & Why",
+                """<p>The diploma rubric rewards depth of analysis over surface plot summary. Markers read hundreds of essays; here is how to distinguish your argument by shifting from simple plot recap to precise craft analysis:</p>
+<div class="table-wrap"><table class="content-table verb-table">
+<thead><tr><th>Tier &amp; Level</th><th>Analytical Focus</th><th>The Trap vs. Breakthrough</th><th>Exemplar Thinking</th></tr></thead>
 <tbody>
-<tr><td><strong>Introduction</strong></td><td>General observation → text link → thesis → directional statement</td></tr>
-<tr><td><strong>Stage 1 · Who they were</strong></td><td>Starting conditions in relation to the topic</td></tr>
-<tr><td><strong>Stage 2 · Pressure point</strong></td><td>What disrupts the status quo and why it hits this character</td></tr>
-<tr><td><strong>Stage 3 · Result</strong></td><td>What changed or failed to change — analyze, do not retell</td></tr>
-<tr><td><strong>Stage 4 · Lesson</strong></td><td>What the transformation reveals about the topic (Excellent-level synthesis)</td></tr>
-<tr><td><strong>Conclusion</strong></td><td>Restate thesis in new language; end with significance, not summary</td></tr>
-</tbody></table>""",
-                "Diploma Exam Study Guide - CART.pdf §4a · CART Writing Notes",
+<tr><td><strong>Tier 1: Satisfactory<br>(The &ldquo;What&rdquo;)</strong></td><td>Reporting from the sidelines — telling what happens and noting a basic cause-and-effect without explaining how it works.</td><td><strong>The Trap:</strong> Reads like a book report or plot summary with theme labels.</td><td><em>&ldquo;In Hamlet, Shakespeare uses Hamlet to explore the theme of revenge and its consequences.&rdquo;</em></td></tr>
+<tr><td><strong>Tier 2: Proficient &amp; Thoughtful<br>(The &ldquo;How&rdquo;)</strong></td><td>Looking under the hood — explaining how the character got there and the exact psychological mechanism driving their choices. <em>(The HOWEVER structure lives here)</em>.</td><td><strong>The Breakthrough:</strong> Explains the specific conditions and pressures causing a character to shift or crack.</td><td><em>&ldquo;Hamlet enters the play with the moral clarity to name Claudius's crime; however, when that clarity becomes an obsession with certainty over action, it destroys not only Claudius but everyone Hamlet claims to protect — revealing that justice deferred is not justice refined, but justice abandoned.&rdquo;</em></td></tr>
+<tr><td><strong>Tier 3: Excellent &amp; Insightful<br>(The &ldquo;Why&rdquo;)</strong></td><td>The gold standard — explaining plot, analyzing mechanics, then zooming out to synthesize why any of this matters on a universal level. <em>(The COMPLICATION structure shines brightest here)</em>.</td><td><strong>The Breakthrough:</strong> Moving from the specific character's story to a profound, universal commentary on human nature and moral costs.</td><td><em>&ldquo;Self-awareness, when it deepens into unsparing clarity, carries a destructive potential: rather than equipping Hamlet to act with greater integrity, it exposes the unbridgeable gap between what he knows he must do and what he is capable of doing — revealing that moral intelligence, without the will to act on it, is not a virtue but a source of paralysis and private devastation.&rdquo;</em></td></tr>
+</tbody></table></div>
+<div class="table-wrap"><table class="content-table verb-table">
+<thead><tr><th>Rubric Tier</th><th>Summary Formula</th></tr></thead>
+<tbody>
+<tr><td><strong>Satisfactory</strong></td><td><em>&ldquo;This happened.&rdquo;</em></td></tr>
+<tr><td><strong>Proficient</strong></td><td><em>&ldquo;This happened because this specific pressure changed the character's mindset.&rdquo;</em></td></tr>
+<tr><td><strong>Excellent</strong></td><td><em>&ldquo;This happened, which proves a tragic, messy truth about how all humans handle pressure.&rdquo;</em></td></tr>
+</tbody></table></div>""",
+                "ELA 30-1 Diploma Exam Study Guide CART Essay.docx §3",
+            ) + content_section(
+                "Essay structure A · Character transformation arc",
+                f"""<p>The character transformation arc structures the essay around how an individual moves through conflict — analyzing not just <em>what</em> happens, but <em>how</em> pressures force change and <em>why</em> that shift produces a universal lesson about the topic. Follow one character through time: who they were → the pressure that changed them → what they became → what that reveals.</p>
+<figure class="content-figure">
+  <img src="../In%20action/Arc%20of%20the%20CART.JPG" alt="Arc of the CART character transformation whiteboard diagram" loading="lazy">
+  <figcaption class="image-caption">Arc of the CART: Where a character starts (BP1 · What) → Changing conditions &amp; pressures (BP2 · How) → The change / result (BP3 · How) → Extracted lesson about the topic (BP4 · Why).</figcaption>
+</figure>
+<div class="table-wrap"><table {T}>
+<thead><tr><th>Stage / Paragraph</th><th>Analytical Focus</th><th>Function &amp; Question</th></tr></thead>
+<tbody>
+<tr><td><strong>Introduction</strong></td><td>Orientation &amp; thesis</td><td>General observation → text link → thesis → directional statement</td></tr>
+<tr><td><strong>BP1 · Stage 1: Who they were</strong></td><td>Starting conditions</td><td>Where the character starts — traits, situation, beliefs, and status quo in relation to the topic (<em>What</em>)</td></tr>
+<tr><td><strong>BP2 · Stage 2: Pressure point</strong></td><td>Catalyst for change</td><td>Examine changing conditions or pressures pushing the character to change — what disrupts the status quo? (<em>How</em>)</td></tr>
+<tr><td><strong>BP3 · Stage 3: The result</strong></td><td>Transformation outcome</td><td>What is the change (or failure to change)? Why this particular result? Analyze the shift rather than retelling plot (<em>How</em>)</td></tr>
+<tr><td><strong>BP4 · Stage 4: The lesson</strong></td><td>Philosophical synthesis</td><td>What is the lesson that can be extracted from observing this process? (<em>Why</em> · Excellent-level synthesis about the topic)</td></tr>
+<tr><td><strong>Conclusion</strong></td><td>Significance</td><td>Restate thesis in new language; show how your stages built to the insight; end with broader significance, not summary</td></tr>
+</tbody></table></div>
+<p class="body-copy-note"><strong>The What → How → Why progression:</strong> The transformation arc moves from establishing who the character was (<em>What</em>), through the pressures and mechanics of change (<em>How</em>), to the underlying insight about the human condition (<em>Why</em>). Best for texts with a clear protagonist arc.</p>""",
+                "In action/Arc of the CART.JPG · ELA 30-1 Diploma Exam Study Guide CART Essay.docx §4 · CART Writing Notes",
             ) + content_section(
                 "Essay structure B · Thematic exploration",
                 """<p>Follow an idea through layers of complexity rather than a character through time. Best when your argument hinges on a paradox, when two concepts are in tension, or when you write more naturally as an essayist.</p>
-<ul class="content-list">
-<li><strong>Angle 1</strong> — establish the idea in its straightforward form under normal conditions</li>
-<li><strong>Angle 2</strong> — introduce the complication (<em>however</em> / <em>and yet</em> turn)</li>
-<li><strong>Angle 3</strong> — reveal the cost or insight (synthesis about human nature)</li>
-</ul>
-<p class="body-copy-note">Pairs naturally with the <strong>COMPLICATION</strong> thesis structure. Both models reach the same Excellent-level synthesis — chronological arc vs. layered idea.</p>""",
-                "Diploma Exam Study Guide - CART.pdf §4b",
+<div class="table-wrap"><table class="content-table verb-table">
+<thead><tr><th>Paragraph</th><th>Layer</th><th>Analytical Function</th></tr></thead>
+<tbody>
+<tr><td><strong>Introduction</strong></td><td>Framework</td><td>General observation → text link → thesis (pairs with COMPLICATION structure) → directional statement.</td></tr>
+<tr><td><strong>Body Paragraph 1</strong></td><td>Angle 1: Straightforward Form</td><td>Establish the idea in its straightforward form — what does the text show us about this concept under normal conditions?</td></tr>
+<tr><td><strong>Body Paragraph 2</strong></td><td>Angle 2: The Complication</td><td>Introduce the complication — where does the text challenge, subvert, or deepen that initial idea? This is your &ldquo;however&rdquo; or &ldquo;and yet&rdquo; turn.</td></tr>
+<tr><td><strong>Body Paragraph 3</strong></td><td>Angle 3: The Cost / Insight</td><td>Reveal the cost or insight — what does the complication ultimately reveal about human nature? This is your philosophical synthesis.</td></tr>
+<tr><td><strong>Conclusion</strong></td><td>Resolution</td><td>Show how your three angles built to the insight. Connect back to the thesis explicitly and end with universal significance.</td></tr>
+</tbody></table></div>
+<p class="body-copy-note"><strong>Note:</strong> Both Structure A and Structure B reach the same Excellent-level synthesis. The difference is the path: chronological arc vs. layered idea. The Thematic model pairs naturally with the <strong>COMPLICATION</strong> thesis structure.</p>""",
+                "ELA 30-1 Diploma Exam Study Guide CART Essay.docx §4",
+            ) + content_section(
+                "Essay structure C · Craft-driven analysis",
+                """<p>Follow the mechanics of storytelling: Rather than chasing a character chronologically through time, organize your essay around <strong>how the author's deliberate choices construct the text's central argument</strong>.</p>
+<p>This model is best when your thesis hinges on structural choices, recurring motifs, narrative framing, or stylistic layers. It is a foolproof way to ensure you never accidentally slide into a plot summary.</p>
+<div class="table-wrap"><table class="content-table verb-table">
+<thead><tr><th>Paragraph</th><th>Architectural Phase</th><th>Focus &amp; Analytical Move</th></tr></thead>
+<tbody>
+<tr><td><strong>Introduction</strong></td><td>The Blueprint Setup</td><td>General observation → text link → craft-focused thesis (Structure D) → directional statement outlining your chosen literary devices.</td></tr>
+<tr><td><strong>Body Paragraph 1</strong></td><td>The Blueprint<br>(Establishing Motif / Choice)</td><td>Establish how and why the author introduces this specific craft choice or motif. What is its initial function in relation to character or setting under normal conditions? <em>Focus: Don't just name the device; prove what thematic reality the author is building right out of the gate.</em></td></tr>
+<tr><td><strong>Body Paragraph 2</strong></td><td>The Stress Test<br>(Complication / Evolution)</td><td>Show how the author evolves or complicates this craft choice when the story's main tension or pressure point hits. How does the motif change, or how does the character's reliance on this choice backfire? <em>Focus: Analyze the shift in language or imagery. This is your &ldquo;however&rdquo; or &ldquo;and yet&rdquo; turning point in the essay.</em></td></tr>
+<tr><td><strong>Body Paragraph 3</strong></td><td>The Collapse or Revelation<br>(The Final Impact)</td><td>Analyze the ultimate outcome of this authorial choice. When the text reaches its climax, what does this literary device look like now? <em>Focus: Expose the hidden paradox or cost — how the very mechanism the character used to survive or cope became their undoing.</em></td></tr>
+<tr><td><strong>Conclusion</strong></td><td>Synthesis of Craft &amp; Meaning</td><td>Restate your thesis using fresh language. Trace how the author's structural choices built up to the ultimate thematic takeaway. End by zooming out to show why this specific craft choice makes the commentary on human nature unforgettable.</td></tr>
+</tbody></table></div>
+<p class="body-copy-note"><strong>Pairing:</strong> Pairs seamlessly with <strong>Structure D (CRAFT)</strong> thesis statements. Markers reward this structure because it grounds every stage of the argument in artistic architecture rather than mere sequence of events.</p>""",
+                "ELA 30-1 Diploma Exam Study Guide CART Essay.docx §4",
             ) + content_section(
                 "Incorporating evidence",
-                """<p><strong>Target ratio:</strong> ~70% analysis : 30% evidence. A paragraph dominated by quotations demonstrates that you read the book, not that you can argue.</p>
-<p><strong>Three forms:</strong> direct quotation (then analyze specific language) · paraphrase (accurate, then explain why the moment matters) · event reference (brief and analytical, not narrative).</p>
-<p><strong>Four-step formula:</strong> 1. Introduce (who, when, situation) → 2. Present (quote, paraphrase, or event) → 3. Analyze language → 4. Connect to thesis (<em>this reveals…</em>, <em>the effect of this is…</em>).</p>
-<p>Never drop a quote as a standalone sentence. Every piece of evidence needs context before and analysis after.</p>""",
-                "CART Writing Notes · Diploma Exam Study Guide - CART.pdf §5",
+                """<p><strong>Target ratio:</strong> Aim for approximately <strong>70% analysis : 30% evidence</strong>. A paragraph dominated by quotations is not demonstrating analytical thinking — it is demonstrating that you read the book.</p>
+<p><strong>Three forms of evidence:</strong></p>
+<ul class="content-list">
+<li><strong>Direct Quotation:</strong> Exact words — analyze the specific language and word choices immediately after quoting.</li>
+<li><strong>Paraphrase:</strong> Accurate and detailed — then explain why the moment matters to your argument.</li>
+<li><strong>Event Reference:</strong> &ldquo;When [character] does X in response to Y&rdquo; — brief and analytical, not narrative storytelling.</li>
+</ul>
+<p><strong>The Four-Step Formula:</strong></p>
+<ol class="content-list ordered">
+<li><strong>1. Introduce:</strong> Brief context (who, when, what situation).</li>
+<li><strong>2. Present:</strong> Quote, paraphrase, or event reference.</li>
+<li><strong>3. Analyze Language:</strong> For quotes, examine specific word choices. Why this word? What does it evoke?</li>
+<li><strong>4. Connect:</strong> Tie back to thesis using phrases like <em>&ldquo;this reveals…&rdquo;</em>, <em>&ldquo;the effect of this is…&rdquo;</em>.</li>
+</ol>
+<p class="body-copy-note"><strong>Key reminder:</strong> Never drop a quote as a standalone sentence. Every piece of evidence needs a sentence before it (context) and a sentence after it (analysis connecting to thesis).</p>""",
+                "ELA 30-1 Diploma Exam Study Guide CART Essay.docx §5 · CART Writing Notes",
             ) + callout(
                 "Weak vs strong evidence integration",
-                """<p><strong>Weak:</strong> Hamlet says, &ldquo;To be or not to be.&rdquo; This shows he is thinking about death.</p>
-<p><strong>Strong:</strong> Hamlet&rsquo;s paralysis is most nakedly exposed in his soliloquy, where contemplating death becomes philosophical evasion: &ldquo;To be or not to be&rdquo; — the question of action dressed in metaphysics, allowing him to delay the responsibility he cannot face.</p>""",
+                """<p><strong>❌ Weak:</strong> Hamlet says, &ldquo;To be or not to be.&rdquo; This shows he is thinking about death.</p>
+<p><strong>✓ Strong:</strong> Hamlet&rsquo;s paralysis is most nakedly exposed in his soliloquy, where contemplating death becomes philosophical evasion: &ldquo;To be or not to be&rdquo; — the question of action dressed in the language of metaphysics, allowing him to delay the responsibility he cannot face.</p>""",
             ) + content_section(
                 "CART rubric · how to read it",
-                """<p>Markers score four categories. <strong>Thought and Understanding</strong> is weighted most heavily — a weak thesis cascades through the whole essay. <strong>Supporting Evidence</strong> judges both <em>how</em> you use evidence and <em>what</em> you chose. Errors in <strong>Matters of Choice and Correctness</strong> are evaluated against the complexity of your writing: ambitious prose with minor lapses outscores simple error-free prose.</p>
+                """<p>Markers score four categories. <strong>Thought and Understanding</strong> is weighted most heavily — a weak thesis cascades through the whole essay. <strong>Supporting Evidence</strong> judges both <em>how</em> you use evidence and <em>what</em> you chose. Errors in <strong>Matters of Choice and Correctness</strong> are evaluated against the complexity of your writing: ambitious prose with minor lapses outscores simple error-free prose. Take controlled risks.</p>
 <p>The tables below translate official rubric language into what it means for your CART draft.</p>""",
-                "CART Rubric Practical Definitions.docx",
+                "ELA 30-1 Diploma Exam Study Guide CART Essay.docx §6 · CART Rubric Practical Definitions.docx",
             ) + table_block(
                 "Rubric at a glance · levels 5–1",
                 f"""<table {T}>
@@ -586,17 +1073,29 @@ def part5():
 <p>Full CART-ready text profiles — character arcs, topic clusters, thesis angles — live on <a href="../part-iv-texts/05-text-quick-guide.html"><strong>Part IV · Diploma Text Quick Guide</strong></a>.</p>""",
                 "Diploma Exam Study Guide - CART.pdf §7–8",
             ) + content_section(
-                "Exam strategy and planning page",
-                """<p><strong>Suggested time split:</strong> Decode & paraphrase (5 min) → Brainstorm text/character (5–10 min) → Plan thesis + directional statement (5–10 min) → Intro (10–20 min) → Body (60–80 min) → Conclusion (10–15 min) → Review (5–10 min).</p>
-<p><strong>Weaponize the planning page.</strong> You cannot lose marks for what is on it. Write thesis support, directional plan, and key evidence moments — markers resolve ambiguity in your favour when your thinking is visible.</p>
+                "Exam strategy, time management & planning page",
+                """<p><strong>Suggested time split (2.5–3 hours total):</strong></p>
 <ul class="content-list">
-<li>Thesis states specific argument with cause → effect</li>
-<li>Intro: general observation, text link, thesis, directional statement</li>
-<li>Each body paragraph has a topic sentence tied to thesis</li>
-<li>Every piece of evidence followed by analysis</li>
-<li>Conclusion in new language; both topic concepts addressed if two appear</li>
+<li><strong>Decode &amp; paraphrase topic:</strong> 5 min</li>
+<li><strong>Brainstorm &amp; select text/character:</strong> 5–10 min</li>
+<li><strong>Plan thesis &amp; directional statement:</strong> 5–10 min</li>
+<li><strong>Draft introduction:</strong> 10–20 min</li>
+<li><strong>Draft body paragraphs:</strong> 60–80 min</li>
+<li><strong>Draft conclusion:</strong> 10–15 min</li>
+<li><strong>Review thesis, evidence analysis &amp; transitions:</strong> 5–10 min</li>
+</ul>
+<p><strong>Use the planning page: markers read it and resolve borderline marks in your favor.</strong> You cannot lose marks for what is on your planning page. Write your thesis support, directional plan, and key quotes here. A marker who sees your thinking will resolve ambiguity in your favour.</p>
+<p><strong>Final Pre-Submission Checklist:</strong></p>
+<ul class="content-list">
+<li>✓ <strong>Thesis:</strong> States a specific argument with cause → effect.</li>
+<li>✓ <strong>Introduction:</strong> Has general observation, text link, thesis, and directional statement.</li>
+<li>✓ <strong>Body Paragraphs:</strong> Each body paragraph has a topic sentence connecting directly to the thesis.</li>
+<li>✓ <strong>Evidence:</strong> Every piece of evidence is immediately followed by language analysis and reader effect.</li>
+<li>✓ <strong>Conclusion:</strong> Restates the thesis in new language and ends with broader human significance.</li>
+<li>✓ <strong>Topic Coverage:</strong> All concepts from the diploma topic question are fully addressed (especially if linked by <em>and</em> / <em>or</em>).</li>
+<li>✓ <strong>Voice:</strong> Analytical register maintained throughout — no slipping into plot summary.</li>
 </ul>""",
-                "Diploma Exam Study Guide - CART.pdf §9",
+                "ELA 30-1 Diploma Exam Study Guide CART Essay.docx §8 · Diploma Exam Study Guide - CART.pdf §9",
             ) + table_block(
                 "CART exemplars (2019–2024)",
                 f"""<table {T}>
@@ -632,8 +1131,8 @@ def part5():
 """ + content_section(
                 "What PRTT is really asking",
                 """<p>You receive an unseen text (prose, poem, or image) and a topic question. Your job is to monitor <strong>your reactions to the text in relation to the topic</strong> — not authorial intent (that is CART).</p>
-<p>The prompting text becomes inspiration for ideas you generate and express in writing of your own. You may respond <strong>personally, creatively, analytically, or in hybrid form</strong> — as long as you maintain clear focus and coherent development throughout.</p>
-<blockquote class="pull-quote">The PRTT rewards genuine thinking over correct thinking. There is no single right response — only a more or less well-developed one.</blockquote>""",
+<p>Use the provided text as a springboard for your own thematic response. You may respond <strong>personally, creatively, analytically, or in hybrid form</strong> — as long as you maintain clear focus and coherent development throughout.</p>
+<blockquote class="pull-quote">The PRTT evaluates how effectively you develop your ideas, not whether you reach a predetermined interpretation. There is no single right response — only a more or less well-developed one.</blockquote>""",
                 "PRTT Writing Notes · Diploma Exam Study Guide - PRTT.pdf",
             ) + content_section(
                 "Before you write: three steps",
@@ -661,7 +1160,7 @@ def part5():
 <thead><tr><th>Format</th><th>When to use it</th><th>Structure</th></tr></thead>
 <tbody>
 <tr><td><strong>Analytical</strong></td><td>Your idea is best <em>argued</em>, not shown — focused on what the text develops about the topic and how</td><td>Intro (thesis) → 2–3 body paragraphs (by concept, not chronology) → conclusion. 4–5 paragraphs total.</td></tr>
-<tr><td><strong>Hybrid</strong></td><td>You have both a textual insight and a genuine personal connection</td><td>Intro → analysis → personal connection → conclusion. Keep voice consistent.</td></tr>
+<tr><td><strong>Hybrid</strong></td><td>You can support your textual analysis with a relevant personal experience</td><td>Intro → analysis → personal connection → conclusion. Keep voice consistent.</td></tr>
 <tr><td><strong>Creative</strong></td><td>You have a narrative idea that weaves the topic throughout (not only at the end)</td><td>Short story, letter, monologue, diary, speech, article, etc. — not poetry. Statement of Intent required.</td></tr>
 <tr><td><strong>Personal</strong></td><td>You have a genuine experience that casts light on the topic</td><td>Intro → anecdote → reflection (experience + text + topic) → conclusion. Authenticity is the strength.</td></tr>
 </tbody></table>""",
@@ -728,12 +1227,12 @@ def part5():
                 "What Part B assesses",
                 """<p><strong>Part B · Reading Comprehension</strong> is 70 multiple-choice questions across several passages — literary prose or poetry, visual/photographic texts, and sometimes informational essays or articles. Questions may target one text or require <strong>cross-text synthesis</strong> (the hardest type on the exam).</p>
 <p>Every question asks about the relationship between a <strong>specific textual or visual detail</strong> and a broader idea. Your job is always the same: return to the text, find the exact detail the question names, and ask what that detail is <em>doing</em>.</p>
-<blockquote class="pull-quote">The diploma MC is not testing whether you understood the passage. It is testing whether you can identify the precise effect of a specific detail.</blockquote>""",
+<blockquote class="pull-quote">Diploma multiple-choice questions evaluate your ability to analyze specific authorial choices and their precise effects.</blockquote>""",
                 "OSA FAQ · Diploma Exam Study Guide - Reading Comprehension.pdf",
             ) + content_section(
                 "Active reading strategy",
                 """<ol class="content-list ordered">
-<li><strong>Read the questions first.</strong> Note line references; mark those lines as you read. Know what you are hunting before you start.</li>
+<li><strong>Read the questions first.</strong> Read the questions first so you know what specific details and line references to look for.</li>
 <li><strong>Annotate as you read.</strong> Mark tone shifts, figurative language, structural choices, key images, and deliberate details — diploma questions almost always target authorial choice.</li>
 <li><strong>Classify each question</strong> before answering: literary device? tone? imagery? cross-text synthesis? Each type has a different strategy.</li>
 <li><strong>Always return to the text.</strong> Never answer from memory or general theme knowledge — every answer is in the passage.</li>
@@ -741,7 +1240,7 @@ def part5():
                 "Diploma Exam Study Guide - Reading Comprehension.pdf §2",
             ) + content_section(
                 "Multiple-choice strategy",
-                """<p><strong>Two wrong moves students make repeatedly:</strong></p>
+                """<p><strong>Two common analytical traps students encounter:</strong></p>
 <ul class="content-list">
 <li>Choosing an answer that is <em>true</em> but does not answer the specific question</li>
 <li>Answering from general knowledge of the theme instead of the named detail</li>
@@ -814,12 +1313,12 @@ def part5():
             "html": """<div class="content-body">
 """ + content_section(
                 "How to use diploma exemplars",
-                """<p>Alberta <em>Examples of the Standards for Students&rsquo; Writing</em> show real responses at each rubric level. Use them to calibrate — not to memorize.</p>
+                """<p>Study official benchmark essays from Alberta <em>Examples of the Standards for Students&rsquo; Writing</em> to understand rubric standards, not to memorize templates.</p>
 <ol class="content-list ordered">
 <li><strong>Read the diploma topic first</strong> — decode keywords before reading the essay</li>
 <li><strong>Predict the level</strong> — mark Thought &amp; Understanding, Evidence, Structure, and Language before checking the label</li>
 <li><strong>Compare across levels</strong> — read Satisfactory and Proficient on the same topic, or Excellent vs Proficient on the same text</li>
-<li><strong>Steal structure, not sentences</strong> — note thesis shape, paragraph moves, and evidence integration — never copy phrasing</li>
+<li><strong>Analyze essay architecture</strong> — analyze how high-scoring essays structure arguments and integrate quotes, but always write in your own voice</li>
 </ol>
 <p>Method pages: <a href="01-cart.html">CART</a> · <a href="02-prtt.html">PRTT</a> · <a href="../part-viii-resources/03-glossary.html">Glossary</a></p>""",
             ) + table_block(

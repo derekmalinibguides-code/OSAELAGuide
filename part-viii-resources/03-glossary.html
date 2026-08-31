@@ -65,56 +65,84 @@
   <h2 class="content-heading">How to use this glossary</h2>
   <div class="body-copy"><p>Terms appear throughout Parts III–VI and in classroom feedback. When a teacher marks &ldquo;too thematic&rdquo; or &ldquo;block structure,&rdquo; this page is the reference. Alberta diploma terms apply to all students; IB terms apply to IB Literature HL.</p></div>
 </section>
-<section class="content-block" id="method-amp-reading-terms">
+
+<!-- Sticky Filter & Instant Search -->
+<div class="glossary-filter-panel" id="glossary-filter-panel">
+  <div class="glossary-search-wrap">
+    <svg class="glossary-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="8"></circle>
+      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+    </svg>
+    <input type="search" id="glossary-search" class="glossary-search-input" placeholder="Filter terms (e.g. T·M·E, Global Issue, CART)..." aria-label="Filter glossary terms" autocomplete="off" spellcheck="false">
+    <button type="button" id="glossary-clear" class="glossary-clear-btn" aria-label="Clear search" title="Clear search">×</button>
+  </div>
+  <div class="glossary-status-row">
+    <div class="glossary-chip-scroller" role="tablist" aria-label="Filter by category">
+      <button type="button" class="jump-chip is-active" data-category="all" role="tab" aria-selected="true">All</button>
+      <button type="button" class="jump-chip" data-category="method-amp-reading-terms" role="tab" aria-selected="false">Method &amp; Reading</button>
+      <button type="button" class="jump-chip" data-category="topic-theme-amp-organising-principles" role="tab" aria-selected="false">Organising Principles</button>
+      <button type="button" class="jump-chip" data-category="alberta-diploma-terms" role="tab" aria-selected="false">Alberta Diploma</button>
+      <button type="button" class="jump-chip" data-category="ib-assessment-terms" role="tab" aria-selected="false">IB Literature HL</button>
+    </div>
+    <div class="glossary-count-badge" id="glossary-count" aria-live="polite">Showing 31 terms</div>
+  </div>
+</div>
+
+<div class="glossary-no-results" id="glossary-no-results">
+  <p>No glossary terms match your search filter.</p>
+  <button type="button" id="glossary-reset-btn" class="glossary-reset-btn">Reset Filters</button>
+</div>
+
+<section class="content-block" id="method-amp-reading-terms" data-category="method-amp-reading-terms">
   <h2 class="content-heading">Method &amp; reading terms</h2>
   <div class="body-copy"><div class="table-wrap"><table class="content-table verb-table">
 <thead><tr><th>Term</th><th>Definition</th></tr></thead>
-<tbody><tr><td><strong>Analytical contract</strong></td><td>Named authorial choice + specific moment + argued effect — the core standard rewarded across Alberta and IB writing</td></tr>
-<tr><td><strong>Authorial choice</strong></td><td>Deliberate craft decision (diction, structure, POV, sound, etc.) with traceable effect on meaning or reader</td></tr>
-<tr><td><strong>Micro-claim (T·M·E)</strong></td><td>Technique · Moment · Effect — smallest unit that still argues; margin work should produce these, not highlight colour</td></tr>
-<tr><td><strong>Five-part paragraph</strong></td><td>Claim → technique + evidence → effect → evaluation → link (to thesis, guiding question, GI, or LOI)</td></tr>
-<tr><td><strong>Macro / micro</strong></td><td>Macro = whole-text choices (structure, voice, chronology); micro = sentence-level craft — strong work connects both</td></tr>
-<tr><td><strong>Portable observation</strong></td><td>Technique + effect claim deployable across multiple Paper 2 prompt types — course-long reading goal</td></tr>
-<tr><td><strong>Evidence bank</strong></td><td>Course-long collection of essay-ready textual moments tied to craft analysis (HL Essay, EE, diploma prep)</td></tr>
-<tr><td><strong>STEAL</strong></td><td>Character-reading frame: Speech, Thoughts, Effect on others, Actions, Looks — builds observations beyond plot summary</td></tr></tbody></table></div></div>
+<tbody><tr><td><strong><a class="glossary-term-link" href="../part-iii-method/01-analytical-contract.html">Analytical contract</a></strong></td><td>Named authorial choice + specific moment + argued effect — the core standard rewarded across Alberta and IB writing</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-iii-method/01-analytical-contract.html">Authorial choice</a></strong></td><td>Deliberate craft decision (diction, structure, POV, sound, etc.) with traceable effect on meaning or reader</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-iii-method/01-analytical-contract.html#the-central-analytical-move">Micro-claim (T·M·E)</a></strong></td><td>Technique · Moment · Effect — smallest unit that still argues; margin notes must record arguable claims, not decorative highlighting</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-iii-method/03-paragraph-architecture.html#the-five-part-paragraph">Five-part paragraph</a></strong></td><td>Claim → technique + evidence → effect → evaluation → link (to thesis, guiding question, GI, or LOI)</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-iii-method/01-analytical-contract.html#macro-vs-micro">Macro / micro</a></strong></td><td>Macro = whole-text choices (structure, voice, chronology); micro = sentence-level craft — strong work connects both</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-ii-pathways/04-organising-principles.html#organising-principles">Portable observation</a></strong></td><td>Technique + effect claim deployable across multiple Paper 2 prompt types — course-long reading goal</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-iii-method/02-annotation.html">Evidence bank</a></strong></td><td>Course-long collection of essay-ready textual moments tied to craft analysis (HL Essay, EE, diploma prep)</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-iii-method/02-annotation.html">STEAL</a></strong></td><td>Character-reading frame: Speech, Thoughts, Effect on others, Actions, Looks — builds observations beyond plot summary</td></tr></tbody></table></div></div>
 </section>
-<section class="content-block" id="topic-theme-amp-organising-principles">
+<section class="content-block" id="topic-theme-amp-organising-principles" data-category="topic-theme-amp-organising-principles">
   <h2 class="content-heading">Topic, theme &amp; organising principles</h2>
   <div class="body-copy"><div class="table-wrap"><table class="content-table verb-table">
 <thead><tr><th>Term</th><th>Definition</th></tr></thead>
-<tbody><tr><td><strong>Topic</strong></td><td>Content area (e.g. grief, power, identity) — not arguable on its own; cannot open a paragraph</td></tr>
-<tr><td><strong>Theme</strong></td><td>Craft-grounded claim about what a text argues — better than topic, but can still be too broad</td></tr>
-<tr><td><strong>Diploma topic</strong></td><td>Alberta exam prompt for CART or PRTT — must be decoded before writing (keywords, cause → effect)</td></tr>
-<tr><td><strong>Guiding question</strong></td><td>Paper 1 exam-set contract per unseen text — parse and answer with line-level evidence</td></tr>
-<tr><td><strong>Global issue (GI)</strong></td><td>Mechanism-based, transnational organising principle linking two works (Individual Oral) — not a theme label</td></tr>
-<tr><td><strong>Line of inquiry (LOI)</strong></td><td>Focused, arguable question on one work (HL Essay) — stated on cover form</td></tr>
-<tr><td><strong>Research question (RQ)</strong></td><td>Focused, investigable question at Extended Essay scale — not a topic area</td></tr>
-<tr><td><strong>Directional statement</strong></td><td>CART introduction element after thesis — previews how the essay will use the text to support the argument</td></tr></tbody></table></div></div>
+<tbody><tr><td><strong><a class="glossary-term-link" href="../part-ii-pathways/04-organising-principles.html#organising-principles">Topic</a></strong></td><td>Content area (e.g. grief, power, identity) — not arguable on its own; cannot open a paragraph</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-ii-pathways/04-organising-principles.html#organising-principles">Theme</a></strong></td><td>Craft-grounded claim about what a text argues — better than topic, but can still be too broad</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-v-diploma/01-cart.html#decoding-the-diploma-topic">Diploma topic</a></strong></td><td>Alberta exam prompt for CART or PRTT — must be decoded before writing (keywords, cause → effect)</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-vi-ib/02-paper-1.html#what-paper-1-is-really-asking">Guiding question</a></strong></td><td>Paper 1 exam-set contract per unseen text — parse and answer with line-level evidence</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-vi-ib/04-oral.html#global-issue">Global issue (GI)</a></strong></td><td>Mechanism-based, transnational organising principle linking two works (Individual Oral) — not a theme label</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-vi-ib/05-hl-essay.html#line-of-inquiry">Line of inquiry (LOI)</a></strong></td><td>Focused, arguable question on one work (HL Essay) — stated on cover form</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-vi-ib/06-extended-essay.html#two-part-structure">Research question (RQ)</a></strong></td><td>Focused, investigable question at Extended Essay scale — not a topic area</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-v-diploma/01-cart.html">Directional statement</a></strong></td><td>CART introduction element after thesis — previews how the essay will use the text to support the argument</td></tr></tbody></table></div></div>
 </section>
-<section class="content-block" id="alberta-diploma-terms">
+<section class="content-block" id="alberta-diploma-terms" data-category="alberta-diploma-terms">
   <h2 class="content-heading">Alberta diploma terms</h2>
   <div class="body-copy"><div class="table-wrap"><table class="content-table verb-table">
 <thead><tr><th>Term</th><th>Definition</th></tr></thead>
-<tbody><tr><td><strong>CART</strong></td><td>Critical Analytical Response to Text — author → text → diploma topic; one text, one character, craft-tied argument</td></tr>
-<tr><td><strong>PRTT</strong></td><td>Personal Response to Text — reader's response to unseen text and topic; analytical, hybrid, creative, or personal format</td></tr>
-<tr><td><strong>Reading Comprehension</strong></td><td>Part B multiple-choice — precise effect of specific textual or visual details</td></tr>
-<tr><td><strong>CART character</strong></td><td>Single character whose transformation arc proves the diploma topic</td></tr>
-<tr><td><strong>Transformation arc</strong></td><td>Who they were → pressure point → result → lesson about the topic</td></tr>
-<tr><td><strong>Universal human truth</strong></td><td>Arguable claim about human experience the character arc demonstrates — thesis-level synthesis</td></tr>
-<tr><td><strong>Echoes</strong></td><td>PRTT technique — weave borrowed diction, imagery, motifs, or register from the source text into your own writing</td></tr>
-<tr><td><strong>Statement of Intent</strong></td><td>~100-word planning-page note (PRTT creative/personal) explaining format, idea, and stylistic choices</td></tr></tbody></table></div></div>
+<tbody><tr><td><strong><a class="glossary-term-link" href="../part-v-diploma/01-cart.html">CART</a></strong></td><td>Critical Analytical Response to Text — author → text → diploma topic; one text, one character, craft-tied argument</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-v-diploma/02-prtt.html">PRTT</a></strong></td><td>Personal Response to Text — reader's response to unseen text and topic; analytical, hybrid, creative, or personal format</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-v-diploma/03-reading-comprehension.html">Reading Comprehension</a></strong></td><td>Part B multiple-choice — precise effect of specific textual or visual details</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-v-diploma/01-cart.html#essay-structure-a-character-transformation-arc">CART character</a></strong></td><td>Single character whose transformation arc proves the diploma topic</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-v-diploma/01-cart.html#essay-structure-a-character-transformation-arc">Transformation arc</a></strong></td><td>Who they were → pressure point → result → lesson about the topic</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-v-diploma/01-cart.html#four-thesis-structures">Universal human truth</a></strong></td><td>Arguable claim about human experience the character arc demonstrates — thesis-level synthesis</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-v-diploma/02-prtt.html">Echoes</a></strong></td><td>PRTT technique — weave borrowed diction, imagery, motifs, or register from the source text into your own writing</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-v-diploma/02-prtt.html#before-you-write-three-steps">Statement of Intent</a></strong></td><td>~100-word planning-page note (PRTT creative/personal) explaining format, idea, and stylistic choices</td></tr></tbody></table></div></div>
 </section>
-<section class="content-block" id="ib-assessment-terms">
+<section class="content-block" id="ib-assessment-terms" data-category="ib-assessment-terms">
   <h2 class="content-heading">IB assessment terms</h2>
   <div class="body-copy"><div class="table-wrap"><table class="content-table verb-table">
 <thead><tr><th>Term</th><th>Definition</th></tr></thead>
-<tbody><tr><td><strong>Text profile</strong></td><td>Course-long document: voice, structure, time, language, imagery, character, setting — feeds Paper 2 and HL Essay</td></tr>
-<tr><td><strong>Paper 2 Matrix</strong></td><td>Maps each studied text against common prompt types — pre-exam fit rating</td></tr>
-<tr><td><strong>Comparative threading</strong></td><td>Genuine comparison woven through each paragraph — not alternating mini-essays on each text</td></tr>
-<tr><td><strong>Block essay</strong></td><td>All of Text A, then all of Text B — primary Paper 2 structural failure; comparison disappears</td></tr>
-<tr><td><strong>Best-fit marking</strong></td><td>IB rubric applied per criterion independently — strong A does not rescue weak C</td></tr>
-<tr><td><strong>Ceiling pattern</strong></td><td>Habitual error that caps work at a band (e.g. technique spotted but effect asserted, walkthrough structure, vague GI)</td></tr>
-<tr><td><strong>Text reuse rule</strong></td><td>Same work cannot be used for different official IB assessments — confirm with coordinator</td></tr></tbody></table></div></div>
+<tbody><tr><td><strong><a class="glossary-term-link" href="../part-iv-texts/05-text-quick-guide.html">Text profile</a></strong></td><td>Course-long document: voice, structure, time, language, imagery, character, setting — feeds Paper 2 and HL Essay</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-vi-ib/03-paper-2.html#course-long-prep">Paper 2 Matrix</a></strong></td><td>Maps each studied text against common prompt types — pre-exam fit rating</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-vi-ib/03-paper-2.html#course-long-prep">Comparative threading</a></strong></td><td>Comparative analysis integrated within each paragraph, rather than alternating block summaries of each text</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-vi-ib/03-paper-2.html#course-long-prep">Block essay</a></strong></td><td>All of Text A, then all of Text B — primary Paper 2 structural failure; comparison disappears</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-vi-ib/01-ib-overview.html">Best-fit marking</a></strong></td><td>IB rubric applied per criterion independently — strong A does not rescue weak C</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-vi-ib/01-ib-overview.html">Ceiling pattern</a></strong></td><td>Habitual error that caps work at a band (e.g. technique spotted but effect asserted, walkthrough structure, vague GI)</td></tr>
+<tr><td><strong><a class="glossary-term-link" href="../part-vi-ib/01-ib-overview.html">Text reuse rule</a></strong></td><td>Same work cannot be used for different official IB assessments — confirm with coordinator</td></tr></tbody></table></div></div>
 </section>
 <section class="content-block" id="where-terms-live-in-the-guide">
   <h2 class="content-heading">Where terms live in the guide</h2>
@@ -125,6 +153,8 @@
 </ul></div>
 </section>
 </div>
+
+      
 
       
 
