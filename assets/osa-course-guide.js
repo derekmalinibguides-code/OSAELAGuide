@@ -20,6 +20,64 @@
 (function () {
   'use strict';
 
+  if (!document.body.classList.contains('page-hub')) return;
+
+  var note = document.getElementById('welcome-note');
+  var dismiss = document.getElementById('welcome-note-dismiss');
+  if (!note || !dismiss) return;
+
+  var storageKey = 'osa-guide-welcome-seen';
+
+  function hasSeen() {
+    try {
+      if (window.localStorage && localStorage.getItem(storageKey)) return true;
+    } catch (err) { /* ignore */ }
+    try {
+      if (window.sessionStorage && sessionStorage.getItem(storageKey)) return true;
+    } catch (err) { /* ignore */ }
+    return false;
+  }
+
+  function markSeen() {
+    try {
+      if (window.localStorage) localStorage.setItem(storageKey, '1');
+    } catch (err) {
+      try {
+        if (window.sessionStorage) sessionStorage.setItem(storageKey, '1');
+      } catch (e) { /* ignore */ }
+    }
+  }
+
+  if (hasSeen()) return;
+
+  function openNote() {
+    note.hidden = false;
+    requestAnimationFrame(function () {
+      note.classList.add('is-visible');
+    });
+  }
+
+  function closeNote() {
+    note.classList.remove('is-visible');
+    markSeen();
+    window.setTimeout(function () {
+      note.hidden = true;
+    }, 280);
+  }
+
+  dismiss.addEventListener('click', closeNote);
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    note.hidden = false;
+    note.classList.add('is-visible');
+  } else {
+    window.setTimeout(openNote, 700);
+  }
+})();
+
+(function () {
+  'use strict';
+
   var hero = document.querySelector('.hero--video');
   var video = document.querySelector('.hero-video');
   if (!hero || !video) return;

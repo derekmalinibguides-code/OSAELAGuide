@@ -3011,6 +3011,88 @@ img { max-width: 100%; display: block; }
   }
 }
 
+/* First-visit welcome note — fixed corner card (hub index) */
+.welcome-note {
+  position: fixed;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 80;
+  width: min(100% - 40px, 320px);
+  padding: 18px 18px 16px;
+  border: 1px solid rgb(var(--slate-rgb) / 0.22);
+  border-radius: 2px;
+  background: var(--slate-ghost);
+  color: var(--ink);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.55) inset,
+    0 18px 40px -16px rgba(61, 21, 32, 0.28);
+  opacity: 0;
+  transform: translateY(14px);
+  pointer-events: none;
+  transition:
+    opacity 0.35s var(--ease-spring),
+    transform 0.35s var(--ease-spring);
+}
+
+.welcome-note.is-visible {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-note {
+    transition: none;
+    transform: none;
+  }
+}
+
+.welcome-note-label {
+  margin: 0 0 10px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--burg);
+}
+
+.welcome-note-body {
+  margin: 0 0 16px;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.welcome-note-btn {
+  display: block;
+  margin-left: auto;
+  padding: 7px 12px;
+  border: none;
+  border-radius: 2px;
+  background: var(--burg);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background var(--ease);
+}
+
+.welcome-note-btn:hover {
+  background: var(--burg-mid);
+}
+
+.welcome-note-btn:focus-visible {
+  outline: 2px solid var(--burg);
+  outline-offset: 2px;
+}
+
 @media print {
   body::after,
   .topbar,
@@ -3021,7 +3103,8 @@ img { max-width: 100%; display: block; }
   .nav-toggle,
   .progress-bar,
   .page-toc,
-  .placeholder-box { display: none; }
+  .placeholder-box,
+  .welcome-note { display: none; }
 
   .page-shell { display: block; }
 

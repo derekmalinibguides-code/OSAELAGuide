@@ -19,7 +19,7 @@ This document tracks curriculum decisions, real-world media assets, and institut
   - Confirm room numbers and grade assignments (emails confirmed):
     - Derek Malin (`derek.malin@epsb.ca`)
     - Kim Moan (`kimberley.moan@epsb.ca`)
-    - Sam Chua (`sam.chau@epsb.ca`)
+    - Sam Chau (`sam.chau@epsb.ca`)
     - Heather Taschuk (`heather.taschuk@epsb.ca`)
 - [ ] **Makeup Exam Logistics (`part-i-program/05`):**
   - Confirm the official room number and proctoring schedule for Tuesday/Friday after-school exam sittings.
