@@ -4,6 +4,32 @@ This document tracks curriculum decisions, real-world media assets, and institut
 
 ---
 
+## 0. Restore classroom videos (blocked Netlify / Git LFS) — HIGH PRIORITY
+Git LFS pointers for the videos below were pushed to GitHub, but the actual binary objects are **missing on the LFS server (404)**. That breaks Netlify clone/checkout. Pages now show **Coming soon** placeholders; the `.mp4` files were removed from the repo so deploy can proceed.
+
+**When you have the original files again:**
+1. Compress each video (target roughly under 50–80 MB, or under 100 MB if avoiding LFS).
+2. Prefer hosting on YouTube/Vimeo/Cloudflare Stream and embedding, **or** re-add compressed files under the paths below and push with a working LFS upload (`git lfs push --all`).
+3. Restore embeds in:
+   - `part-v-diploma/04-exemplar-index.html` (three PRTT walkthroughs)
+   - `index.html` hero (`assets/osaflybysmall.mp4` + existing `assets/osaflyby_poster.jpg`)
+   - Matching strings in `scripts/guide_content_part2.py` if you regenerate pages
+4. Set Netlify env `GIT_LFS_ENABLED=true` only if videos are back in-repo via LFS.
+
+| Asset | Intended path | Approx. original size |
+|-------|-----------------|------------------------|
+| PRTT Format walkthrough | `Guides/Alberta Diploma/Personal Response Writing/PRTT Format - All Levels.mp4` | ~190 MB |
+| PRTT Exemplar walkthrough | `Guides/Alberta Diploma/Personal Response Writing/PRTT Exemplar - All Levels.mp4` | ~174 MB |
+| PRTT Rubric walkthrough | `Guides/Alberta Diploma/Personal Response Writing/PRTT Rubric Walkthrough - All Levels.mp4` | ~77 MB |
+| Homepage hero flyby | `assets/osaflybysmall.mp4` | ~7.6 MB |
+
+- [ ] Locate original MP4s (not LFS pointer stubs)
+- [ ] Compress / re-host
+- [ ] Re-embed on the pages above and remove “Coming soon” placeholders
+- [ ] Confirm Netlify deploy still succeeds
+
+---
+
 ## 1. Physical Media & Photo Assets
 - [ ] **Annotated Book Spread Photo (`part-iii-method/02-annotation.html`):**
   - Take a clean, high-resolution photo or scan of a real student or teacher book spread showing level 3 margin annotations (T·M·E micro-claims written in pen/pencil).

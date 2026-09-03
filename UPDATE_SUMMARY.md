@@ -59,3 +59,16 @@ This document summarizes the five sequential navigation, link integrity, and ass
   - Part index pages previously displayed only the 8 top-level `side-nav-part` links, leaving the active part's child sections hidden on hub pages.
   - In `part-i-program/index.html`, `part-ii-pathways/index.html`, and `part-iii-method/index.html`, inserted the `side-nav-section` sub-navigation pattern under the active part heading so all sibling sections (01–05 / 01–06) are immediately visible.
   - In `part-iv-texts/index.html`, `part-v-diploma/index.html`, `part-vi-ib/index.html`, and `part-viii-resources/index.html`, upgraded the sidebar outline list items from plain text into clickable hyperlinks navigating directly to each respective sub-section.
+
+---
+
+## 6. Temporary video placeholders (Netlify / Git LFS)
+- **Why:** Four `.mp4` files were tracked with Git LFS, but the LFS objects were missing on GitHub (404). Netlify failed during `preparing repo` before any build ran.
+- **Files Modified:**
+  - `part-v-diploma/04-exemplar-index.html` — PRTT format / exemplar / rubric players → “Coming soon” placeholders
+  - `part-v-diploma/02-prtt.html` — walkthrough blurb updated to note videos offline
+  - `index.html` — hero uses static `assets/osaflyby_poster.jpg` only (no broken flyby video)
+  - `scripts/guide_content_part2.py` — generator kept in sync
+  - `TODO_DEREK_TASKS.md` — §0 restore checklist with original paths and sizes
+- **Repo cleanup:** Removed broken LFS pointer files (`PRTT *.mp4`, `assets/osaflybysmall.mp4`) so clone/deploy no longer depends on missing LFS objects.
+- **Follow-up:** Restore compressed or externally hosted videos per `TODO_DEREK_TASKS.md` §0.

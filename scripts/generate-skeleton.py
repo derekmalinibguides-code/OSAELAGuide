@@ -357,7 +357,7 @@ PARTS = [
                     {"type": "Prose", "print": "Full", "heading": "PRTT writing notes", "note": "From -1 PRTT Writing Notes.docx.", "source": "Guides/Alberta Diploma/Personal Response Writing/-1 PRTT Writing Notes.docx"},
                     {"type": "Table", "print": "Full", "heading": "PRTT rubric summary", "note": "From PRTT Rubric for Printing / xlsx.", "source": "Rubrics/PRTT Rubric.xlsx · Guides/…/PRTT Rubric for Printing…"},
                     {"type": "Gallery", "print": "Link", "heading": "PRTT exemplar — all levels", "note": "PRTT Exemplar - All Levels.pdf.", "source": "Guides/Alberta Diploma/Personal Response Writing/"},
-                    {"type": "Video", "print": "QR", "heading": "PRTT format walkthrough", "note": "Embed or QR to PRTT Format - All Levels.mp4.", "source": "Guides/Alberta Diploma/Personal Response Writing/PRTT Format - All Levels.mp4"},
+                    {"type": "Video", "print": "QR", "heading": "PRTT format walkthrough", "note": "Coming soon — restore compressed/hosted PRTT Format - All Levels.mp4 (see TODO_DEREK_TASKS.md §0).", "source": "Guides/Alberta Diploma/Personal Response Writing/PRTT Format - All Levels.mp4"},
                 ],
             },
             {
@@ -382,7 +382,7 @@ PARTS = [
                     {"type": "Prose", "print": "Full", "heading": "How to use diploma exemplars", "note": "Study method — predict level, compare pairs, steal structure not sentences.", "source": "Guides/Alberta Diploma/Critical Analytical Writing/Exemplars/"},
                     {"type": "Table", "print": "Full", "heading": "Alberta writing level codes", "note": "E, PF, S, L, P with score and what to look for.", "source": "Rubrics/Basic Cart Rubric.docx · PRTT Rubric for Printing.docx"},
                     {"type": "Gallery", "print": "Link", "heading": "CART exemplar catalog (2019–2024)", "note": "Six PDFs with topics and study pairs.", "source": "Guides/Alberta Diploma/Critical Analytical Writing/Exemplars/"},
-                    {"type": "Video", "print": "Full", "heading": "PRTT walkthroughs", "note": "Format, exemplar, and rubric videos embedded on page.", "source": "Guides/Alberta Diploma/Personal Response Writing/PRTT Format - All Levels.mp4 · PRTT Exemplar - All Levels.mp4 · PRTT Rubric Walkthrough - All Levels.mp4"},
+                    {"type": "Video", "print": "Full", "heading": "PRTT walkthroughs", "note": "Coming soon — format/exemplar/rubric videos offline (LFS 404). See TODO_DEREK_TASKS.md §0.", "source": "Guides/Alberta Diploma/Personal Response Writing/PRTT Format - All Levels.mp4 · PRTT Exemplar - All Levels.mp4 · PRTT Rubric Walkthrough - All Levels.mp4"},
                 ],
             },
         ],

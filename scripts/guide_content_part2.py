@@ -1216,7 +1216,7 @@ def part5():
                 "Guides/Alberta Diploma/Personal Response Writing/",
             ) + content_section(
                 "PRTT walkthrough videos",
-                """<p>Three classroom walkthroughs cover format options, marked samples across rubric levels, and how markers apply the scale. All are on <a href="04-exemplar-index.html"><strong>Section 04 · CART &amp; PRTT Exemplar Index</strong></a> with embedded players.</p>""",
+                """<p>Three classroom walkthroughs cover format options, marked samples across rubric levels, and how markers apply the scale. They will appear on <a href="04-exemplar-index.html"><strong>Section 04 · CART &amp; PRTT Exemplar Index</strong></a> (coming soon — videos temporarily offline for web deploy).</p>""",
             ) + """</div>""",
         },
         "part-v-diploma/03-reading-comprehension": {
@@ -1368,25 +1368,40 @@ def part5():
                 "Guides/Alberta Diploma/Personal Response Writing/",
             ) + content_section(
                 "PRTT format walkthrough",
-                """<figure class="content-figure">
-  <video controls preload="metadata" src="../Guides/Alberta%20Diploma/Personal%20Response%20Writing/PRTT%20Format%20-%20All%20Levels.mp4">Your browser does not support video playback.</video>
-  <figcaption class="image-caption">Overview of analytical, hybrid, creative, and personal PRTT formats.</figcaption>
-</figure>""",
-                "PRTT Format - All Levels.mp4",
+                """<article class="placeholder-block is-pending" data-type="video">
+  <div class="placeholder-meta">
+    <span class="placeholder-type">Video</span>
+    <span class="placeholder-status">Coming soon</span>
+  </div>
+  <h3 class="placeholder-heading">PRTT format walkthrough</h3>
+  <p class="placeholder-note">Overview of analytical, hybrid, creative, and personal PRTT formats. Classroom video temporarily unavailable while media is re-hosted for web deploy.</p>
+  <div class="placeholder-box" aria-hidden="true"><span class="placeholder-box-label">Coming soon</span></div>
+</article>""",
+                "TODO: restore PRTT Format - All Levels.mp4 (compress + re-add; see TODO_DEREK_TASKS.md)",
             ) + content_section(
                 "PRTT exemplar walkthrough · all levels",
-                """<figure class="content-figure">
-  <video controls preload="metadata" src="../Guides/Alberta%20Diploma/Personal%20Response%20Writing/PRTT%20Exemplar%20-%20All%20Levels.mp4">Your browser does not support video playback.</video>
-  <figcaption class="image-caption">Marked samples across rubric levels — calibrate Ideas and Impressions vs Presentation.</figcaption>
-</figure>""",
-                "PRTT Exemplar - All Levels.mp4",
+                """<article class="placeholder-block is-pending" data-type="video">
+  <div class="placeholder-meta">
+    <span class="placeholder-type">Video</span>
+    <span class="placeholder-status">Coming soon</span>
+  </div>
+  <h3 class="placeholder-heading">PRTT exemplar walkthrough · all levels</h3>
+  <p class="placeholder-note">Marked samples across rubric levels — calibrate Ideas and Impressions vs Presentation. Classroom video temporarily unavailable while media is re-hosted for web deploy.</p>
+  <div class="placeholder-box" aria-hidden="true"><span class="placeholder-box-label">Coming soon</span></div>
+</article>""",
+                "TODO: restore PRTT Exemplar - All Levels.mp4 (compress + re-add; see TODO_DEREK_TASKS.md)",
             ) + content_section(
                 "PRTT rubric walkthrough · all levels",
-                """<figure class="content-figure">
-  <video controls preload="metadata" src="../Guides/Alberta%20Diploma/Personal%20Response%20Writing/PRTT%20Rubric%20Walkthrough%20-%20All%20Levels.mp4">Your browser does not support video playback.</video>
-  <figcaption class="image-caption">How markers move between levels on Ideas and Impressions and Presentation.</figcaption>
-</figure>""",
-                "PRTT Rubric Walkthrough - All Levels.mp4",
+                """<article class="placeholder-block is-pending" data-type="video">
+  <div class="placeholder-meta">
+    <span class="placeholder-type">Video</span>
+    <span class="placeholder-status">Coming soon</span>
+  </div>
+  <h3 class="placeholder-heading">PRTT rubric walkthrough · all levels</h3>
+  <p class="placeholder-note">How markers move between levels on Ideas and Impressions and Presentation. Classroom video temporarily unavailable while media is re-hosted for web deploy.</p>
+  <div class="placeholder-box" aria-hidden="true"><span class="placeholder-box-label">Coming soon</span></div>
+</article>""",
+                "TODO: restore PRTT Rubric Walkthrough - All Levels.mp4 (compress + re-add; see TODO_DEREK_TASKS.md)",
             ) + content_section(
                 "What to notice in PRTT exemplars",
                 """<ul class="content-list">

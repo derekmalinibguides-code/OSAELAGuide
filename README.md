@@ -217,7 +217,7 @@ Status Legend:
 
 - [x] **04. CART & PRTT Exemplar Index** (`04-exemplar-index.html`)
   - **Planned Coverage:** How to use exemplars; Alberta scoring level codes (E, PF, S, L, P); CART catalog (2019–2024); PRTT video walkthroughs.
-  - **Drafted Content:** Exemplar study methodology; level code reference table; full CART exemplar pairs catalog; PRTT format/exemplar/rubric videos.
+  - **Drafted Content:** Exemplar study methodology; level code reference table; full CART exemplar pairs catalog; PRTT format/exemplar/rubric videos temporarily “Coming soon” (LFS binaries missing — see `TODO_DEREK_TASKS.md` §0).
   - **Sources:** `Guides/Alberta Diploma/Critical Analytical Writing/Exemplars/`, `Guides/Alberta Diploma/Personal Response Writing/`.
 
 ---
