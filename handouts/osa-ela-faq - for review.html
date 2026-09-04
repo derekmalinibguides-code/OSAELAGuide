@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OSA English FAQ — DRAFT REVIEW COPY</title>
+  <meta name="description" content="Common questions about English at OSA — approach, classroom norms, reading lists, home support, and resources.">
+  <link rel="stylesheet" href="../assets/osa-handout.css">
+  <style>
+    /* Review-copy annotations only — do not merge into osa-handout.css */
+    .handout-review-banner {
+      background: #8B0000;
+      color: #FFF;
+      font-family: system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 12px 16px;
+      line-height: 1.35;
+      border-bottom: 4px solid #FFD700;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .handout-review-banner span {
+      display: block;
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.02em;
+      text-transform: none;
+      margin-top: 4px;
+      opacity: 0.95;
+    }
+    .handout-review-notes {
+      background: #FFF8E7;
+      border: 2px solid #8B0000;
+      border-left: 8px solid #8B0000;
+      margin: 12px 0 16px;
+      padding: 14px 16px 16px;
+      font-family: system-ui, sans-serif;
+      font-size: 13px;
+      line-height: 1.45;
+      color: #1C1917;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .handout-review-notes h2 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: #8B0000;
+    }
+    .handout-review-notes .handout-review-cat {
+      margin: 14px 0 6px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .handout-review-notes .handout-review-cat--policy { color: #9B1B30; }
+    .handout-review-notes .handout-review-cat--colleague { color: #8A6D00; }
+    .handout-review-notes .handout-review-cat--style { color: #2F5A7A; }
+    .handout-review-notes ol {
+      margin: 0;
+      padding-left: 1.4em;
+    }
+    .handout-review-notes li {
+      margin: 0 0 10px;
+    }
+    .handout-review-notes li:last-child { margin-bottom: 0; }
+    .handout-review-notes .handout-review-label {
+      font-weight: 700;
+    }
+    .handout-review-notes .handout-review-meta {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 1px 6px;
+      margin-right: 4px;
+      border-radius: 2px;
+      border: 1px solid currentColor;
+      vertical-align: middle;
+    }
+    .handout-review-notes .handout-review-meta--policy {
+      color: #9B1B30;
+      background: #FCE8EC;
+    }
+    .handout-review-notes .handout-review-meta--colleague {
+      color: #8A6D00;
+      background: #FFF3BF;
+    }
+    .handout-review-notes .handout-review-meta--style {
+      color: #2F5A7A;
+      background: #E8F1F8;
+    }
+    .handout-review-notes a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .handout-review-notes .handout-review-q {
+      display: block;
+      margin-top: 4px;
+      font-weight: 400;
+      color: #3A3632;
+    }
+
+    mark.handout-review-flag {
+      padding: 1px 3px;
+      border-radius: 2px;
+      font-style: inherit;
+      font-weight: inherit;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    mark.handout-review-flag--policy {
+      background: #F8C8D0;
+      border: 2px solid #C41E3A;
+      box-shadow: inset 0 0 0 1px #C41E3A;
+      color: inherit;
+    }
+    mark.handout-review-flag--colleague {
+      background: #FFE566;
+      border: 2px solid #C9A227;
+      box-shadow: inset 0 0 0 1px #C9A227;
+      color: inherit;
+    }
+    mark.handout-review-flag--style {
+      background: #D0E6F5;
+      border: 2px solid #5B8FB8;
+      box-shadow: inset 0 0 0 1px #5B8FB8;
+      color: inherit;
+    }
+    .handout-review-flag__n {
+      font-family: system-ui, sans-serif;
+      font-size: 0.7em;
+      font-weight: 800;
+      font-style: normal;
+      line-height: 1;
+      vertical-align: super;
+      margin-left: 2px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .handout-review-block {
+      position: relative;
+      padding: 6px 8px;
+      border-radius: 3px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .handout-review-block .handout-review-flag__n {
+      position: absolute;
+      top: 2px;
+      right: 6px;
+      font-size: 12px;
+      margin-left: 0;
+      vertical-align: baseline;
+    }
+    .handout-review-block--style {
+      background: #D0E6F5;
+      border: 2px solid #5B8FB8;
+      box-shadow: inset 0 0 0 1px #5B8FB8;
+    }
+    .handout-review-block--style .handout-review-flag__n {
+      color: #2F5A7A;
+    }
+    .handout-review-block--colleague {
+      background: #FFE566;
+      border: 2px solid #C9A227;
+      box-shadow: inset 0 0 0 1px #C9A227;
+    }
+    .handout-review-block--colleague .handout-review-flag__n {
+      color: #8A6D00;
+    }
+    .handout-review-emdash {
+      color: #5B8FB8;
+      background: #E8F1F8;
+      border-bottom: 2px dotted #5B8FB8;
+      padding: 0 1px;
+      font-weight: 700;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    @media print {
+      .handout-review-banner,
+      .handout-review-notes,
+      mark.handout-review-flag,
+      .handout-review-block,
+      .handout-review-emdash {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .handout-review-notes {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="handout">
+
+  <div class="handout-review-banner" role="status">
+    DRAFT — REVIEW COPY
+    <span>Not for distribution. See review notes below before printing the final version.</span>
+  </div>
+
+  <aside class="handout-review-notes" aria-labelledby="handout-review-notes-title">
+    <h2 id="handout-review-notes-title">Review notes — confirm before print</h2>
+
+    <p class="handout-review-cat handout-review-cat--policy">Policy confirmation</p>
+    <ol start="1">
+      <li id="review-note-1">
+        <a href="#review-flag-1"><span class="handout-review-meta handout-review-meta--policy">Policy</span> <span class="handout-review-label">Zero for missed exam</span></a>
+        <span class="handout-review-q">Does “the score may be zero” match current EPSB assessment and reporting policy, or does the district restrict zero-grading for missed work? Confirm with admin before this prints.</span>
+      </li>
+      <li id="review-note-2">
+        <a href="#review-flag-2"><span class="handout-review-meta handout-review-meta--policy">Policy</span> <span class="handout-review-label">Honesty consequence &amp; referral</span></a>
+        <span class="handout-review-q">What actually counts as “serious or repeated,” and does a referral process exist as described, or does this overstate what actually happens?</span>
+      </li>
+    </ol>
+
+    <p class="handout-review-cat handout-review-cat--colleague">Colleague confirmation</p>
+    <ol start="3">
+      <li id="review-note-3">
+        <a href="#review-flag-3"><span class="handout-review-meta handout-review-meta--colleague">Colleague</span> <span class="handout-review-label">Classroom drafting rule</span></a>
+        <span class="handout-review-q">Does “draft in the Classroom workspace” match all four classrooms (Kim, Sam, Heather, Derek), or only some?</span>
+      </li>
+      <li id="review-note-4">
+        <a href="#review-flag-4"><span class="handout-review-meta handout-review-meta--colleague">Colleague</span> <span class="handout-review-label">Makeup exam days</span></a>
+        <span class="handout-review-q">Confirm makeups on Tuesdays and Fridays after school is accurate for every teacher’s class, not just one.</span>
+      </li>
+      <li id="review-note-5">
+        <a href="#review-flag-5"><span class="handout-review-meta handout-review-meta--colleague">Colleague</span> <span class="handout-review-label">Generative AI default</span></a>
+        <span class="handout-review-q">Is the allowed / not-allowed list actually the shared department default, or one teacher’s policy being presented as everyone’s?</span>
+      </li>
+      <li id="review-note-6">
+        <a href="#review-flag-6"><span class="handout-review-meta handout-review-meta--colleague">Colleague</span> <span class="handout-review-label">Grade 10 film list</span></a>
+        <span class="handout-review-q">Is Batman Begins / Black Panther / Gladiator representative of what the department actually teaches at Grade 10, or one teacher’s selections?</span>
+      </li>
+    </ol>
+
+    <p class="handout-review-cat handout-review-cat--style">Style / voice</p>
+    <ol start="7">
+      <li id="review-note-7">
+        <a href="#review-flag-7"><span class="handout-review-meta handout-review-meta--style">Style</span> <span class="handout-review-label">“How we work” table</span></a>
+        <span class="handout-review-q">This section reads more like a framework than the rest of the document. Rewrite in the same plain voice as the rest of the page, or cut it?</span>
+      </li>
+      <li id="review-note-8">
+        <a href="#review-flag-8"><span class="handout-review-meta handout-review-meta--style">Style</span> <span class="handout-review-label">Reference letters — “ask early”</span></a>
+        <span class="handout-review-q">“Ask early” has no timeframe. Consider adding a rough window (e.g., a specific number of weeks).</span>
+      </li>
+      <li id="review-note-9">
+        <a href="#review-flag-9"><span class="handout-review-meta handout-review-meta--style">Style</span> <span class="handout-review-label">Em dashes (document-wide)</span></a>
+        <span class="handout-review-q">Every em dash (—) is marked in light blue so they are easy to find and replace in one pass if you want a dash-free version.</span>
+      </li>
+    </ol>
+  </aside>
+
+  <div class="handout-screen-bar" role="region" aria-label="Handout controls">
+    <a href="../part-i-program/index.html">← Part I · How Our Program Works</a>
+    <div class="handout-screen-actions">
+      <p class="handout-hint">Best as PDF: Letter · Margins default · Background graphics on</p>
+      <button type="button" class="handout-btn handout-btn-ghost" id="handout-back">Full guide</button>
+      <button type="button" class="handout-btn" id="handout-print">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <article class="handout-sheet">
+
+    <header class="handout-opener">
+      <div class="handout-opener-band">
+        <div class="handout-opener-top">
+          <div class="handout-brand">
+            <svg class="handout-mark" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+              <path d="M5 21V5l8-2 8 2v16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M9 21v-6h8v6M9 11h8M9 15h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <p class="handout-eyebrow">Old Scona Academic · English Language Arts</p>
+          </div>
+        </div>
+        <h1 class="handout-title">English FAQ</h1>
+        <p class="handout-tagline">Common questions about English at OSA.</p>
+        <p class="handout-dek">Approach, classroom norms, reading lists, home support, and where to go next.</p>
+      </div>
+      <div class="handout-ribbon" aria-hidden="true"></div>
+
+      <div class="handout-glance" aria-label="At a glance">
+        <div class="handout-glance-card handout-glance-card--burg">
+          <span class="handout-glance-num" aria-hidden="true">01</span>
+          <h3>What this course is</h3>
+          <p>Skills-based ELA. Hard texts and precise writing, revised from feedback <span class="handout-review-emdash" id="review-flag-9" title="Em dash — review note 9">—</span> not cramming the night before.</p>
+        </div>
+        <div class="handout-glance-card handout-glance-card--green">
+          <span class="handout-glance-num" aria-hidden="true">02</span>
+          <h3>What success looks like</h3>
+          <p>Work improves across drafts <span class="handout-review-emdash" title="Em dash — review note 9">—</span> claims get more precise, evidence more relevant. We track that over the program, not from day one.</p>
+        </div>
+        <div class="handout-glance-card handout-glance-card--gold">
+          <span class="handout-glance-num" aria-hidden="true">03</span>
+          <h3>Shared for all students</h3>
+          <ul>
+            <li>Alberta Education -1 pathway</li>
+            <li>Grade 12 Alberta Diploma exam</li>
+            <li>CART (critical analytical response) · PRTT (personal response to texts) · Reading Comprehension (Part B)</li>
+          </ul>
+        </div>
+        <div class="handout-glance-card handout-glance-card--slate">
+          <span class="handout-glance-num" aria-hidden="true">04</span>
+          <h3>If you choose IB HL</h3>
+          <ul>
+            <li>Same Alberta diploma + ENG&nbsp;35</li>
+            <li>Paper&nbsp;1 · Paper&nbsp;2 · Oral · HL Essay · EE</li>
+            <li>Students own IBO calendar, drafts, and submissions</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- 01 · Approach -->
+    <section class="handout-part" id="philosophy" aria-labelledby="part-01-title">
+      <header class="handout-part-head">
+        <span class="handout-part-num" aria-hidden="true">01</span>
+        <h2 class="handout-part-title" id="part-01-title">Approach</h2>
+      </header>
+      <div class="handout-section">
+        <h3 class="handout-h2">General approach</h3>
+        <p>In a skills-based course, students get better by taking academic risks and using feedback <span class="handout-review-emdash" title="Em dash — review note 9">—</span> not by memorizing for one test date.</p>
+        <p>Old Scona is a university preparatory school. ELA builds the reading, writing, and analytical habits students need for Alberta diploma work, and for IB HL if they choose that path.</p>
+        <div class="handout-callout handout-callout--green">
+          <p class="handout-callout-title">For parents</p>
+          <p>What helps most at home: reading (including for pleasure), sleep, and staying caught up across subjects. You do not need to be an English expert. Ask what criterion they are targeting, what feedback they got last time, and what one change they are making on the next draft <span class="handout-review-emdash" title="Em dash — review note 9">—</span> those details live on the Classroom rubric and on returned work.</p>
+        </div>
+      </div>
+      <div class="handout-section" id="promises">
+        <div class="handout-review-block handout-review-block--style" id="review-flag-7">
+          <a class="handout-review-flag__n" href="#review-note-7" title="Review note 7">7</a>
+          <p class="handout-section-label">How we work</p>
+          <table class="handout-table">
+            <thead>
+              <tr><th>We believe</th><th>Students will</th><th>Families can expect</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>ELA is skills-based and cumulative</td>
+                <td>Take academic risks and learn from feedback</td>
+                <td>Straight answers in this FAQ on homework, honesty, and missed work</td>
+              </tr>
+              <tr>
+                <td>All students prepare for Alberta Diploma English</td>
+                <td>Practice CART, PRTT, and Reading Comprehension (Part B)</td>
+                <td>Grade reading lists later in this handout; dates and deadlines on Google Classroom</td>
+              </tr>
+              <tr>
+                <td>IB builds on the same Alberta English pathway <span class="handout-review-emdash" title="Em dash — review note 9">—</span> it does not replace it</td>
+                <td>Track IB calendar, drafts, and submissions; class time supports the work</td>
+                <td>IB pathway overview in this handout; department IB orientation at ibguides.netlify.app</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · Classroom -->
+    <section class="handout-part" id="responsibilities" aria-labelledby="part-02-title">
+      <header class="handout-part-head">
+        <span class="handout-part-num" aria-hidden="true">02</span>
+        <h2 class="handout-part-title" id="part-02-title">Classroom</h2>
+      </header>
+      <div class="handout-cols">
+        <div class="handout-section">
+          <h3 class="handout-h2">Student responsibilities</h3>
+          <p>High school ELA asks students to set themselves up to succeed. That includes:</p>
+          <ul class="handout-list">
+            <li>Best attendance possible</li>
+            <li>Come prepared with texts and notes</li>
+            <li>Engage with course material</li>
+            <li>Participate in class discussion</li>
+            <li>Use class time for reading and drafting</li>
+            <li>Own missed assessments</li>
+            <li>Ask the teacher directly when work is unclear</li>
+          </ul>
+          <p style="margin-top:8px;font-size:13px;">Teachers help where they can. Students who take their side of the work seriously get more from the course.</p>
+        </div>
+        <div class="handout-section" id="classroom">
+          <p class="handout-section-label">Workspace</p>
+          <h3 class="handout-h2">Google Classroom</h3>
+          <div class="handout-qa">
+            <p class="handout-q">Where do materials and assessments live?</p>
+            <p class="handout-a">Google Classroom is the primary source. Parents and guardians: email <em>your child’s English teacher</em> (name and class in the message) to request guardian access.</p>
+          </div>
+          <div class="handout-qa">
+            <p class="handout-q">Can students draft elsewhere?</p>
+            <p class="handout-a"><mark class="handout-review-flag handout-review-flag--colleague" id="review-flag-3">In most OSA English classes, no <span class="handout-review-emdash" title="Em dash — review note 9">—</span> draft in the Classroom workspace your teacher sets up, not a separate Doc. Check your teacher’s Classroom for the exact rule<a class="handout-review-flag__n" href="#review-note-3" title="Review note 3">3</a></mark>; the point is so teachers can see progress and confirm the work is the student’s.</p>
+          </div>
+        </div>
+      </div>
+      <div class="handout-section" id="engagement">
+        <p class="handout-section-label">Engagement</p>
+        <h3 class="handout-h2">Classroom discussion</h3>
+        <p>Discussion is how much of the analysis gets tested. A study partner from the same class <span class="handout-review-emdash" title="Em dash — review note 9">—</span> checking in now and then about course work <span class="handout-review-emdash" title="Em dash — review note 9">—</span> helps over the year too.</p>
+        <ul class="handout-list">
+          <li>Let others finish; don’t talk over them</li>
+          <li>Challenge the claim, not the person</li>
+          <li>Ground claims in the text; revise when the text contradicts you</li>
+          <li>Hold early takes lightly until you have evidence</li>
+          <li>Hard themes stay on the text <span class="handout-review-emdash" title="Em dash — review note 9">—</span> and classmates can disagree</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="handout-page-break" aria-hidden="true"></div>
+
+    <!-- 03 · Feedback -->
+    <section class="handout-part" id="feedback" aria-labelledby="part-03-title">
+      <header class="handout-part-head">
+        <span class="handout-part-num" aria-hidden="true">03</span>
+        <h2 class="handout-part-title" id="part-03-title">Feedback</h2>
+      </header>
+      <div class="handout-section">
+        <h3 class="handout-h2">Receiving feedback</h3>
+        <p>Feedback names what worked and what to target next. Use the comments on the next draft <span class="handout-review-emdash" title="Em dash — review note 9">—</span> the grade alone is not the revision plan.</p>
+        <ul class="handout-list">
+          <li>Read margin comments and rubric descriptors carefully before reacting</li>
+          <li>Give it at least <strong>24 hours</strong> to sink in before booking a revision meeting</li>
+          <li>Come with specific questions about the assignment</li>
+          <li>Apply what you learned on the next piece of writing</li>
+        </ul>
+        <table class="handout-table">
+          <thead>
+            <tr><th>Weaker request</th><th>Stronger request</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Is this good?</td><td>Does my thesis show cause → effect for the diploma topic?</td></tr>
+            <tr><td>How do I improve this?</td><td>Which rubric criterion should I target first on revision?</td></tr>
+            <tr><td>Can you read my whole essay?</td><td>Does paragraph 2’s topic sentence advance my thesis?</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 04 · Integrity -->
+    <section class="handout-part" id="honesty" aria-labelledby="part-04-title">
+      <header class="handout-part-head">
+        <span class="handout-part-num" aria-hidden="true">04</span>
+        <h2 class="handout-part-title" id="part-04-title">Integrity</h2>
+      </header>
+      <div class="handout-cols">
+        <div class="handout-section">
+          <h3 class="handout-h2">Academic honesty</h3>
+          <p>Submitted writing and analysis must be your own work.</p>
+          <ul class="handout-list">
+            <li><strong>Plagiarism</strong> <span class="handout-review-emdash" title="Em dash — review note 9">—</span> submitting another person’s words or ideas as your own <span class="handout-review-emdash" title="Em dash — review note 9">—</span> is unacceptable</li>
+            <li><strong>Cheating</strong> <span class="handout-review-emdash" title="Em dash — review note 9">—</span> including sharing exam content before another student writes <span class="handout-review-emdash" title="Em dash — review note 9">—</span> is unacceptable</li>
+          </ul>
+          <p style="margin-top:8px;font-size:13px;">Plagiarized work <mark class="handout-review-flag handout-review-flag--policy" id="review-flag-2">may receive 0% on that assignment. Serious or repeated cases can be referred to school administration<a class="handout-review-flag__n" href="#review-note-2" title="Review note 2">2</a></mark>.</p>
+        </div>
+        <div class="handout-section" id="ai">
+          <p class="handout-section-label">AI</p>
+          <h3 class="handout-h2">Generative AI</h3>
+          <div class="handout-review-block handout-review-block--colleague" id="review-flag-5">
+          <a class="handout-review-flag__n" href="#review-note-5" title="Review note 5">5</a>
+          <p>Unless your teacher states otherwise in Classroom:</p>
+          <ul class="handout-list">
+            <li><strong>Not allowed</strong> <span class="handout-review-emdash" title="Em dash — review note 9">—</span> AI writing your papers, or generating reading observations / analysis you submit as your own</li>
+            <li><strong>Allowed</strong> <span class="handout-review-emdash" title="Em dash — review note 9">—</span> clarifying a concept after you have tried it yourself; help with MLA citation format</li>
+          </ul>
+          </div>
+          <p style="margin-top:8px;font-size:13px;">Anything you borrow still needs proper MLA citation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · Policies -->
+    <section class="handout-part" id="homework" aria-labelledby="part-05-title">
+      <header class="handout-part-head">
+        <span class="handout-part-num" aria-hidden="true">05</span>
+        <h2 class="handout-part-title" id="part-05-title">Policies</h2>
+      </header>
+      <div class="handout-section">
+        <h3 class="handout-h2">Homework, missed work &amp; replacements</h3>
+        <div class="handout-cols" style="margin-bottom:0;">
+          <div>
+            <div class="handout-qa">
+              <p class="handout-q">How much homework?</p>
+              <p class="handout-a">Most weeks: independent reading and revision at home; heavier near essays and exams. Using class time well keeps the take-home load lighter. Read the full texts on schedule <span class="handout-review-emdash" title="Em dash — review note 9">—</span> not plot summaries or AI shortcuts.</p>
+            </div>
+          </div>
+          <div>
+            <div class="handout-qa">
+              <p class="handout-q">What if I miss an exam?</p>
+              <p class="handout-a">It is your job to arrange a makeup. Talk to your teacher right away. <mark class="handout-review-flag handout-review-flag--colleague" id="review-flag-4">In most OSA English classes, makeups run <strong>Tuesdays and Fridays after school</strong><a class="handout-review-flag__n" href="#review-note-4" title="Review note 4">4</a></mark> <span class="handout-review-emdash" title="Em dash — review note 9">—</span> confirm time and location with your teacher (and check Classroom). Unless something extenuating is arranged, expect to finish within about the <strong>next two available sittings</strong> <span class="handout-review-emdash" title="Em dash — review note 9">—</span> after that, <mark class="handout-review-flag handout-review-flag--policy" id="review-flag-1">the score may be zero<a class="handout-review-flag__n" href="#review-note-1" title="Review note 1">1</a></mark>.</p>
+            </div>
+          </div>
+        </div>
+        <div class="handout-callout handout-callout--gold">
+          <p class="handout-callout-title">Replacement opportunities</p>
+          <p>ELA is skills-based: each new writing task is another chance to show growth. Replacement exams or essays are not automatic and are not preset department-wide. Depending on how the year goes, a teacher may offer a specific chance to show learning in a certain area <span class="handout-review-emdash" title="Em dash — review note 9">—</span> ask your teacher; do not assume one is coming.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="handout-page-break" aria-hidden="true"></div>
+
+    <!-- 06 · Pathways -->
+    <section class="handout-part" id="pathways" aria-labelledby="part-06-title">
+      <header class="handout-part-head">
+        <span class="handout-part-num" aria-hidden="true">06</span>
+        <h2 class="handout-part-title" id="part-06-title">Pathways</h2>
+      </header>
+      <div class="handout-section">
+        <h3 class="handout-h2">Alberta and IB</h3>
+        <p>Every OSA English student takes Alberta Education -1 courses and prepares for the Grade 12 Alberta English Diploma <span class="handout-review-emdash" title="Em dash — review note 9">—</span> including students who also choose IB. IB students still write the same diploma exam. They add ENG&nbsp;35 (usually Grade 11 semester 1) and the HL assessments. Class time supports teaching and feedback on those components; students still own the IBO calendar, drafts, and submissions <span class="handout-review-emdash" title="Em dash — review note 9">—</span> teachers help with the work but will not catch every missed deadline.</p>
+        <div class="handout-pathway">
+          <article class="handout-door handout-door--alberta">
+            <span class="handout-door-badge">All students</span>
+            <h3>Alberta Diploma</h3>
+            <p>Shared method: technique + moment + effect.</p>
+            <ul>
+              <li><strong>CART</strong> · critical analytical response</li>
+              <li><strong>PRTT</strong> · personal response to texts</li>
+              <li><strong>Reading Comprehension</strong> · Part B</li>
+            </ul>
+          </article>
+          <div class="handout-door-join" aria-hidden="true">and</div>
+          <article class="handout-door handout-door--ib">
+            <span class="handout-door-badge">If you choose IB</span>
+            <h3>IB Literature HL</h3>
+            <p>ENG&nbsp;35 (typically Grade 11 S1). Alberta diploma plus HL assessments.</p>
+            <ul>
+              <li>Paper 1 · Paper 2 · Individual Oral</li>
+              <li>HL Essay · Extended Essay</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="handout-page-break" aria-hidden="true"></div>
+
+    <!-- 07 · Texts -->
+    <section class="handout-part" id="reading-lists" aria-labelledby="part-07-title">
+      <header class="handout-part-head">
+        <span class="handout-part-num" aria-hidden="true">07</span>
+        <h2 class="handout-part-title" id="part-07-title">Texts</h2>
+      </header>
+      <div class="handout-section">
+        <h3 class="handout-h2">Reading lists</h3>
+        <p>Below are texts that might be read at each grade. Not every text is taught every year — each teacher makes a selection. Courses also include short stories, poetry, and supplementary essays. <strong>(F)</strong> = film, taught as text for craft and analysis. This list is reviewed and updated.</p>
+        <table class="handout-table">
+          <thead>
+            <tr><th>Grade 10</th><th>Grade 11</th><th>Grade 12</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Romeo and Juliet</td><td>Macbeth</td><td>Hamlet</td></tr>
+            <tr><td>Life of Pi</td><td>Persepolis</td><td>The Things They Carried</td></tr>
+            <tr><td>The Alchemist</td><td>The Crucible</td><td>The Kite Runner</td></tr>
+            <tr><td><mark class="handout-review-flag handout-review-flag--colleague" id="review-flag-6">Batman Begins (F)<a class="handout-review-flag__n" href="#review-note-6" title="Review note 6">6</a></mark></td><td>The Great Gatsby</td><td>Born a Crime</td></tr>
+            <tr><td><mark class="handout-review-flag handout-review-flag--colleague">Black Panther (F)</mark></td><td>A Doll’s House</td><td>Kitchen</td></tr>
+            <tr><td><mark class="handout-review-flag handout-review-flag--colleague">Gladiator (F)</mark></td><td>The Outsider</td><td>Death of a Salesman</td></tr>
+            <tr><td>—</td><td>Blindspotting (F)</td><td>—</td></tr>
+            <tr><td>—</td><td>Interstellar (F)</td><td>—</td></tr>
+          </tbody>
+        </table>
+        <div class="handout-callout handout-callout--green" style="margin-top:10px;">
+          <p class="handout-callout-title">Alternatives &amp; classroom libraries</p>
+          <p>Extension options include <em>1984</em>, <em>Frankenstein</em>, <em>Great Expectations</em>, <em>Wuthering Heights</em>, <em>Othello</em>, <em>A Streetcar Named Desire</em>, <em>Lord of the Flies</em>, <em>Night</em>, <em>Inconvenient Indian</em>, <em>Crow Lake</em>, <em>A Tale of Two Cities</em>, <em>Waiting for Godot</em>, <em>The Glass Castle</em>. Check the classroom libraries in rooms <strong>209</strong> and <strong>212</strong> for more.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 · Growth -->
+    <section class="handout-part" id="getting-better" aria-labelledby="part-08-title">
+      <header class="handout-part-head">
+        <span class="handout-part-num" aria-hidden="true">08</span>
+        <h2 class="handout-part-title" id="part-08-title">Growth</h2>
+      </header>
+      <div class="handout-section">
+        <h3 class="handout-h2">What to do to get better</h3>
+        <div class="handout-cols" style="margin-bottom:0;">
+          <div>
+            <p class="handout-q" style="margin-bottom:6px;">For students</p>
+            <ul class="handout-list">
+              <li>Start with the teacher — come with <strong>specific questions</strong>, not only “Is this good?”</li>
+              <li>Set aside time to read on your own; stamina and vocabulary pay off</li>
+              <li>Study benchmarks and exemplars (diploma and IB guides)</li>
+              <li>Double down on discussion; a study partner from class helps</li>
+              <li>Write more often; apply feedback on the next draft</li>
+              <li>Use digital tools carefully — ideas and prose must be yours</li>
+            </ul>
+          </div>
+          <div>
+            <p class="handout-q" style="margin-bottom:6px;">For parents</p>
+            <ul class="handout-list">
+              <li>Help them stay caught up across subjects so one class does not spill into the rest</li>
+              <li>Protect sleep and basic health — focus depends on it</li>
+              <li>Encourage reading for enjoyment alongside assigned texts</li>
+              <li>Ask about criteria and next steps; don’t rewrite the essay for them</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 · Resources -->
+    <section class="handout-part" id="resources" aria-labelledby="part-09-title">
+      <header class="handout-part-head">
+        <span class="handout-part-num" aria-hidden="true">09</span>
+        <h2 class="handout-part-title" id="part-09-title">Resources</h2>
+      </header>
+      <div class="handout-section">
+        <h3 class="handout-h2">Extra resources &amp; reference letters</h3>
+        <table class="handout-table">
+          <thead>
+            <tr><th>Resource</th><th>Use</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>ThinkIB</strong></td><td>IB classroom resources — all OSA English students have access (not IB-only)</td></tr>
+            <tr><td><strong>Solaro</strong></td><td>Reading comprehension practice — via Edmonton Public Library</td></tr>
+            <tr><td><strong>Alberta Exam Bank</strong></td><td>Optional practice exams — a fee applies</td></tr>
+            <tr><td><strong>OSA Tutoring / Mentoring</strong></td><td>Help with courses and school life — ask the teacher or check school channels for how to join</td></tr>
+          </tbody>
+        </table>
+        <div class="handout-callout" style="margin-top:10px;">
+          <p class="handout-callout-title">Reference letters</p>
+          <p>Letters are not automatic — ask <mark class="handout-review-flag handout-review-flag--style" id="review-flag-8"><strong>early</strong><a class="handout-review-flag__n" href="#review-note-8" title="Review note 8">8</a></mark>, and only if the teacher knows your work well enough to write a strong one; they may decline if they can’t. Teachers are busy and need time. Bring <strong>specific information</strong> you want included, and be clear about <strong>length, due date, and other requirements</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- More detail -->
+    <section class="handout-part" id="next" aria-labelledby="part-next-title">
+      <header class="handout-part-head handout-part-head--plain">
+        <h2 class="handout-part-title" id="part-next-title">More detail</h2>
+      </header>
+      <div class="handout-section">
+        <h3 class="handout-h2">Full course guide</h3>
+        <p>This handout covers the FAQ. The online guide goes further on method (T·M·E), text profiles, diploma hubs, and IB orientation.</p>
+        <table class="handout-table">
+          <thead>
+            <tr><th>Need</th><th>Open</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Annotation, paragraph craft, film as text</td><td>Part III · Reading &amp; Writing Toolkit</td></tr>
+            <tr><td>Text profiles &amp; diploma quick guide</td><td>Part IV · Texts &amp; Reading Program</td></tr>
+            <tr><td>CART / PRTT / Reading Comprehension</td><td>Part V · Diploma Exam Prep</td></tr>
+            <tr><td>IB component orientation</td><td>Part VI · department IB orientation (ibguides.netlify.app)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="handout-footer">
+      <div>
+        <strong>Old Scona Academic · English</strong><br>
+        Derek Malin · Kim Moan · Sam Chau · Heather Taschuk<br>
+        derek.malin@epsb.ca · kimberley.moan@epsb.ca · sam.chau@epsb.ca · heather.taschuk@epsb.ca
+      </div>
+      <div class="handout-footer-right">
+        OSA English FAQ<br>
+        Companion to the course guide
+      </div>
+    </footer>
+
+  </article>
+
+  <script>
+    document.getElementById('handout-print').addEventListener('click', function () {
+      window.print();
+    });
+    document.getElementById('handout-back').addEventListener('click', function () {
+      window.location.href = '../index.html';
+    });
+  </script>
+</body>
+</html>

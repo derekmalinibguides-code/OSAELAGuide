@@ -139,10 +139,20 @@ body.handout {
 .handout-opener-band {
   margin: 0 -36px;
   padding: 28px 36px 24px;
-  background:
-    radial-gradient(ellipse 70% 80% at 100% 0%, rgb(var(--burg-rgb) / 0.35), transparent 55%),
-    radial-gradient(ellipse 50% 60% at 0% 100%, rgb(var(--green-rgb) / 0.22), transparent 50%),
-    linear-gradient(145deg, var(--slate) 0%, #2A1018 100%);
+  background-color: var(--slate);
+  background-image:
+    linear-gradient(
+      105deg,
+      rgba(61, 21, 32, 0.90) 0%,
+      rgba(61, 21, 32, 0.72) 40%,
+      rgba(26, 40, 48, 0.55) 72%,
+      rgba(26, 40, 48, 0.78) 100%
+    ),
+    linear-gradient(to top, rgba(61, 21, 32, 0.50) 0%, transparent 55%),
+    url("osaflyby_poster.jpg");
+  background-size: auto, auto, cover;
+  background-position: 0 0, 0 0, 58% center;
+  background-repeat: no-repeat;
   color: #fff;
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
@@ -189,13 +199,13 @@ body.handout {
 }
 
 .handout-tagline {
-  margin: 0 0 10px;
-  font-family: var(--font-display);
-  font-size: 1.05rem;
-  font-weight: 300;
-  font-style: italic;
-  line-height: 1.35;
-  color: rgba(255, 255, 255, 0.82);
+  margin: 0 0 8px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.88);
   max-width: 42ch;
 }
 
@@ -204,7 +214,7 @@ body.handout {
   font-size: 13px;
   font-weight: 300;
   line-height: 1.5;
-  color: rgba(255, 255, 255, 0.62);
+  color: rgba(255, 255, 255, 0.68);
   max-width: 48ch;
 }
 
@@ -253,6 +263,69 @@ body.handout {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--slate-light);
+}
+
+/* Major numbered parts (01–09): print-first nav landmarks */
+.handout-part {
+  margin: 0 0 28px;
+}
+
+.handout-opener + .handout-part {
+  margin-top: 4px;
+}
+
+.handout-page-break + .handout-part {
+  margin-top: 0;
+}
+
+.handout-part-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 14px;
+  padding: 9px 14px;
+  background: var(--slate);
+  color: #fff;
+  border-radius: 4px;
+  break-after: avoid;
+  page-break-after: avoid;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.handout-part-num {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 1.4rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  color: rgb(var(--gold-rgb) / 0.98);
+  min-width: 1.85em;
+}
+
+.handout-part-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.handout-part-head--plain {
+  background: var(--slate-mid);
+}
+
+.handout-part-head--plain .handout-part-num {
+  display: none;
+}
+
+.handout-part > .handout-section:last-child,
+.handout-part > .handout-cols:last-child {
+  margin-bottom: 0;
 }
 
 .handout-h2 {
@@ -314,8 +387,8 @@ body.handout {
 .handout-glance-card {
   position: relative;
   border: 1px solid var(--rule);
-  border-radius: 10px;
-  padding: 14px 14px 12px 16px;
+  border-radius: 6px;
+  padding: 12px 13px 11px 14px;
   background: var(--slate-ghost);
   break-inside: avoid;
   border-left-width: 3px;
@@ -326,46 +399,47 @@ body.handout {
 
 .handout-glance-card--burg {
   border-left-color: var(--burg);
-  background: linear-gradient(135deg, var(--burg-pale) 0%, var(--slate-ghost) 70%);
+  background: var(--burg-pale);
 }
 
 .handout-glance-card--green {
   border-left-color: var(--green);
-  background: linear-gradient(135deg, var(--green-pale) 0%, var(--slate-ghost) 70%);
+  background: var(--green-pale);
 }
 
 .handout-glance-card--gold {
   border-left-color: var(--gold);
-  background: linear-gradient(135deg, var(--gold-pale) 0%, var(--slate-ghost) 70%);
+  background: var(--gold-pale);
 }
 
 .handout-glance-card--slate {
   border-left-color: var(--slate-mid);
-  background: linear-gradient(135deg, #EDE4E6 0%, var(--slate-ghost) 70%);
+  background: #F3EEEF;
 }
 
 .handout-glance-num {
   position: absolute;
   top: 10px;
   right: 12px;
-  font-family: var(--font-display);
-  font-size: 1.35rem;
-  font-weight: 300;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
   line-height: 1;
-  color: rgb(var(--burg-rgb) / 0.18);
+  color: rgb(var(--burg-rgb) / 0.35);
 }
 
-.handout-glance-card--green .handout-glance-num { color: rgb(var(--green-rgb) / 0.22); }
-.handout-glance-card--gold .handout-glance-num { color: rgb(var(--gold-rgb) / 0.28); }
-.handout-glance-card--slate .handout-glance-num { color: rgb(61 21 32 / 0.16); }
+.handout-glance-card--green .handout-glance-num { color: rgb(var(--green-rgb) / 0.4); }
+.handout-glance-card--gold .handout-glance-num { color: rgb(var(--gold-rgb) / 0.45); }
+.handout-glance-card--slate .handout-glance-num { color: rgb(61 21 32 / 0.28); }
 
 .handout-glance-card h3 {
   margin: 0 0 6px;
   padding-right: 2rem;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-transform: none;
   color: var(--burg);
 }
 
@@ -494,10 +568,10 @@ body.handout {
 
 .handout-door-badge {
   display: inline-block;
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: none;
   margin-bottom: 4px;
   color: var(--ink-muted);
 }
@@ -569,8 +643,10 @@ body.handout {
   break-before: page;
   page-break-before: always;
   margin-top: 28px;
-  padding-top: 8px;
-  border-top: 1px dashed var(--rule);
+  padding-top: 0;
+  border-top: none;
+  height: 0;
+  overflow: hidden;
 }
 
 /* ── Screen responsive ── */
@@ -590,13 +666,17 @@ body.handout {
   }
 
   .handout-opener,
-  .handout-section,
-  .handout-cols,
-  .handout-promises,
-  .handout-footer,
-  .handout-pathway {
+  .handout-part,
+  .handout-footer {
     padding-left: 18px;
     padding-right: 18px;
+  }
+
+  .handout-part .handout-section,
+  .handout-part .handout-cols,
+  .handout-part .handout-pathway {
+    padding-left: 0;
+    padding-right: 0;
   }
 
   .handout-glance {
@@ -672,12 +752,13 @@ body.handout {
   .handout-title { font-size: 22pt; color: #fff; }
   .handout-tagline { font-size: 11pt; }
   .handout-dek { font-size: 9pt; }
-  .handout-h2 { font-size: 12pt; }
+  .handout-h2 { font-size: 11.5pt; }
   .handout-a,
   .handout-section p { font-size: 10pt; }
 
   .handout-opener-band,
   .handout-ribbon,
+  .handout-part-head,
   .handout-glance-card,
   .handout-door,
   .handout-callout,
@@ -692,6 +773,24 @@ body.handout {
     padding-top: 0;
   }
 
+  .handout-part {
+    margin-bottom: 16pt;
+  }
+
+  .handout-part-head {
+    margin-bottom: 10pt;
+    padding: 7pt 10pt;
+    border-radius: 0;
+  }
+
+  .handout-part-num {
+    font-size: 14pt;
+  }
+
+  .handout-part-title {
+    font-size: 9pt;
+  }
+
   a { color: inherit; text-decoration: none; }
 
   .handout-footer a::after {
@@ -704,7 +803,8 @@ body.handout {
   .handout-glance-card,
   .handout-door,
   .handout-callout,
-  .handout-section { break-inside: avoid; }
+  .handout-section,
+  .handout-part-head { break-inside: avoid; }
 
   .handout-opener { break-inside: avoid; }
 }
